@@ -238,9 +238,9 @@ function renderInventory() {
     { label: "Best Window", render: r => `${r.drinking_window_start || "-"}-${r.drinking_window_end || "-"}` },
     { label: "酒局", render: r => tastingEventLabel(r.id) },
     { label: "Now / Decant", render: r => `<span class="hint">${escapeHtml(r.current_drinking_advice || "-")}<br>${escapeHtml(r.decanting_advice || "")}</span>` },
-    { label: "参考市价", render: r => money(r.current_market_price_sgd) },
-    { label: "参考理想价", render: r => money(r.ideal_price_sgd) },
-    { label: "最高可接受价", render: r => money(r.max_price_sgd) }
+    { label: "当前市场价", render: r => money(r.current_market_price_sgd) },
+    { label: "合理买入价", render: r => money(r.ideal_price_sgd) },
+    { label: "最高建议价", render: r => money(r.max_price_sgd) }
   ], rows);
   renderMobileInventory(rows);
 }
@@ -284,9 +284,9 @@ function renderMobileInventory(rows) {
           <div class="mobile-detail-block"><span>酒款介绍</span><p>${escapeHtml(wine.wine_introduction || "-")}</p></div>
           <div class="mobile-detail-block"><span>现在怎么喝</span><p>${escapeHtml(wine.current_drinking_advice || "-")}</p></div>
           <div class="mobile-detail-block"><span>醒酒建议</span><p>${escapeHtml(wine.decanting_advice || "-")}</p></div>
-          <div class="mobile-detail-row"><span>参考市价</span><strong>${money(wine.current_market_price_sgd)}</strong></div>
-          <div class="mobile-detail-row"><span>参考理想价</span><strong>${money(wine.ideal_price_sgd)}</strong></div>
-          <div class="mobile-detail-row"><span>最高可接受价</span><strong>${money(wine.max_price_sgd)}</strong></div>
+          <div class="mobile-detail-row"><span>当前市场价</span><strong>${money(wine.current_market_price_sgd)}</strong></div>
+          <div class="mobile-detail-row"><span>合理买入价</span><strong>${money(wine.ideal_price_sgd)}</strong></div>
+          <div class="mobile-detail-row"><span>最高建议价</span><strong>${money(wine.max_price_sgd)}</strong></div>
         </div>
       </details>
     `;
@@ -426,7 +426,7 @@ function renderPortfolioTargets() {
     { label: "Region", key: "region" },
     { label: "Color", render: target => target.color === "red" ? "红" : target.color === "white" ? "白" : target.color },
     { label: "Recommended", render: target => target.recommended_vintages || "-" },
-    { label: "Target Price", render: target => `${money(target.ideal_price_sgd)}-${money(target.max_price_sgd)}` },
+    { label: "建议买入价", render: target => `${money(target.ideal_price_sgd)}-${money(target.max_price_sgd)}` },
     { label: "Role", key: "role" },
     { label: "Status", render: target => `<select class="target-status" data-id="${target.id}">${["Wishlist", "Purchased", "Tasted", "Approved", "Archived"].map(value => `<option value="${value}" ${value === target.status ? "selected" : ""}>${targetStatusLabel(value)}</option>`).join("")}</select>` },
     { label: "Score", render: target => `<input class="target-score" data-id="${target.id}" type="number" min="0" max="10" step="0.5" value="${target.personal_score ?? ""}" placeholder="-" />` },
