@@ -75,9 +75,9 @@ assert.ok(inao.vineyards.some(v=>v.name.endsWith('Clos Saint-Jacques')));
 assert.ok(inao.vineyards.some(v=>v.name.endsWith('Les Cazetiers')));
 
 function backend(data) {
-  const c={Response,Request,URL,fetch,caches:{default:{match:async()=>new Response(JSON.stringify(data))}}};
+  const c={aiSchema:[],Response,Request,URL,fetch,caches:{default:{match:async()=>new Response(JSON.stringify(data))}}};
   vm.createContext(c);
-  const source=fs.readFileSync(path.join(root,'cloudflare-worker.js'),'utf8').replace(/^import (preferences|\{ inspectCabinet).*$/gm,'').replace(/^import seedTargets.*$/m,'const seedTargets=[];').replace(/^import burgundyInao.*$/m,'const burgundyInao='+JSON.stringify(inao)+';').replace('export default {','globalThis.worker = {');
+  const source=fs.readFileSync(path.join(root,'cloudflare-worker.js'),'utf8').replace(/^import (preferences|\{ aiSchema|\{ inspectCabinet).*$/gm,'').replace(/^import seedTargets.*$/m,'const seedTargets=[];').replace(/^import burgundyInao.*$/m,'const burgundyInao='+JSON.stringify(inao)+';').replace('export default {','globalThis.worker = {');
   vm.runInContext(source+'\nglobalThis.publicWineries=publicWineries;',c);
   return c;
 }

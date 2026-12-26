@@ -217,7 +217,7 @@ function renderInventory() {
     { label: "瓶号 / 位置 / 操作", render: r => storageLocation(r) },
     { label: "Color", key: "color" },
     { label: "Use", render: r => r.category_tags.map(t => `<span class="tag">${escapeHtml(t)}</span>`).join("") },
-    { label: "Profile", render: r => `<span class="hint">${escapeHtml(r.portfolio_role_reason || "")}<br>${escapeHtml(r.wine_introduction || "")}</span>` },
+    { label: "Profile", render: r => `<span class="hint">${escapeHtml(r.portfolio_role_reason || "")}<br>${escapeHtml(r.wine_introduction || "")}</span>${researchLabel(r)}` },
     { label: "Rating", render: r => scoreDisplay(r.personal_score) },
     { label: "Status", render: r => inventoryStatus(r) },
     { label: "Target", key: "target_inventory" },
@@ -306,7 +306,7 @@ function renderMobileInventory(rows) {
           <div class="mobile-detail-row"><span>状态 / 目标</span><span>${inventoryStatus(wine)} / ${escapeHtml(wine.target_inventory || 0)}</span></div>
           <div class="mobile-detail-row"><span>评分</span>${scoreDisplay(wine.personal_score)}</div>
           <div class="mobile-detail-block"><span>酒款定位</span><p>${escapeHtml(wine.portfolio_role_reason || "-")}</p></div>
-          <div class="mobile-detail-block"><span>酒款介绍</span><p>${escapeHtml(wine.wine_introduction || "-")}</p></div>
+          <div class="mobile-detail-block"><span>酒款介绍</span><p>${escapeHtml(wine.wine_introduction || "-")}</p>${researchLabel(wine)}</div>
           <div class="mobile-detail-block"><span>现在怎么喝</span><p>${escapeHtml(wine.current_drinking_advice || "-")}</p></div>
           <div class="mobile-detail-block"><span>醒酒建议</span><p>${escapeHtml(wine.decanting_advice || "-")}</p></div>
           <div class="mobile-detail-row"><span>当前市场价</span><strong>${money(wine.current_market_price_sgd)}</strong></div>
@@ -757,7 +757,47 @@ async function refreshAll() {
   }
 }
 
+const activeResearch = new Set();
+
+function researchLabel(wine) {
+  const job = wine.research;
+  if (!job) return "";
+  if (job.status === "done") {
+    const links = job.sources.filter(s => /^https:\/\//i.test(s)).map((s, i) =>
+      `<a href="${escapeHtml(s)}" target="_blank" rel="noopener noreferrer">来源 ${i + 1}</a>`).join("");
+    return `<span class="wine-research">AI 查证 · ${escapeHtml(job.checked_on)} ${links}<br>适饮和侍酒建议为估计。${escapeHtml(job.message || "")}</span>`;
+  }
+  if (job.status === "pending" || activeResearch.has(wine.id)) return '<span class="wine-research">正在查证酒款…</span>';
+  return `<span class="wine-research">${escapeHtml(job.message || "酒款资料待补充")}
+    <button type="button" data-research="${Number(wine.id)}">重新查证</button></span>`;
+}
+
+async function researchWine(id, message) {
+  if (activeResearch.has(id)) return;
+  activeResearch.add(id);
+  if (message) message.textContent = "正在后台查证酒款，可以关闭此窗口。";
+  let result;
+  try {
+    const reply = await api(`/api/ai/research/${id}`, { method: "POST", signal: AbortSignal.timeout?.(65000) });
+    result = reply.status === "done" ? "已查证，详情及来源见库存。" : "已提交查证，请稍后刷新。";
+  } catch (err) {
+    result = (err.status ? err.message : "暂时无法完成查证。") + " 库存已保留，可稍后重试。";
+  } finally {
+    activeResearch.delete(id);
+  }
+  if (message) message.textContent = result;
+  if (!message?.isConnected || !$("#intake-dialog").open) toast(result);
+  await Promise.allSettled([loadWines(), renderDashboard()]);
+}
+
 function wireEvents() {
+  $("#inventory").addEventListener("click", event => {
+    const button = event.target.closest("[data-research]");
+    if (!button) return;
+    button.disabled = true;
+    button.textContent = "正在查证…";
+    void researchWine(Number(button.dataset.research));
+  });
   wireBottleActions();
   const intake = $("#open-intake");
   let openIntake;
@@ -766,7 +806,7 @@ function wireEvents() {
     intake.disabled = true;
     try {
       const module = await import("/intake.mjs");
-      openIntake ??= module.setupIntake({ state, api, loadWines, renderDashboard, loadCellarLog, singaporeDate });
+      openIntake ??= module.setupIntake({ state, api, loadWines, renderDashboard, loadCellarLog, singaporeDate, researchWine });
       await openIntake();
     } catch {
       toast("无法读取最新库存，请刷新后再试。");

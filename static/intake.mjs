@@ -1,6 +1,93 @@
 import { inspectCabinet, slotKey, slotLabel, slotFromLocation } from "./cabinet.mjs";
 
-export function setupIntake({ state, api, loadWines, renderDashboard, loadCellarLog, singaporeDate }) {
+async function photoBlob(file) {
+  if (!file || file.size > 25 * 1024 * 1024 || !/^image\/(jpeg|png|webp|heic|heif|avif)$/i.test(file.type)) {
+    throw new Error("请选择 25 MB 以内的酒标照片。");
+  }
+  const original = URL.createObjectURL(file);
+  try {
+    const img = new Image();
+    img.src = original;
+    await img.decode();
+    const scale = Math.min(1, 1600 / Math.max(img.naturalWidth, img.naturalHeight));
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.round(img.naturalWidth * scale);
+    canvas.height = Math.round(img.naturalHeight * scale);
+    const ctx = canvas.getContext("2d");
+    ctx.fillStyle = "white";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    const blob = await new Promise(resolve => canvas.toBlob(resolve, "image/jpeg", 0.86));
+    if (!blob || blob.size > 2000000) throw new Error("照片太大，请裁剪后重试。");
+    return blob;
+  } finally { URL.revokeObjectURL(original); }
+}
+
+function setupScanner(el, api) {
+  let scanning = false;
+  const preview = el("preview");
+  const status = el("scan-status");
+  function clear() {
+    if (preview.src) URL.revokeObjectURL(preview.src);
+    preview.removeAttribute("src");
+    preview.hidden = true;
+    status.textContent = "";
+  }
+  async function budget() {
+    try {
+      const data = await api("/api/ai/status", { cache: "no-store", signal: AbortSignal.timeout?.(6000) });
+      el("budget").textContent = data.enabled
+        ? `今日全站剩余 ${data.remaining} / 100 次，识别和查证各计一次。`
+        : "尚未配置 OpenAI，可先手动入库。";
+    } catch { el("budget").textContent = "今日额度暂时无法读取。"; }
+  }
+  async function scan(input) {
+    const file = input.files[0];
+    if (scanning || !file) return;
+    input.value = "";
+    scanning = true;
+    clear();
+    const controls = [...el("form").querySelectorAll("input,select,button,textarea")].filter(c => !c.disabled);
+    controls.forEach(c => { c.disabled = true; });
+    status.textContent = "正在读取酒标…";
+    try {
+      const photo = await photoBlob(file);
+      preview.src = URL.createObjectURL(photo);
+      preview.hidden = false;
+      const data = await api("/api/ai/label", { method: "POST", body: photo, signal: AbortSignal.timeout?.(32000) });
+      const map = { producer: "producer", wine_name: "name", color: "color", region: "region",
+        country: "country", volume_ml: "volume", vintage: "vintage" };
+      const conflicts = [];
+      for (const [key, field] of Object.entries(map)) {
+        if (!data[key]) continue;
+        const value = String(data[key]);
+        if (el(field).value || (field === "vintage" && el("nv").checked)) {
+          if (el(field).value !== value) conflicts.push(value);
+        } else el(field).value = value;
+      }
+      if (data.nv && !el("vintage").value) el("nv").checked = true;
+      if (data.region || data.country) el("new").querySelector("details").open = true;
+      status.textContent = "已填入空白字段，请核对酒款和年份。" +
+        (conflicts.length ? `保留原输入，酒标另读到 ${conflicts.join("、")}。` : "");
+    } catch (err) {
+      status.textContent = err.status || err.message.startsWith("请") || err.message.startsWith("照片")
+        ? err.message : "识别未完成，请换一张清晰的 JPG 照片或手动填写。";
+    } finally {
+      controls.forEach(c => { c.disabled = false; });
+      scanning = false;
+      el("nv").onchange();
+      void budget();
+    }
+  }
+  el("shoot").onclick = () => el("camera").click();
+  el("pick").onclick = () => el("library").click();
+  for (const name of ["camera", "library"]) el(name).onchange = () => scan(el(name));
+  el("dialog").addEventListener("close", clear);
+  el("dialog").addEventListener("cancel", event => { if (scanning) event.preventDefault(); });
+  return budget;
+}
+
+export function setupIntake({ state, api, loadWines, renderDashboard, loadCellarLog, singaporeDate, researchWine }) {
   const el = name => document.getElementById("intake-" + name);
   const dialog = el("dialog");
   const form = el("form");
@@ -9,6 +96,7 @@ export function setupIntake({ state, api, loadWines, renderDashboard, loadCellar
   const error = el("error");
   const allow = el("allow");
   const list = el("slots");
+  const budget = setupScanner(el, api);
   const wineTitle = wine => `${wine.producer} · ${wine.wine_name} · ${wine.vintage ?? "NV"}`;
   let busy = false;
   let step, batch, selected, key, before;
@@ -42,6 +130,7 @@ export function setupIntake({ state, api, loadWines, renderDashboard, loadCellar
   wineSelect.onchange = () => {
     error.textContent = "";
     el("new").hidden = !!wineSelect.value;
+    el("ai").hidden = !!wineSelect.value;
     for (const field of el("new").querySelectorAll("input, select, textarea")) field.disabled = !!wineSelect.value;
     el("nv").onchange();
   };
@@ -59,7 +148,8 @@ export function setupIntake({ state, api, loadWines, renderDashboard, loadCellar
     }
     const wine = { producer: el("producer").value.trim(), wine_name: el("name").value.trim(),
       vintage: el("nv").checked ? null : el("vintage").valueAsNumber, color: el("color").value,
-      country: el("country").value.trim(), region: el("region").value.trim(), notes: el("notes").value.trim() };
+      country: el("country").value.trim(), region: el("region").value.trim(), notes: el("notes").value.trim(),
+      volume_ml: el("volume").valueAsNumber || null, auto_research: el("auto").checked };
     if (!wine.producer || !wine.wine_name) {
       error.textContent = "请填写生产者和酒款名称。";
       return;
@@ -193,6 +283,12 @@ export function setupIntake({ state, api, loadWines, renderDashboard, loadCellar
       line.textContent = `${bottle.bottle_code} · ${bottle.location_text || "位置待记录"}`;
       el("receipt").append(line);
     }
+    if (batch.auto_research) {
+      const message = document.createElement("div");
+      message.setAttribute("role", "status");
+      el("receipt").append(message);
+      void researchWine(wine.id, message);
+    }
   }
 
   allow.onchange = updateSelection;
@@ -232,6 +328,7 @@ export function setupIntake({ state, api, loadWines, renderDashboard, loadCellar
     el("new").querySelector("details").open = false;
     wineSelect.value = "";
     listWines();
+    void budget();
     el("receipt").replaceChildren();
     show("info");
     dialog.showModal();

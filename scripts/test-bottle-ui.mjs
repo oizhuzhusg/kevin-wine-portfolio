@@ -8,8 +8,23 @@ import worker from "../cloudflare-worker.js";
 const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_MODULE || "playwright");
 const origin = "https://cellar.invalid";
 const DB = localDatabase();
+const env = { DB, OPENAI_API_KEY: "offline-test" };
+let calls = 0;
+globalThis.fetch = async (url, options) => {
+  assert.equal(url, "https://api.openai.com/v1/responses");
+  const data = JSON.parse(options.body);
+  calls++;
+  if (calls === 2) return Response.json({ error: {} }, { status: 429 });
+  const source = "https://example.invalid/estate/2022";
+  const result = data.tools ? { verified: true, source_url: source, wine_introduction: "Offline verified profile" }
+    : { producer: "New Estate", wine_name: "First release", vintage: 2022, color: "white", volume_ml: 750, country: "Different" };
+  return Response.json({ status: "completed", output: [
+    { type: "web_search_call", action: { sources: [{ url: source }] } },
+    { type: "message", content: [{ type: "output_text", text: JSON.stringify(result) }] }
+  ] });
+};
 const request = (path, body, method = body ? "POST" : "GET", headers) => worker.fetch(
-  new Request(origin + "/api/" + path, { method, headers, body: JSON.stringify(body) }), { DB });
+  new Request(origin + "/api/" + path, { method, headers, body: Buffer.isBuffer(body) ? body : JSON.stringify(body) }), env);
 const read = async path => (await request(path)).json();
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH, headless: true });
 try {
@@ -35,7 +50,11 @@ try {
       if (!["index.html", "styles.css", "app.js", "cabinet.mjs", "intake.mjs"].includes(file)) return route.abort();
       return route.fulfill({ path: fileURLToPath(new URL("../static/" + file, import.meta.url)) });
     }
-    const result = await request(url.pathname.slice(5), req.postData() ? req.postDataJSON() : undefined, req.method(), req.headers());
+    const photo = url.pathname === "/api/ai/label";
+    const headers = req.headers();
+    if (photo) headers["content-length"] = String(req.postDataBuffer().length);
+    const result = await request(url.pathname.slice(5), photo ? req.postDataBuffer() :
+      req.postData() ? req.postDataJSON() : undefined, req.method(), headers);
     if (loseResponse && req.method() === "POST") { loseResponse = false; return route.abort(); }
     await route.fulfill({ status: result.status, contentType: "application/json", body: await result.text() });
   });
@@ -93,10 +112,15 @@ try {
   assert.equal((await read("cellar-log")).filter(e => e.bottle_code === code && e.event_type === "consumed").length, 1);
   await page.fill("#inventory-search", "");
   await click("#open-intake");
-  await page.fill("#intake-producer", "New Estate");
-  await page.fill("#intake-name", "First release");
-  await page.fill("#intake-vintage", "2022");
-  await page.selectOption("#intake-color", "white");
+  await click("#intake-new summary");
+  await page.fill("#intake-country", "Keep");
+  const fixture = await page.locator("#intake-form").screenshot({ type: "jpeg" });
+  await page.setInputFiles("#intake-camera", { name: "example.jpg", mimeType: "image/jpeg", buffer: fixture });
+  await page.locator("#intake-scan-status").getByText(/已填入/).waitFor();
+  assert.equal(await page.inputValue("#intake-producer"), "New Estate");
+  assert.equal(await page.inputValue("#intake-country"), "Keep");
+  assert.equal(await page.inputValue("#intake-volume"), "750");
+  assert.equal((await read("wines")).length, 2);
   await page.fill("#intake-quantity", "2");
   await click("#intake-submit");
   const place = value => click('#intake-slots button[value="' + value + '"]');
@@ -116,11 +140,16 @@ try {
   loseResponse = true;
   await click("#intake-submit");
   await page.locator("#intake-title").getByText("已入库 2 瓶").waitFor();
+  await page.locator("#intake-receipt").getByText(/额度不足/).waitFor();
   assert.equal(await page.locator("#intake-receipt p").count(), 2);
   assert.equal((await read("dashboard")).total_bottles, 3);
   assert.ok(!(await vacancies()).includes(first.location_text));
   await click("#intake-cancel");
   await page.setViewportSize({ width: 1300, height: 900 });
+  await click("#inventory-table [data-research]");
+  await page.locator("#inventory-table").getByText(/Offline verified profile/).waitFor();
+  assert.equal((await read("dashboard")).total_bottles, 3);
+  assert.equal(await page.locator("#inventory-table .wine-research a").count(), 1);
   await click("#open-intake");
   const newWine = (await read("wines")).find(w => w.producer === "New Estate");
   await page.selectOption("#intake-wine", String(newWine.id));
@@ -133,6 +162,7 @@ try {
   await click("#intake-cancel");
   assert.deepEqual(await read("inventory-audit"), { counts: [], locations: [], missing_codes: 0 });
   assert.deepEqual(errors, []);
+  assert.equal(calls, 3);
   console.log("Passed desktop and mobile intake, restock, movement, collision, cancellation, departure and lost response.");
 } finally {
   await browser.close();

@@ -3,6 +3,7 @@ import burgundyInao from "./burgundy-inao.json" with { type: "json" };
 
 import preferences from "./config/recommendation.json" with { type: "json" };
 import { inspectCabinet, slotFromLocation, slotKey, slotLabel } from "./static/cabinet.mjs";
+import { aiSchema, aiEndpoint, attachResearch } from "./wine-ai.mjs";
 
 const CATEGORIES = ["Drink Now", "Cellar", "Business", "Discovery"];
 const COLORS = ["red", "white", "sparkling", "sweet", "fortified"];
@@ -15,6 +16,7 @@ let seedPromise;
 let schemaPromise;
 
 const SCHEMA_STATEMENTS = [
+  ...aiSchema,
   `CREATE TABLE IF NOT EXISTS wine_merge_history (
     target_id INTEGER NOT NULL, original_id INTEGER NOT NULL, original_record TEXT NOT NULL,
     merged_at TEXT DEFAULT CURRENT_TIMESTAMP)`,
@@ -472,6 +474,12 @@ async function receiveStock(request, db, body) {
         WHERE wine_id = (SELECT id FROM wines WHERE ${findWine}) ORDER BY id DESC LIMIT ?) ORDER BY id`)
       .bind(day, prefix, reference, quantity)
   );
+  if (!body.wine_id && body.auto_research === true) {
+    const ml = body.volume_ml ?? null;
+    if (ml !== null && (!Number.isInteger(ml) || ml < 1 || ml > 30000)) problem(400, "Invalid bottle volume");
+    statements.push(db.prepare(`INSERT INTO wine_ai_research(wine_id,status,volume_ml)
+      SELECT id,'queued',? FROM wines WHERE operation_key=?`).bind(ml, prefix));
+  }
   await db.batch(statements);
   return json(await intakeReceipt(db, prefix), 201);
 }
@@ -578,7 +586,7 @@ async function winesWithBottles(env) {
     list.push(bottle);
     bottleMap.set(bottle.wine_id, list);
   }
-  return wines.map(wine => ({ ...wine, bottles: bottleMap.get(wine.id) || [] }));
+  return attachResearch(env.DB, wines.map(wine => ({ ...wine, bottles: bottleMap.get(wine.id) || [] })));
 }
 
 async function ensureSchema(env) {
@@ -1059,7 +1067,7 @@ async function api(request, env, pathname) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, context) {
     const url = new URL(request.url);
     try {
       if (url.pathname === "/api/map-config" && request.method === "GET") {
@@ -1072,12 +1080,13 @@ export default {
       if (url.pathname === "/api/world-wineries" && request.method === "GET") return publicWineries(request, url);
       if (url.pathname.startsWith("/api/")) {
         const origin = request.headers.get("Origin");
-        if (request.method !== "GET" && (url.pathname.startsWith("/api/bottles/") || url.pathname === "/api/intakes") &&
+        if (request.method !== "GET" && (url.pathname.startsWith("/api/bottles/") || url.pathname.startsWith("/api/ai/") || url.pathname === "/api/intakes") &&
             ((origin && origin !== url.origin) || request.headers.get("Sec-Fetch-Site") === "cross-site")) {
           return json({ error: "Cross-site bottle updates are not allowed" }, 403);
         }
         if (!env.DB) return json({ error: "D1 database binding DB is not configured" }, 503);
         await ensureSchema(env);
+        if (url.pathname.startsWith("/api/ai/")) return await aiEndpoint(request, env, url.pathname, preferences, context);
         return await api(request, env, url.pathname);
       }
       return env.ASSETS.fetch(request);
