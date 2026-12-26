@@ -759,6 +759,21 @@ async function refreshAll() {
 
 function wireEvents() {
   wireBottleActions();
+  const intake = $("#open-intake");
+  let openIntake;
+  intake.onclick = async () => {
+    if ($('[data-action="refresh"]').disabled) return toast("请等库存刷新完成后再操作。");
+    intake.disabled = true;
+    try {
+      const module = await import("/intake.mjs");
+      openIntake ??= module.setupIntake({ state, api, loadWines, renderDashboard, loadCellarLog, singaporeDate });
+      await openIntake();
+    } catch {
+      toast("无法读取最新库存，请刷新后再试。");
+    } finally {
+      intake.disabled = false;
+    }
+  };
   $$(".tab").forEach(tab => tab.addEventListener("click", () => {
     $$(".tab").forEach(t => t.classList.remove("active"));
     $$(".view").forEach(v => v.classList.remove("active"));

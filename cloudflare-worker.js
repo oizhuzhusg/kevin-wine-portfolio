@@ -2,7 +2,7 @@ import seedTargets from "./seed-targets.json" with { type: "json" };
 import burgundyInao from "./burgundy-inao.json" with { type: "json" };
 
 import preferences from "./config/recommendation.json" with { type: "json" };
-import { inspectCabinet, slotFromLocation, slotKey } from "./static/cabinet.mjs";
+import { inspectCabinet, slotFromLocation, slotKey, slotLabel } from "./static/cabinet.mjs";
 
 const CATEGORIES = ["Drink Now", "Cellar", "Business", "Discovery"];
 const COLORS = ["red", "white", "sparkling", "sweet", "fortified"];
@@ -401,6 +401,81 @@ async function consumeBottle(db, code, body) {
   return json(result);
 }
 
+function intakeKey(key) {
+  if (!key || !/^[A-Za-z0-9-]{1,64}$/.test(key)) problem(400, "Invalid intake key");
+  return `intake:${key}:`;
+}
+
+async function intakeReceipt(db, prefix) {
+  const rows = (await db.prepare(`SELECT wine_id, bottle_code FROM cellar_events
+    WHERE event_type = 'received' AND operation_key GLOB ? ORDER BY id`).bind(prefix + "*").all()).results;
+  if (!rows.length) problem(404, "Intake not found");
+  return { wine_id: rows[0].wine_id, codes: rows.map(r => r.bottle_code) };
+}
+
+async function receiveStock(request, db, body) {
+  if (typeof body.producer !== "string" || !body.producer.trim() || typeof body.wine_name !== "string" ||
+      !body.wine_name.trim() || ["country", "region", "notes"].some(k => body[k] != null && typeof body[k] !== "string")) {
+    problem(400, "Wine identity and text fields are required");
+  }
+  const prefix = intakeKey(request.headers.get("Idempotency-Key"));
+  const quantity = count(body.quantity, 1);
+  const day = dateValue(body.event_date || today());
+  if (day > today() || quantity > 10000 || !Array.isArray(body.locations) || body.locations.length > quantity ||
+      (body.locations.length < quantity && body.allow_unassigned !== true)) {
+    problem(400, "Invalid intake date, quantity or placements");
+  }
+  const rows = body.locations.map(location => {
+    const slot = typeof location === "string" && slotFromLocation(location);
+    if (!slot || location !== slotLabel(slot)) problem(400, "Invalid cabinet slot");
+    return { location, slot: slotKey(slot) };
+  });
+  await checkPositions(db, rows.map(r => r.slot));
+  while (rows.length < quantity) rows.push({ location: null, slot: null });
+
+  const statements = [requireState(db, "NOT EXISTS (SELECT 1 FROM cellar_events WHERE operation_key GLOB ?)", prefix + "*")];
+  let findWine, reference;
+  if (body.wine_id != null) {
+    reference = count(body.wine_id, 1);
+    findWine = "id = ?";
+    const expected = count(body.expected_inventory);
+    statements.push(consistentWine(db, reference),
+      requireState(db, `EXISTS (SELECT 1 FROM wines WHERE id = ? AND current_inventory = ? AND on_order_inventory = 0
+        AND producer = ? AND wine_name = ? AND vintage IS ?)`, reference, expected, body.producer, body.wine_name, body.vintage ?? null),
+      db.prepare("UPDATE wines SET current_inventory = current_inventory + ?, updated_at = CURRENT_TIMESTAMP WHERE id = ?")
+        .bind(quantity, reference));
+  } else {
+    const producer = body.producer.trim();
+    const name = body.wine_name.trim();
+    const vintage = body.vintage === null ? null : count(body.vintage, 1000);
+    if (!COLORS.includes(body.color) || vintage > Number(today().slice(0, 4))) problem(400, "Invalid color or vintage");
+    reference = prefix;
+    findWine = "operation_key = ?";
+    statements.push(requireState(db, `NOT EXISTS (SELECT 1 FROM wines WHERE trim(producer) = ? COLLATE NOCASE
+        AND trim(wine_name) = ? COLLATE NOCASE AND vintage IS ?)`, producer, name, vintage),
+      db.prepare(`INSERT INTO wines (producer, wine_name, vintage, color, country, region, notes, current_inventory,
+          target_inventory, category_tags, style_tags, operation_key)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, '[]', '[]', ?)`)
+        .bind(producer, name, vintage, body.color, body.country?.trim() || null, body.region?.trim() || null,
+          body.notes?.trim() || null, quantity, reference));
+  }
+  // The batch is atomic. The newest N bottles of this wine are exactly the rows
+  // just inserted, including their trigger-issued codes. Keep a receipt per bottle.
+  statements.push(
+    db.prepare(`INSERT INTO bottles (wine_id, status, location_text, slot_key)
+      SELECT w.id, 'in_stock', json_extract(j.value, '$.location'), json_extract(j.value, '$.slot')
+      FROM wines w, json_each(?) j WHERE w.${findWine} ORDER BY j.key`)
+      .bind(JSON.stringify(rows), reference),
+    db.prepare(`INSERT INTO cellar_events (event_date, event_type, wine_id, bottle_code, quantity, details, operation_key)
+      SELECT ?, 'received', wine_id, bottle_code, 1, COALESCE(location_text, '位置待记录'), ? || id
+      FROM (SELECT id, wine_id, bottle_code, location_text FROM bottles
+        WHERE wine_id = (SELECT id FROM wines WHERE ${findWine}) ORDER BY id DESC LIMIT ?) ORDER BY id`)
+      .bind(day, prefix, reference, quantity)
+  );
+  await db.batch(statements);
+  return json(await intakeReceipt(db, prefix), 201);
+}
+
 async function createPurchase(request, db, body) {
   const quantity = count(body.quantity ?? 1, 1);
   const wineId = count(body.wine_id, 1);
@@ -619,6 +694,9 @@ async function dashboard(env) {
 }
 
 async function api(request, env, pathname) {
+  if (pathname === "/api/intakes" && request.method === "POST") return receiveStock(request, env.DB, await requestBody(request));
+  const receipt = pathname.match(/^\/api\/intakes\/([A-Za-z0-9-]+)$/);
+  if (receipt && request.method === "GET") return json(await intakeReceipt(env.DB, intakeKey(receipt[1])));
   if (pathname === "/api/inventory-audit" && request.method === "GET") return json(await inventoryIssues(env.DB));
   if (pathname === "/api/lookups" && request.method === "GET") return json({ categories: CATEGORIES, colors: COLORS, watchlist: [] });
   if (pathname === "/api/dashboard" && request.method === "GET") return json(await dashboard(env));
@@ -994,7 +1072,7 @@ export default {
       if (url.pathname === "/api/world-wineries" && request.method === "GET") return publicWineries(request, url);
       if (url.pathname.startsWith("/api/")) {
         const origin = request.headers.get("Origin");
-        if (request.method !== "GET" && url.pathname.startsWith("/api/bottles/") &&
+        if (request.method !== "GET" && (url.pathname.startsWith("/api/bottles/") || url.pathname === "/api/intakes") &&
             ((origin && origin !== url.origin) || request.headers.get("Sec-Fetch-Site") === "cross-site")) {
           return json({ error: "Cross-site bottle updates are not allowed" }, 403);
         }

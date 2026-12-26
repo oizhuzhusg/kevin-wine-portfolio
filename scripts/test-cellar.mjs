@@ -287,6 +287,42 @@ test("voided bottles keep their identity without counting as consumed or in stoc
   assert.equal((await stock(wine.id)).bottles[0].status, "voided");
 });
 
+test("physical intake spans cabinets and retry never duplicates bottles or purchases", async () => {
+  const intake = { ...sample, wine_name: "Mixed slots", color: "white", notes: "Gift", quantity: 2,
+    locations: ["Kadeka · 第3层 · 位置1", "EuroCave · 第2层 · 前排 · 位置2"] };
+  const purchases = scalar("SELECT COUNT(*) FROM purchases");
+  const result = await call("intakes", intake, "POST", 201, "first-batch");
+  assert.deepEqual(await call("intakes/first-batch"), result);
+  const wine = await stock(result.wine_id);
+  assert.equal(wine.current_inventory, 2);
+  assert.deepEqual(wine.bottles.map(b => b.bottle_code), result.codes);
+  assert.deepEqual(wine.bottles.map(b => b.location_text), intake.locations);
+  assert.equal((await call("cellar-log")).filter(e => result.codes.includes(e.bottle_code)).length, 2);
+  const extra = { ...intake, wine_id: wine.id, expected_inventory: 2, notes: "Do not replace", quantity: 1,
+    locations: [], allow_unassigned: true };
+  await call("intakes", extra, "POST", 409, "first-batch");
+  await call("intakes", extra, "POST", 201, "next-batch");
+  await call("intakes", extra, "POST", 409, "stale");
+  const updated = await stock(wine.id);
+  assert.equal(updated.notes, "Gift");
+  assert.equal(updated.current_inventory, 3);
+  assert.equal(updated.bottles[2].location_text, null);
+  assert.equal(scalar("SELECT COUNT(*) FROM purchases"), purchases);
+  await call("intakes", { ...intake, quantity: 1, locations: [], allow_unassigned: true }, "POST", 409, "duplicate-wine");
+});
+
+test("intake rejects occupied, duplicate, invalid and incomplete placements without partial writes", async () => {
+  const base = { ...sample, wine_name: "Rejected", color: "red", quantity: 2 };
+  const free = "Kadeka · 第3层 · 位置2";
+  const before = (await call("bottles")).length;
+  for (const [locations, status] of [[[free, free], 409], [[free, "Kadeka · 第3层 · 位置1"], 409],
+    [[free, "EuroCave · 第4层 · 下层 · 后排 · 位置7"], 400], [[free], 400], [[free, null], 400]]) {
+    await call("intakes", { ...base, locations }, "POST", status, "bad-batch");
+  }
+  assert.equal((await call("bottles")).length, before);
+  assert.equal((await call("wines")).some(w => w.wine_name === base.wine_name), false);
+});
+
 test("legacy mismatch is reported without silent repair", async () => {
   assert.deepEqual(await call("inventory-audit"), { counts: [], locations: [], missing_codes: 0 });
   const wine = await add();

@@ -58,7 +58,10 @@
 
       <section id="inventory" class="view">
         <div class="toolbar">
-          <h2>Inventory</h2>
+          <div class="inventory-title">
+            <h2>Inventory</h2>
+            <button type="button" id="open-intake">＋ 入库</button>
+          </div>
           <div class="filters">
             <input id="inventory-search" placeholder="搜索瓶号、酒款、生产者或产区" />
             <select id="filter-cabinet"><option value="">全部酒柜</option><option value="EuroCave">EuroCave</option><option value="Kadeka">Kadeka</option><option value="unassigned">待记录位置</option></select>
@@ -168,6 +171,60 @@
 
     </main>
 
+    <dialog id="intake-dialog" aria-labelledby="intake-title">
+      <form id="intake-form">
+        <h2 id="intake-title">酒款入库</h2>
+        <section id="intake-info">
+          <label>酒款
+            <select id="intake-wine"><option value="">新增酒款</option></select>
+          </label>
+          <div id="intake-new">
+            <label>生产者 / 酒庄<input id="intake-producer" required maxlength="200" /></label>
+            <label>酒款名称<input id="intake-name" required maxlength="300" /></label>
+            <div class="intake-pair">
+              <label>年份<input id="intake-vintage" type="number" inputmode="numeric" required min="1000" placeholder="如 2020" /></label>
+              <label>类型<select id="intake-color" required>
+                <option value="">请选择</option>
+                <option value="red">红葡萄酒</option><option value="white">白葡萄酒</option>
+                <option value="sparkling">起泡酒</option><option value="sweet">甜酒</option>
+                <option value="fortified">加强酒</option>
+              </select></label>
+            </div>
+            <label class="intake-check"><input id="intake-nv" type="checkbox" />无年份（NV）</label>
+            <details>
+              <summary>产地与备注（选填）</summary>
+              <div class="intake-pair">
+                <label>国家<input id="intake-country" maxlength="100" /></label>
+                <label>产区<input id="intake-region" maxlength="200" /></label>
+              </div>
+              <label>备注<textarea id="intake-notes" rows="2" placeholder="来源、赠送人或购入信息"></textarea></label>
+            </details>
+          </div>
+          <div class="intake-pair">
+            <label>入库数量（瓶）<input type="number" inputmode="numeric" id="intake-quantity" value="1" min="1" max="10000" required /></label>
+            <label>入库日期（新加坡）<input id="intake-date" type="date" required /></label>
+          </div>
+          <p class="hint">仅登记已收到的酒，不会生成采购订单。已有在途订单请通过原订单确认到货。</p>
+        </section>
+        <section id="intake-place" hidden>
+          <div id="intake-summary" class="bottle-summary"></div>
+          <strong id="intake-progress" role="status"></strong>
+          <div id="intake-slots"></div>
+          <ol id="intake-selected" aria-label="已选位置"></ol>
+          <label id="intake-pending" class="intake-check">
+            <input id="intake-allow" type="checkbox" /><span></span>
+          </label>
+          <p class="hint">按选中顺序分配瓶号。请核对实际存放位置后确认。</p>
+        </section>
+        <section id="intake-receipt" hidden></section>
+        <div id="intake-error" role="alert"></div>
+        <div class="bottle-footer">
+          <button type="button" id="intake-cancel">取消</button>
+          <button type="button" id="intake-back" hidden>上一步</button>
+          <button type="submit" id="intake-submit">下一步 · 选空位</button>
+        </div>
+      </form>
+    </dialog>
     <dialog id="bottle-dialog" aria-labelledby="bottle-heading">
       <form id="bottle-form">
         <h2 id="bottle-heading"></h2>

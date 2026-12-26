@@ -8,8 +8,8 @@ import worker from "../cloudflare-worker.js";
 const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_MODULE || "playwright");
 const origin = "https://cellar.invalid";
 const DB = localDatabase();
-const request = (path, body, method = body ? "POST" : "GET") => worker.fetch(
-  new Request(origin + "/api/" + path, { method, body: JSON.stringify(body) }), { DB });
+const request = (path, body, method = body ? "POST" : "GET", headers) => worker.fetch(
+  new Request(origin + "/api/" + path, { method, headers, body: JSON.stringify(body) }), { DB });
 const read = async path => (await request(path)).json();
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH, headless: true });
 try {
@@ -32,10 +32,10 @@ try {
     if (url.origin !== origin) return route.abort();
     if (!url.pathname.startsWith("/api/")) {
       const file = url.pathname === "/" ? "index.html" : url.pathname.slice(1);
-      if (!["index.html", "styles.css", "app.js", "cabinet.mjs"].includes(file)) return route.abort();
+      if (!["index.html", "styles.css", "app.js", "cabinet.mjs", "intake.mjs"].includes(file)) return route.abort();
       return route.fulfill({ path: fileURLToPath(new URL("../static/" + file, import.meta.url)) });
     }
-    const result = await request(url.pathname.slice(5), req.postData() ? req.postDataJSON() : undefined, req.method());
+    const result = await request(url.pathname.slice(5), req.postData() ? req.postDataJSON() : undefined, req.method(), req.headers());
     if (loseResponse && req.method() === "POST") { loseResponse = false; return route.abort(); }
     await route.fulfill({ status: result.status, contentType: "application/json", body: await result.text() });
   });
@@ -91,9 +91,49 @@ try {
   assert.ok((await vacancies()).includes(second.location_text));
   assert.equal((await read("dashboard")).total_bottles, 1);
   assert.equal((await read("cellar-log")).filter(e => e.bottle_code === code && e.event_type === "consumed").length, 1);
+  await page.fill("#inventory-search", "");
+  await click("#open-intake");
+  await page.fill("#intake-producer", "New Estate");
+  await page.fill("#intake-name", "First release");
+  await page.fill("#intake-vintage", "2022");
+  await page.selectOption("#intake-color", "white");
+  await page.fill("#intake-quantity", "2");
+  await click("#intake-submit");
+  const place = value => click('#intake-slots button[value="' + value + '"]');
+  const nextSlot = "EuroCave · 第1层 · 前排 · 位置2";
+  await place(first.location_text);
+  assert.ok(await page.locator("#intake-submit").isDisabled());
+  await place(nextSlot);
+  assert.equal(await page.locator("#intake-selected li").count(), 2);
+  assert.ok((await page.locator("#intake-selected").textContent()).includes(first.location_text));
+  assert.ok(await page.locator("#intake-dialog").evaluate(el => el.scrollWidth <= el.clientWidth));
+  await request("bottles/" + second.bottle_code, { location_text: nextSlot }, "PATCH");
+  await click("#intake-submit");
+  await page.locator("#intake-error").getByText(/占用/).waitFor();
+  assert.equal((await read("wines")).length, 2);
+  assert.ok(await page.locator("#intake-submit").isDisabled());
+  await place("EuroCave · 第1层 · 前排 · 位置3");
+  loseResponse = true;
+  await click("#intake-submit");
+  await page.locator("#intake-title").getByText("已入库 2 瓶").waitFor();
+  assert.equal(await page.locator("#intake-receipt p").count(), 2);
+  assert.equal((await read("dashboard")).total_bottles, 3);
+  assert.ok(!(await vacancies()).includes(first.location_text));
+  await click("#intake-cancel");
+  await page.setViewportSize({ width: 1300, height: 900 });
+  await click("#open-intake");
+  const newWine = (await read("wines")).find(w => w.producer === "New Estate");
+  await page.selectOption("#intake-wine", String(newWine.id));
+  await click("#intake-submit");
+  await page.check("#intake-allow");
+  await click("#intake-submit");
+  await page.locator("#intake-title").getByText("已入库 1 瓶").waitFor();
+  assert.equal((await read("wines")).find(w => w.id === newWine.id).current_inventory, 3);
+  assert.equal((await read("wines")).length, 3);
+  await click("#intake-cancel");
   assert.deepEqual(await read("inventory-audit"), { counts: [], locations: [], missing_codes: 0 });
   assert.deepEqual(errors, []);
-  console.log("Passed desktop and mobile bottle actions, collision race, cancellation, release and lost response.");
+  console.log("Passed desktop and mobile intake, restock, movement, collision, cancellation, departure and lost response.");
 } finally {
   await browser.close();
   DB.close();
