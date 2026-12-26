@@ -74,6 +74,41 @@ test("departure releases the original slot once and retains previous feedback on
   assert.ok((await call("cellar-log")).some(row => row.event_type === "moved" && row.details.includes(position)));
 });
 
+test("stale bottle dialogs cannot move or remove a bottle after another edit", async () => {
+  const wine = await add({ current_inventory: 1 });
+  const [b] = (await stock(wine.id)).bottles;
+  const path = "bottles/" + b.bottle_code;
+  const original = { expected_wine_id: wine.id, expected_location: b.location_text };
+  const location = "Kadeka · 第2层 · 位置2";
+  await call(path, { ...original, location_text: location }, "PATCH");
+  await call(path, { ...original, location_text: null }, "PATCH", 409);
+  await call(path + "/consume", original, "POST", 409);
+  await call(path + "/consume", { expected_wine_id: wine.id + 1 }, "POST", 409);
+  assert.equal((await stock(wine.id)).current_inventory, 1);
+  assert.equal((await stock(wine.id)).bottles[0].location_text, location);
+  const result = await call(path + "/consume", { expected_location: location, departure_reason: "赠送" });
+  assert.equal(result.released_location_text, location);
+  assert.equal(result.tasting_notes, null);
+  assert.equal((await stock(wine.id)).current_inventory, 0);
+  const log = (await call("cellar-log")).find(e => e.event_type === "consumed" && e.bottle_code === b.bottle_code);
+  assert.equal(log.details, "赠送 · 释放位置 · " + location);
+});
+
+test("simultaneous moves into the same position leave exactly one occupant", async () => {
+  const wine = await add({ current_inventory: 2 });
+  const pair = (await stock(wine.id)).bottles;
+  const location = "Kadeka · 第2层 · 位置3";
+  const responses = await Promise.all(pair.map(b => worker.fetch(new Request("https://test.invalid/api/bottles/" + b.bottle_code,
+    { method: "PATCH", body: JSON.stringify({ location_text: location }) }), { DB })));
+  assert.deepEqual(responses.map(r => r.status).sort(), [200, 409]);
+  const stored = (await stock(wine.id)).bottles;
+  const occupant = stored.find(b => b.location_text === location);
+  const other = stored.find(b => b.location_text !== location);
+  const error = await call("bottles/" + other.bottle_code, { location_text: location }, "PATCH", 409);
+  assert.ok(error.error.includes(occupant.bottle_code));
+  assert.equal((await call("cellar-log")).filter(e => e.wine_id === wine.id && e.event_type === "moved").length, 1);
+});
+
 test("out-of-order delivery keeps purchase identity and simultaneous requests count only once", async () => {
   const wine = await add();
   const body = { ...purchase, wine_id: wine.id };

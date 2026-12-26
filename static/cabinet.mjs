@@ -76,4 +76,4 @@ function inspectCabinet(bottles) {
   return { occupied, issues, vacancies: allCabinetSlots().filter(slot => !occupied.has(slotKey(slot))) };
 }
 
-export { slotFromLocation, slotLabel, slotKey, inspectCabinet };
+export { allCabinetSlots, slotFromLocation, slotLabel, slotKey, inspectCabinet };

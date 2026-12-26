@@ -30,7 +30,7 @@ function toast(message) {
 async function api(path, options = {}) {
   const res = await fetch(path, options);
   const data = await res.json();
-  if (!res.ok) throw new Error(data.error || `Request failed: ${res.status}`);
+  if (!res.ok) throw Object.assign(new Error(data.error || `Request failed: ${res.status}`), { status: res.status });
   return data;
 }
 
@@ -64,7 +64,7 @@ async function loadLookups() {
 
 async function loadWines() {
   state.inventoryLoaded = false;
-  state.wines = await api("/api/wines");
+  state.wines = await api("/api/wines", { cache: "no-store", signal: AbortSignal.timeout?.(15000) });
   state.inventoryLoaded = true;
   renderInventory();
   renderWineMap();
@@ -82,7 +82,7 @@ async function loadTastingEvents() {
 }
 
 async function renderDashboard() {
-  const data = await api("/api/dashboard");
+  const data = await api("/api/dashboard", { cache: "no-store", signal: AbortSignal.timeout?.(15000) });
   const colorTargets = data.targets.color_targets;
   const catTargets = data.targets.category_targets;
   $("#dashboard-content").innerHTML = `
@@ -213,14 +213,13 @@ function renderInventory() {
   renderTable($("#inventory-table"), [
     { label: "Producer", key: "producer" },
     { label: "Wine", render: r => `${escapeHtml(r.wine_name)}<br><span class="hint">${escapeHtml(r.appellation || r.region || "")}</span>` },
-    { label: "Color", key: "color" },
     { label: "Vintage", key: "vintage" },
+    { label: "瓶号 / 位置 / 操作", render: r => storageLocation(r) },
+    { label: "Color", key: "color" },
     { label: "Use", render: r => r.category_tags.map(t => `<span class="tag">${escapeHtml(t)}</span>`).join("") },
     { label: "Profile", render: r => `<span class="hint">${escapeHtml(r.portfolio_role_reason || "")}<br>${escapeHtml(r.wine_introduction || "")}</span>` },
     { label: "Rating", render: r => scoreDisplay(r.personal_score) },
-    { label: "瓶号", render: r => bottleCodes(r) },
     { label: "Status", render: r => inventoryStatus(r) },
-    { label: "Location", render: r => storageLocation(r) },
     { label: "Target", key: "target_inventory" },
     { label: "Best Window", render: r => `${escapeHtml(r.drinking_window_start || "-")}-${escapeHtml(r.drinking_window_end || "-")}` },
     { label: "酒局", render: r => tastingEventLabel(r.id) },
@@ -280,6 +279,7 @@ function tastingEventLabel(wineId) {
 }
 
 function renderMobileInventory(rows) {
+  const expanded = new Set($$(".inventory-mobile-card[open]").map(card => card.dataset.wine));
   const year = Number(singaporeDate().slice(0, 4));
   $("#inventory-mobile-list").innerHTML = rows.map(wine => {
     const window = `${escapeHtml(wine.drinking_window_start || "-")}-${escapeHtml(wine.drinking_window_end || "-")}`;
@@ -291,7 +291,7 @@ function renderMobileInventory(rows) {
           ? "已过主要适饮期"
           : "现在适饮";
     return `
-      <details class="inventory-mobile-card">
+      <details class="inventory-mobile-card" data-wine="${escapeHtml(wine.id)}" ${expanded.has(String(wine.id)) ? "open" : ""}>
         <summary>
           <span class="mobile-wine-producer">${escapeHtml(wine.producer)}</span>
           <span class="mobile-wine-name">${escapeHtml(wine.wine_name)}</span>
@@ -300,11 +300,10 @@ function renderMobileInventory(rows) {
           <span class="mobile-window-status">${drinkingStatus}</span>
         </summary>
         <div class="mobile-wine-details">
+          <div class="mobile-detail-block">${storageLocation(wine)}</div>
           <div class="mobile-detail-row"><span>最佳适饮期</span><strong>${window}</strong></div>
           <div class="mobile-detail-row"><span>酒局计划</span><span>${tastingEventLabel(wine.id)}</span></div>
           <div class="mobile-detail-row"><span>状态 / 目标</span><span>${inventoryStatus(wine)} / ${escapeHtml(wine.target_inventory || 0)}</span></div>
-          <div class="mobile-detail-row"><span>酒柜位置</span><strong>${storageLocation(wine)}</strong></div>
-          <div class="mobile-detail-row"><span>独立编号</span><strong>${bottleCodes(wine)}</strong></div>
           <div class="mobile-detail-row"><span>评分</span>${scoreDisplay(wine.personal_score)}</div>
           <div class="mobile-detail-block"><span>酒款定位</span><p>${escapeHtml(wine.portfolio_role_reason || "-")}</p></div>
           <div class="mobile-detail-block"><span>酒款介绍</span><p>${escapeHtml(wine.wine_introduction || "-")}</p></div>
@@ -333,31 +332,206 @@ function inventoryStatus(wine) {
   return parts.join(" ") || '<span class="hint">无库存</span>';
 }
 
-function bottleCodes(wine) {
-  const bottles = (wine.bottles || []).filter(b => b.status === "in_stock" || b.status === "on_order");
+function storageLocation(wine) {
+  const bottles = (wine.bottles || []).filter(b => ["in_stock", "on_order"].includes(b.status));
   if (!bottles.length) return '<span class="hint">瓶号待核对</span>';
-  return bottles.map(bottle => `<span class="bottle-code" title="${escapeHtml(bottle.location_text || bottle.status)}">${escapeHtml(bottle.bottle_code || "编号待核对")}</span>`).join(" ");
+  return `<div class="bottle-location-list">${bottles.map(b => {
+    const code = escapeHtml(b.bottle_code || "编号待核对");
+    const stock = b.status === "in_stock";
+    const location = stock ? (b.location_text || "位置待记录") : "运输中";
+    return `<div class="bottle-location-item">
+      <code>${code}</code><span>${escapeHtml(location)}</span>
+      ${stock && b.bottle_code ? `<div class="bottle-actions" data-code="${code}">
+        <button type="button" data-operation="move" aria-label="移位 ${code}">移位</button>
+        <button type="button" data-operation="depart" aria-label="出库 ${code}">出库</button>
+      </div>` : ""}
+    </div>`;
+  }).join("")}</div>`;
 }
 
-function storageLocation(wine) {
-  const storedBottles = (wine.bottles || [])
-    .filter(bottle => bottle.status === "in_stock");
-  if (storedBottles.length) {
-    return `<span class="bottle-location-list">${storedBottles.map(bottle => `
-      <span class="bottle-location-item"><code>${escapeHtml(bottle.bottle_code)}</code><span>${escapeHtml(bottle.location_text || "待记录")}</span></span>
-    `).join("")}</span>`;
+function wireBottleActions() {
+  const dialog = $("#bottle-dialog");
+  const form = $("#bottle-form");
+  const confirm = $("#bottle-confirm");
+  const cancel = $("#bottle-cancel");
+  const fields = $("#move-fields");
+  const unit = $("#move-unit");
+  const row = $("#move-row");
+  const quick = $("#free-slot");
+  const preview = $("#move-preview");
+  const error = $("#bottle-error");
+  const date = $("#departure-date");
+  const slots = cabinet.allCabinetSlots();
+  const label = cabinet.slotLabel;
+  const rowLabel = slot => label(slot).split(" · ").slice(1, -1).join(" · ");
+  const findSlot = key => slots.find(s => cabinet.slotKey(s) === key);
+  const wineName = w => [w.producer, w.wine_name, w.vintage].filter(Boolean).join(" · ");
+  const findWine = code => state.wines.find(w => w.bottles.some(b => b.bottle_code === code));
+  let bottle, moving, occupied, target, busy = false;
+
+  function showRow(selected) {
+    target = null;
+    confirm.disabled = true;
+    quick.value = "";
+    preview.classList.remove("conflict");
+    preview.textContent = "请选择位置，点已占位置可查看酒款。";
+    const buttons = slots.filter(s => s.unit === unit.value && rowLabel(s) === row.value).map(s => {
+      const key = cabinet.slotKey(s);
+      const code = occupied.get(key);
+      const current = code === bottle.bottle_code;
+      const status = current ? "原位" : code ? "已占" : "空位";
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.state = current ? "current" : code ? "occupied" : "free";
+      button.setAttribute("aria-pressed", String(selected === key));
+      button.setAttribute("aria-label", `位置${s.position} ${status}`);
+      button.innerHTML = `<b>${s.position}</b><small>${status}</small>`;
+      button.onclick = () => {
+        showRow(key);
+        $("#move-positions [aria-pressed=true]").focus({ preventScroll: true });
+      };
+      if (key === selected) {
+        if (code) {
+          preview.classList.add("conflict");
+          preview.textContent = current ? "这是本瓶原位，请选其他位置。" :
+            `位置${s.position} 已由 ${code} · ${wineName(findWine(code))} 占用，请选其他位置。`;
+        } else {
+          const annotation = bottle.location_text?.match(/\s*·\s*留[给給]\s*[^·\r\n]+$/u)?.[0] || "";
+          target = label(s) + annotation;
+          quick.value = key;
+          preview.textContent = `移至 ${target}。请在实际移动后确认。`;
+          confirm.disabled = false;
+        }
+      }
+      return button;
+    });
+    $("#move-positions").replaceChildren(...buttons);
   }
-  if (!wine.storage_unit || !wine.storage_shelf) {
-    return Number(wine.on_order_inventory || 0) ? '<span class="hint">到货后记录</span>' : '<span class="hint">待记录</span>';
+
+  function showUnit(slot) {
+    if (slot) unit.value = slot.unit;
+    const rows = new Set(slots.filter(s => s.unit === unit.value).map(rowLabel));
+    row.replaceChildren(...Array.from(rows, name => new Option(name, name)));
+    if (slot) row.value = rowLabel(slot);
+    showRow();
   }
-  const row = { front: "前排", back: "后排" }[wine.storage_row] || wine.storage_row;
-  const stack = { top: "上层", upper: "上层", bottom: "下层", lower: "下层" }[wine.storage_stack] || wine.storage_stack;
-  const parts = [escapeHtml(wine.storage_unit), `第 ${escapeHtml(wine.storage_shelf)} 层`];
-  if (stack) parts.push(escapeHtml(stack));
-  if (row) parts.push(escapeHtml(row));
-  if (wine.storage_positions) parts.push(`位置 ${escapeHtml(wine.storage_positions)}`);
-  else if (wine.storage_slot) parts.push(`位置 ${escapeHtml(wine.storage_slot)}`);
-  return `<span class="storage-location">${parts.join(" · ")}</span>`;
+
+  function prepareMove() {
+    const layout = cabinet.inspectCabinet(state.wines.flatMap(w => w.bottles));
+    occupied = layout.occupied;
+    quick.replaceChildren(new Option(layout.vacancies.length ? "选择空位，或按层查看" : "暂无空位", ""),
+      ...layout.vacancies.map(s => new Option(label(s), cabinet.slotKey(s))));
+    showUnit(cabinet.slotFromLocation(bottle.location_text));
+  }
+
+  unit.onchange = () => showUnit();
+  row.onchange = () => showRow();
+  quick.onchange = () => {
+    const key = quick.value;
+    if (key) showUnit(findSlot(key));
+    showRow(key);
+  };
+  cancel.onclick = () => dialog.close();
+  dialog.oncancel = event => { if (busy) event.preventDefault(); };
+
+  $("#inventory").addEventListener("click", event => {
+    const action = event.target.closest("[data-operation]");
+    if (!action || busy || dialog.open) return;
+    if ($('[data-action="refresh"]').disabled) return toast("请等库存刷新完成后再操作。");
+    if (!state.inventoryLoaded) return toast("库存未更新，请先刷新。");
+    const code = action.closest("[data-code]").dataset.code;
+    const wine = findWine(code);
+    bottle = wine?.bottles.find(b => b.bottle_code === code);
+    if (bottle?.status !== "in_stock") return toast("请刷新库存后再核对瓶号。");
+    moving = action.dataset.operation === "move";
+    form.reset();
+    fields.hidden = !moving;
+    $("#departure-fields").hidden = moving;
+    date.disabled = moving;
+    date.max = date.value = singaporeDate();
+    const title = moving ? "移位" : "出库";
+    $("#bottle-heading").textContent = `${title} · ${code}`;
+    $("#bottle-wine").textContent = wineName(wine);
+    $("#bottle-source").textContent = `当前位置 · ${bottle.location_text || "待记录"}`;
+    const plans = upcomingEvents().filter(e => e.wines.some(w => w.bottle_code === code));
+    $("#bottle-plan").textContent = plans.map(e => `已安排 ${e.event_date} · ${e.title}`).join(" / ");
+    $("#departure-impact").textContent = `确认后本款库存从 ${wine.current_inventory} 瓶减至 ${wine.current_inventory - 1} 瓶。` +
+      (cabinet.slotFromLocation(bottle.location_text) ? "原位将自动空出。" : "") + "瓶号和历史记录会保留。";
+    error.textContent = "";
+    confirm.textContent = `确认${title}`;
+    confirm.disabled = false;
+    if (moving) prepareMove();
+    dialog.showModal();
+  });
+
+  form.onsubmit = async event => {
+    event.preventDefault();
+    if (busy || confirm.disabled || (moving && !target)) return;
+    const code = bottle.bottle_code;
+    const before = findWine(code);
+    const payload = { expected_location: bottle.location_text, expected_wine_id: before.id };
+    if (moving) Object.assign(payload, { location_text: target, event_date: singaporeDate() });
+    else Object.assign(payload, { consumed_at: date.value, departure_reason: $("#departure-reason").value });
+    busy = true;
+    form.inert = true;
+    confirm.disabled = true;
+    error.textContent = "";
+    const text = confirm.textContent;
+    confirm.textContent = "核对中…";
+    try {
+      let failure;
+      try {
+        await api(`/api/bottles/${encodeURIComponent(code)}${moving ? "" : "/consume"}`, {
+          method: moving ? "PATCH" : "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload), signal: AbortSignal.timeout?.(15000)
+        });
+      } catch (err) { failure = err; }
+      // A lost response may still mean a committed write. Never retry blindly.
+      await loadWines();
+      const after = findWine(code);
+      const current = after?.bottles.find(b => b.bottle_code === code);
+      const matches = after?.id === before.id && (moving
+        ? current.status === "in_stock" && current.location_text === target
+        : current.status === "consumed" && current.released_location_text === bottle.location_text &&
+          current.consumed_at === payload.consumed_at &&
+          current.location_text === payload.departure_reason + " · " + payload.consumed_at);
+      const count = before.current_inventory - (moving ? 0 : 1);
+      const layout = cabinet.inspectCabinet(state.wines.flatMap(w => w.bottles));
+      const source = cabinet.slotFromLocation(bottle.location_text);
+      const released = source && !layout.occupied.has(cabinet.slotKey(source));
+      const key = moving && cabinet.slotKey(cabinet.slotFromLocation(target));
+      const owner = key && layout.occupied.get(key);
+      const accurate = matches && after.current_inventory === count &&
+        (!moving || owner === code) &&
+        after.bottles.filter(b => b.status === "in_stock").length === count;
+      const updated = await Promise.allSettled([renderDashboard(), loadCellarLog()]);
+      if (updated.some(r => r.status === "rejected")) {
+        $("#refresh-error").textContent = "总览或流转记录未更新，请刷新。";
+        $("#refresh-error").hidden = false;
+      }
+      if (!accurate || failure?.status) {
+        if (owner && owner !== code && current?.status === "in_stock" && current.location_text === bottle.location_text) {
+          prepareMove();
+          showUnit(findSlot(key));
+          showRow(key);
+          return;
+        }
+        fields.hidden = $("#departure-fields").hidden = true;
+        error.textContent = "库存或位置已变化，无法确认本次操作。请关闭后核对最新记录。";
+        return;
+      }
+      dialog.close();
+      const result = moving ? `${code} 已移至 ${target}` : `${code} 已出库，本款剩余 ${count} 瓶`;
+      toast(result + (released ? "，原位已空出" : source ? "，原位已有其他酒" : ""));
+    } catch {
+      fields.hidden = $("#departure-fields").hidden = true;
+      error.textContent = "无法核对操作结果，请关闭并刷新库存，勿重复提交。";
+    } finally {
+      busy = false;
+      form.inert = false;
+      confirm.textContent = text;
+    }
+  };
 }
 
 const cellarEventLabel = type => ({
@@ -370,7 +544,7 @@ const cellarEventLabel = type => ({
 }[type] || type);
 
 async function loadCellarLog() {
-  state.cellarLog = await api("/api/cellar-log");
+  state.cellarLog = await api("/api/cellar-log", { cache: "no-store", signal: AbortSignal.timeout?.(15000) });
   renderCellarLog();
 }
 
@@ -584,6 +758,7 @@ async function refreshAll() {
 }
 
 function wireEvents() {
+  wireBottleActions();
   $$(".tab").forEach(tab => tab.addEventListener("click", () => {
     $$(".tab").forEach(t => t.classList.remove("active"));
     $$(".view").forEach(v => v.classList.remove("active"));

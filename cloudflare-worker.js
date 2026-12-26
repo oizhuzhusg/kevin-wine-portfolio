@@ -332,24 +332,27 @@ async function inventoryIssues(db) {
 }
 
 function positionKey(location) {
-  if (!/^(EuroCave|Kadeka)/i.test(String(location || "").trim())) return null;
+  if (location != null && typeof location !== "string") problem(400, "Invalid location");
+  if (!/^(EuroCave|Kadeka)/i.test(String(location || "").normalize("NFKC").trim())) return null;
   const slot = slotFromLocation(location);
   if (!slot) problem(400, "Invalid or incomplete cabinet position");
   return slotKey(slot);
 }
 
-// Legacy locations have no slot_key. Validate them without rewriting them.
-// The partial unique index serializes simultaneous claims on new positions.
+// Include legacy text and indexed positions so the UI can name the occupant.
+// The partial unique index still serializes simultaneous claims.
 async function checkPositions(db, keys, exceptCode) {
   const wanted = new Set(keys.filter(Boolean));
   if (!wanted.size) return;
   if (wanted.size !== keys.filter(Boolean).length) problem(409, "Duplicate cabinet position");
-  const existing = (await db.prepare(`SELECT bottle_code, location_text FROM bottles
-    WHERE status = 'in_stock' AND slot_key IS NULL AND location_text IS NOT NULL`).all()).results;
+  const existing = (await db.prepare(`SELECT bottle_code, location_text, slot_key FROM bottles
+    WHERE status = 'in_stock' AND (slot_key IS NOT NULL OR location_text IS NOT NULL)`).all()).results;
   for (const bottle of existing) {
     if (exceptCode && bottle.bottle_code === exceptCode) continue;
     const slot = slotFromLocation(bottle.location_text);
-    if (slot && wanted.has(slotKey(slot))) problem(409, "Position occupied by " + bottle.bottle_code);
+    if (wanted.has(bottle.slot_key) || (slot && wanted.has(slotKey(slot)))) {
+      problem(409, "Position occupied by " + bottle.bottle_code);
+    }
   }
 }
 
@@ -359,16 +362,29 @@ function operationKey(request) {
   return key;
 }
 
+function checkBottleSnapshot(bottle, body) {
+  if (("expected_location" in body && body.expected_location !== bottle.location_text) ||
+      ("expected_wine_id" in body && body.expected_wine_id !== bottle.wine_id)) {
+    problem(409, "Bottle changed. Refresh inventory");
+  }
+}
+
 async function consumeBottle(db, code, body) {
   const read = () => db.prepare("SELECT * FROM bottles WHERE bottle_code = ?").bind(code).first();
   const bottle = await read();
   if (!bottle) problem(404, "Bottle not found");
   if (bottle.status === "consumed") return json(bottle);
   if (bottle.status !== "in_stock") problem(409, "Only in-stock bottles can leave the cellar");
+  checkBottleSnapshot(bottle, body);
+  const reason = body.departure_reason ?? "已饮用";
+  if (!["已出库", "已饮用", "赠送", "带出", "酒塞污染"].includes(reason)) problem(400, "Invalid departure reason");
   const day = dateValue(body.consumed_at ?? today());
   const score = feedbackScore(body.tasting_score);
   const notes = String(body.tasting_notes ?? "").trim() ? body.tasting_notes : null;
   await db.batch([
+    requireState(db, `EXISTS (SELECT 1 FROM bottles WHERE id = ? AND wine_id = ?
+      AND (status = 'consumed' OR (status = 'in_stock' AND location_text IS ?)))`,
+      bottle.id, bottle.wine_id, bottle.location_text),
     consistentWine(db, bottle.wine_id),
     db.prepare(`UPDATE wines SET current_inventory = current_inventory - 1,
         personal_score = COALESCE(?, personal_score), updated_at = CURRENT_TIMESTAMP
@@ -378,7 +394,7 @@ async function consumeBottle(db, code, body) {
         location_text = ?, slot_key = NULL, consumed_at = ?, tasting_score = COALESCE(?, tasting_score),
         tasting_notes = COALESCE(?, tasting_notes), updated_at = CURRENT_TIMESTAMP
       WHERE bottle_code = ? AND wine_id = ? AND status = 'in_stock'`)
-      .bind("已饮用 · " + day, day, score, notes, code, bottle.wine_id)
+      .bind(reason + " · " + day, day, score, notes, code, bottle.wine_id)
   ]);
   const result = await read();
   if (result?.status !== "consumed") problem(409, "Bottle changed during departure");
@@ -683,9 +699,12 @@ async function api(request, env, pathname) {
         WHERE purchases.fulfillment_status = 'delivered'
         UNION ALL
         SELECT bottles.consumed_at, 'consumed', bottles.wine_id, bottles.bottle_code, 1,
-          CASE WHEN bottles.released_location_text IS NOT NULL
-            THEN '释放位置 · ' || bottles.released_location_text
-            ELSE NULL END,
+          CASE WHEN bottles.location_text LIKE '% · ' || bottles.consumed_at
+            THEN substr(bottles.location_text, 1, instr(bottles.location_text, ' · ') - 1)
+            ELSE '出库' END ||
+          CASE WHEN bottles.released_location_text IS NOT NULL AND bottles.released_location_text NOT IN ('', '待输入', '待记录')
+            THEN ' · 释放位置 · ' || bottles.released_location_text
+            ELSE '' END,
           bottles.updated_at, wines.producer, wines.wine_name, wines.vintage
         FROM bottles JOIN wines ON wines.id = bottles.wine_id
         WHERE bottles.status = 'consumed'
@@ -776,6 +795,7 @@ async function api(request, env, pathname) {
     if (!existing) return json({ error: "Bottle not found" }, 404);
     const body = await requestBody(request);
     if (existing.status === "voided") problem(409, "Voided records are read-only");
+    checkBottleSnapshot(existing, body);
     if ("status" in body && body.status !== existing.status) problem(409, "Use the purchase or departure operation");
     const entries = Object.entries(body).filter(([key]) => ["location_text", "consumed_at", "tasting_score", "tasting_notes"].includes(key));
     if (!entries.length) {
@@ -973,6 +993,11 @@ export default {
       }
       if (url.pathname === "/api/world-wineries" && request.method === "GET") return publicWineries(request, url);
       if (url.pathname.startsWith("/api/")) {
+        const origin = request.headers.get("Origin");
+        if (request.method !== "GET" && url.pathname.startsWith("/api/bottles/") &&
+            ((origin && origin !== url.origin) || request.headers.get("Sec-Fetch-Site") === "cross-site")) {
+          return json({ error: "Cross-site bottle updates are not allowed" }, 403);
+        }
         if (!env.DB) return json({ error: "D1 database binding DB is not configured" }, 503);
         await ensureSchema(env);
         return await api(request, env, url.pathname);

@@ -60,7 +60,7 @@
         <div class="toolbar">
           <h2>Inventory</h2>
           <div class="filters">
-            <input id="inventory-search" placeholder="搜索生产者、酒款、产区" />
+            <input id="inventory-search" placeholder="搜索瓶号、酒款、生产者或产区" />
             <select id="filter-cabinet"><option value="">全部酒柜</option><option value="EuroCave">EuroCave</option><option value="Kadeka">Kadeka</option><option value="unassigned">待记录位置</option></select>
             <select id="filter-color"><option value="">全部颜色</option></select>
             <select id="filter-category"><option value="">全部用途</option></select>
@@ -168,7 +168,41 @@
 
     </main>
 
-    <div id="toast" role="status" role="status"></div>
+    <dialog id="bottle-dialog" aria-labelledby="bottle-heading">
+      <form id="bottle-form">
+        <h2 id="bottle-heading"></h2>
+        <div class="bottle-summary">
+          <strong id="bottle-wine"></strong>
+          <div id="bottle-source"></div>
+          <div id="bottle-plan"></div>
+        </div>
+        <div id="departure-fields">
+          <div class="grid-form">
+            <label>出库日期（新加坡）<input type="date" id="departure-date" required /></label>
+            <label>出库原因<select id="departure-reason">
+              <option value="已出库">一般出库</option>
+              <option>已饮用</option><option>带出</option><option>赠送</option><option>酒塞污染</option>
+            </select></label>
+          </div>
+          <p id="departure-impact"></p>
+        </div>
+        <div id="move-fields" hidden>
+          <label>直接选空位<select id="free-slot"></select></label>
+          <div class="row-picker">
+            <label>酒柜<select id="move-unit"><option>EuroCave</option><option>Kadeka</option></select></label>
+            <label>层 / 排<select id="move-row"></select></label>
+          </div>
+          <div id="move-positions" role="group" aria-label="选择目标位置"></div>
+          <div id="move-preview" role="status"></div>
+        </div>
+        <div id="bottle-error" role="alert"></div>
+        <div class="bottle-footer">
+          <button type="button" id="bottle-cancel" autofocus>取消</button>
+          <button type="submit" id="bottle-confirm"></button>
+        </div>
+      </form>
+    </dialog>
+    <div id="toast" role="status"></div>
     <script src="/app.js"></script>
   </body>
 </html>
