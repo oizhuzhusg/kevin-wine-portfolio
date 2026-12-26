@@ -4,7 +4,6 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Kevin Wine Portfolio</title>
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
@@ -24,6 +23,7 @@
     </header>
 
     <main>
+      <p id="refresh-error" role="alert" hidden></p>
       <section id="dashboard" class="view active">
         <div class="toolbar">
           <h2>Dashboard</h2>
@@ -37,6 +37,15 @@
           <h2>Recommended Wines</h2>
           <div class="filters">
             <input id="recommendation-search" placeholder="搜索生产者、酒款、产区" />
+            <select id="recommendation-status" aria-label="推荐状态">
+              <option value="active">待尝试与回购</option>
+              <option value="Wishlist">待尝试</option>
+              <option value="Approved">会回购</option>
+              <option value="Purchased">已购买</option>
+              <option value="Tasted">已喝</option>
+              <option value="Archived">不再关注</option>
+              <option value="">全部状态</option>
+            </select>
             <select id="recommendation-region"><option value="">全部产区</option></select>
             <select id="recommendation-color"><option value="">全部颜色</option><option value="red">红</option><option value="white">白</option></select>
           </div>
@@ -66,10 +75,12 @@
         <div class="panel">
           <h3>库存列表</h3>
           <div class="cabinet-layout" aria-label="酒柜位置规则">
-            <span><strong>EuroCave</strong>：第 1–3 层前排 / 后排；第 4–5 层前排 / 后排、上层 / 下层</span>
+            <span><strong>EuroCave</strong>：第 1–3 层前排 / 后排；第 4 层上层 / 下层、前排 / 后排；第 5 层上层 / 下层各一排</span>
             <span><strong>Kadeka</strong>：第 1–6 层单层</span>
             <span>位置编号均从左到右。</span>
           </div>
+          <div id="inventory-problems" role="status" hidden></div>
+          <div id="cabinet-vacancies" class="cabinet-vacancies"></div>
           <div id="inventory-mobile-list" class="inventory-mobile-list"></div>
           <div id="inventory-table" class="table-wrap"></div>
         </div>
@@ -86,6 +97,8 @@
               <option value="received">到货 / 入库</option>
               <option value="moved">位置变更</option>
               <option value="consumed">开瓶 / 出库</option>
+              <option value="voided">误建更正</option>
+              <option value="special_storage">特殊存放</option>
             </select>
           </div>
         </div>
@@ -114,36 +127,48 @@
         <div class="toolbar">
           <div>
             <h2>世界葡萄酒地图</h2>
-            <p class="hint">从国家到产区，再到酒庄，查看酒窖与品鉴足迹。</p>
+            <p class="hint" id="atlas-breadcrumb">世界</p>
           </div>
           <div class="filters">
-            <input id="wine-map-search" placeholder="搜索国家、产区或酒庄" />
-            <select id="wine-map-country"><option value="">全部国家</option></select>
+            <select id="wine-map-country" aria-label="国家"><option value="">全部国家</option></select>
+            <select id="wine-map-region" aria-label="产区"><option value="">全部产区</option></select>
+            <select id="wine-map-village" aria-label="勃艮第村庄"><option value="">全部村庄</option></select>
+            <button id="atlas-burgundy" type="button">勃艮第</button>
+            <button id="wine-map-reset" type="button">世界</button>
+          </div>
+        </div>
+        <div class="atlas-layer-bar">
             <label class="map-toggle"><input id="wine-map-all-wineries" type="checkbox" checked /> 公开酒庄</label>
             <label class="map-toggle"><input id="wine-map-vineyards" type="checkbox" checked /> 葡萄园地块</label>
-            <button id="wine-map-reset" type="button">回到世界地图</button>
-          </div>
+            <label class="map-toggle"><input id="atlas-personal-only" type="checkbox" /> 仅我的酒庄</label>
+            <label class="map-toggle"><input id="atlas-labels" type="checkbox" checked /> 地块名称</label>
+            <label class="map-toggle"><input id="atlas-personal-layer" type="checkbox" checked /> 我的记录</label>
+            <select id="atlas-basemap" aria-label="底图"><option value="quiet">简洁底图</option><option value="streets">含道路地名</option></select>
         </div>
         <div class="wine-map-layout">
           <div class="map-panel">
             <div class="map-legend" aria-label="地图层级说明">
-              <span><i class="legend-dot country"></i>国家</span>
-              <span><i class="legend-dot region"></i>产区</span>
+              <span><i class="legend-dot grand"></i>特级园</span>
+              <span><i class="legend-dot premier"></i>一级园</span>
+              <span><i class="legend-dot" style="background:#668272"></i>村级</span>
+              <span><i class="legend-dot" style="background:#92989d"></i>等级未核实</span>
               <span><i class="legend-dot producer"></i>我的酒庄</span>
               <span><i class="legend-dot public"></i>公开酒庄</span>
-              <span><i class="legend-dot vineyard"></i>葡萄园地块</span>
-              <span id="wine-map-summary"></span>
             </div>
             <div id="wine-world-map" aria-label="世界葡萄酒地图"></div>
+            <div class="atlas-status"><span id="wine-map-summary" role="status"></span><button id="atlas-retry" type="button" hidden>重试</button></div>
           </div>
-          <aside id="wine-map-details" class="map-details" aria-live="polite"></aside>
+          <aside class="atlas-sidebar">
+            <label class="atlas-search">搜索<input id="wine-map-search" type="search" placeholder="酒庄 / 地块 / 村庄" autocomplete="off" /></label>
+            <div id="atlas-results"></div>
+            <div id="wine-map-details" class="map-details" aria-live="polite"></div>
+          </aside>
         </div>
       </section>
 
     </main>
 
-    <div id="toast" role="status"></div>
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <div id="toast" role="status" role="status"></div>
     <script src="/app.js"></script>
   </body>
 </html>

@@ -1,0 +1,268 @@
+[
+  {
+    "name":"Beaune premier cru A l'Ecu",
+    "location":"[资料描述] Besancenot 将 À l’Ecu 置于 Beaune 北部坡地的较高位置，其经营部分为19公亩。这里应与名称相近的 Clos de l’Ecu 分开识别：前者是法定地块名称，不能因为含有同一个 Écu 就把围墙园的独占关系套用过来。",
+    "style":"[资料描述] Besancenot 对其黑皮诺红酒的描述包括樱桃、黑莓、胡椒，以及收尾的花香；口感则强调力量、单宁和长度。这提供了一个比单纯讨论坡位更具体的风格样本，但属于该酒庄的酒款介绍，并不代表所有年份或全园酒款都会同样浓厚。",
+    "explore":"[判断] 可先通过 Besancenot 的 À l’Ecu 建立样本，再与明确标示 Clos de l’Ecu 的酒比较。先核对完整园名、生产商与年份，比将两者视为同一款酒更重要。",
+    "sources":[["Besancenot À l’Ecu 官方酒款","https://www.domaine-besancenot.fr/page-article/beaune-%C3%A0-l-ecu-1er-cru"]],
+    "producers":[{"producer":"Besancenot","url":"https://www.domaine-besancenot.fr/page-article/beaune-%C3%A0-l-ecu-1er-cru","type":"官方酒款资料"}]
+  },
+  {
+    "name":"Beaune premier cru Blanches Fleurs",
+    "location":"[资料描述] Château de Meursault 的技术表记载，其 Blanches-Fleurs 地块位于坡面起始位置，朝东至东南，黏土石灰质土壤；所述经营面积为83.67公亩。这些是其持有部分的数据，不代表整园每一部分条件相同。",
+    "style":"[资料描述] 这份技术表对应霞多丽白酒：葡萄汁澄清后在橡木桶内发酵，细酒泥培养13个月，列示新桶比例35%。酒庄描述杏、桃等黄果气息，口感圆润、丰厚而保留清新感。以上做法属于这份酒庄技术表，不应转用于这里的红酒或其他生产商。",
+    "explore":"[判断] 这是一处先确认酒色再讨论风格的地块。探索 Château de Meursault 的白酒时，可关注丰厚口感是否仍有清新感支撑，并核实所购年份的培养方式是否与技术表一致。",
+    "sources":[["Château de Meursault Blanches-Fleurs 技术表","https://www.chateau-meursault.com/wp-content/uploads/2019/04/FICHE-TECHNIQUE-BEAUNE-1ER-CRU-BLANCHES-FLEURS.pdf"]],
+    "producers":[{"producer":"Château de Meursault","url":"https://www.chateau-meursault.com/wp-content/uploads/2019/04/FICHE-TECHNIQUE-BEAUNE-1ER-CRU-BLANCHES-FLEURS.pdf","type":"白葡萄酒技术表"}]
+  },
+  {
+    "name":"Beaune premier cru La Mignotte",
+    "location":"[资料描述] Georges Noëllat 的合作进口商将其0.30公顷的小围墙园置于产区中部、Les Avaux 上方的中坡，土壤为棕色黏土，并记载2016年购入。这里的独占说明针对这块小围墙园，不能据此认定整个 La Mignotte 法定地块都只有一家生产商。",
+    "style":"[资料描述] 同一酒款资料记载1970年代种植的黑皮诺、较高去梗比例及18至20个月桶陈。另一方面，Hospices de Beaune 将 Mignotte 与 Bressandes、Teurons 用于 Dames Hospitalières 混酿，并说明其老藤部分贡献厚实感和单宁；混酿的整体品鉴不能当作单独 La Mignotte 的表现。",
+    "explore":"[判断] Georges Noëllat 的单独装瓶与济贫院的混酿提供两种认识路径。比较时要先区分独立地块酒与多园混酿，不能把后者的香气、长度全部归因于 La Mignotte。",
+    "sources":[["Becky Wasserman：Georges Noëllat La Mignotte","https://www.beckywasserman.com/domaines/georges-noellat/beaune-1er-cru-la-mignotte/"],["Hospices de Beaune：Dames Hospitalières","https://domaine.hospices-de-beaune.com/node/192"]],
+    "producers":[{"producer":"Georges Noëllat","url":"https://www.beckywasserman.com/domaines/georges-noellat/beaune-1er-cru-la-mignotte/","type":"合作进口商单园资料"},{"producer":"Hospices de Beaune","url":"https://domaine.hospices-de-beaune.com/node/192","type":"多地块混酿组成，不是单园装瓶"}]
+  },
+  {
+    "name":"Beaune premier cru En Genêt",
+    "location":"[资料描述] Beaune 产区协会将 En Genêt 放在产区北部、Genêt 水道旁，记载棕色石灰质土中混有黏土和沙。这个名称在此首先是一处具体地理位置，不宜自行把字面植物名称改写成已证实的命名历史。",
+    "style":"[资料描述] Domaine Arnoux 的同名酒款介绍强调细致入口、丝滑质地、圆润感与优雅，其技术表记载新桶比例随年份约为15%至20%。这是一个生产商表达的样本，并非全园所有酒必然柔软，也不能据桶比例预测最终桶味强弱。",
+    "explore":"[判断] 可从 Arnoux 的单园装瓶入手，观察果味能否托住酸度，以及圆润感是否伴随中段内容。不要将其与含有 En Genêt 果实的多园 Beaune 一级园混酿直接等同。",
+    "sources":[["Beaune 产区协会地块地图","https://www.vin-beaune.fr/fr_FR/carte-du-terroir"],["Domaine Arnoux En Genêt","https://www.domaine-arnoux.com/vin/beaune-1er-cru-en-genet/"],["Domaine Arnoux 技术表","https://www.domaine-arnoux.com/fichiers/beaune-1er-cru-en-genet-fr.pdf"]],
+    "producers":[{"producer":"Arnoux","url":"https://www.domaine-arnoux.com/vin/beaune-1er-cru-en-genet/","type":"官方单园酒款"}]
+  }
+  ,{
+    "name":"Beaune premier cru Clos Saint-Landry",
+    "location":"[资料描述] Bouchard Père & Fils 的独占园，面积1.98公顷，1791年从 Maizières 修道院产业中购入。坡面朝东南，表层为黏土石灰质土，下层有黄色泥灰岩；酒庄特别强调这里成熟较早，采收时机很重要。",
+    "style":"[资料描述] 这是一款白酒。酒庄现行介绍记载先在罐中启动发酵，再入桶完成，经过12至14个月桶陈及后续大木桶酒泥培养；其品鉴描述为白果、桃与花香，入口丰润，尾段带柑橘清新感。培养与风味说明对应 Bouchard 的酒款，不是历年固定配方。",
+    "explore":"[判断] 适合研究 Beaune 白酒如何兼顾果肉感与清爽收尾。比起仅把它当作罕见白酒，更值得关注成熟度、采收和培养共同形成的口感。",
+    "sources":[["Bouchard Père & Fils：Clos Saint-Landry","https://bouchard-pereetfils.com/en/iconic/beaune-clos-saint-landry"]],
+    "producers":[{"producer":"Bouchard Père & Fils","url":"https://bouchard-pereetfils.com/en/iconic/beaune-clos-saint-landry","type":"酒庄独占园介绍"}]
+  },{
+    "name":"Beaune premier cru Clos de la Mousse",
+    "location":"[资料描述] Bouchard 的3.36公顷独占园在1872年完成集中持有，位于 Avaux 坡脚附近、略向东南倾斜。酒庄记录的黏土与较致密泥灰岩具有保水特点；不同部分仍分别酿造，并非一个没有内部差异的围墙园。",
+    "style":"[资料描述] 酒庄的现行说明列出部分整串发酵及16至20个月培养，描述成熟红果、烘烤气息和肉感圆润的单宁，同时保留有活力的收尾。这些是其自身的种植与酿造表达，整串比例本身并不能证明杯中一定有梗味。",
+    "explore":"[判断] 可以把它与坡位更高、骨架更紧的 Beaune 酒并列品尝，观察肉感与单宁是否同时存在。判断重点应是果实和结构的融合，而不是只看独占园身份。",
+    "sources":[["Bouchard Père & Fils：Clos de la Mousse","https://bouchard-pereetfils.com/emblematique/beaune-clos-de-la-mousse"]],
+    "producers":[{"producer":"Bouchard Père & Fils","url":"https://bouchard-pereetfils.com/emblematique/beaune-clos-de-la-mousse","type":"酒庄独占园介绍"}]
+  },{
+    "name":"Beaune premier cru Clos des Avaux",
+    "location":"[资料描述] Hospices de Beaune 将其 Clos des Avaux 置于坡地较低处，强调棕色重黏土。另一生产者 Domaine Saint-Marc 记录自己的半公顷位于谷口、略带石砾；两份资料说明同名地块内仍应区分具体持有部分。",
+    "style":"[资料描述] 济贫院强调深色、厚实感与单宁结构；Saint-Marc 则突出柔顺，并介绍去梗、冷浸渍以及木桶和罐结合的培养。两者不是互相否定：园名不能替代酒庄与年份，风格也不能只由土壤推导。",
+    "explore":"[判断] 这是适合同园不同生产者比较的一处。关注相近成熟度下，果味厚度、单宁颗粒和中段舒展程度如何变化，比给全园贴上单一的强劲或柔软标签更有意义。",
+    "sources":[["Hospices de Beaune：Clos des Avaux","https://domaine.hospices-de-beaune.com/node/195"],["Domaine Saint-Marc：Clos des Avaux","https://www.saint-marc.fr/en/terroir-and-wines/beaune-premier-cru-clos-des-avaux"]],
+    "producers":[{"producer":"Hospices de Beaune","url":"https://domaine.hospices-de-beaune.com/node/195","type":"济贫院地块酒"},{"producer":"Domaine Saint-Marc","url":"https://www.saint-marc.fr/en/terroir-and-wines/beaune-premier-cru-clos-des-avaux","type":"官方酒款资料"}]
+  },{
+    "name":"Beaune premier cru Clos de la Feguine",
+    "location":"[资料描述] Jacques Prieur 的地块说明把这里放在 Beaune 南部较陡的坡面，浅薄的棕色壤土、黏土与石灰岩裂隙并存，并提到旧采石场环境。园名也常写作 Clos de la Féguine。",
+    "style":"[资料描述] 所引技术页明确对应2024年份白酒，采用整串压榨、桶中发酵及18个月培养。酒庄在2026年的品鉴描述中列出花香、柑橘、带咸感的口感和烘烤收尾；整串压榨白葡萄与红酒带梗浸渍不是一回事，也不能把这份白酒描述套用于同园红酒。",
+    "explore":"[判断] 探索时先核对酒色。白酒可观察其紧致口感与培养质感如何结合；如果购买红酒，需要另看红酒年份资料，不能因为园名相同就照搬适饮判断。",
+    "sources":[["Jacques Prieur：Clos de la Féguine 白酒2024","https://www.prieur.com/fr/vin/13/beaune-clos-de-la-feguine"]],
+    "producers":[{"producer":"Jacques Prieur","url":"https://www.prieur.com/fr/vin/13/beaune-clos-de-la-feguine","type":"官方白酒年份资料"}]
+  },{
+    "name":"Beaune premier cru Clos de l'Ecu",
+    "location":"[资料描述] Faiveley 于2003年购入这一2.37公顷独占园。其合作进口商介绍这里石砾较多、黏土较少，排水较好，并指出地块较早获得日照。Clos de l’Ecu 应与另列的 À l’Ecu 法定名称区分。",
+    "style":"[资料描述] 进口商的酒款资料列出约14个月桶陈，其中约三分之一新桶；描述红黑果、香料与清凉气息，口感兼具活力和较严整的结构。这是 Faiveley 的具体表达，不能由排水条件直接推断每年果味都浓厚。",
+    "explore":"[判断] 可用它观察北部 Beaune 的果味与结构，尤其比较年轻时的紧致感和瓶陈后的展开。选择具体年份仍应看成熟度和保存情况，不必因独占身份一次囤入很多。",
+    "sources":[["Wilson Daniels：Faiveley Clos de l’Ecu","https://wilsondaniels.com/wine/domaine-faiveley/beaune-premier-cru-clos-de-l-ecu-monopole/"]],
+    "producers":[{"producer":"Faiveley","url":"https://wilsondaniels.com/wine/domaine-faiveley/beaune-premier-cru-clos-de-l-ecu-monopole/","type":"合作进口商技术介绍"}]
+  },{
+    "name":"Beaune premier cru Sur les Grèves - Clos Saint-Anne",
+    "location":"[资料描述] Clos Sainte-Anne 的家族网站说明，上部由 Goud 种植、Jaffelin 酿造，使用 Sur les Grèves Clos Sainte-Anne 标签；下部由 Jadot 经营，标示 Beaune Grèves。地图采用法定名称中的 Saint-Anne 拼写，不能把整个家族产业视为同一个法定范围。",
+    "style":"[资料描述] Jaffelin 将其酒款地块描述为向东的上坡、浅土且石灰质较多，老藤有小粒葡萄；培养16至18个月。其品鉴重点是红果、柔和而密实的口感与带咸感的收尾，属于这个生产者的表达。",
+    "explore":"[判断] 这一园适合把酒标、经营者与地图位置一起看。与普通 Grèves 比较时，先确认上部和下部的差异，再讨论酒体与细腻度，避免只凭 Sainte-Anne 名称把两款合并。",
+    "sources":[["Clos Sainte-Anne 家族网站","https://clos-sainte-anne.fr/"],["Jaffelin：Sur les Grèves Clos Sainte-Anne","https://www.maisonjaffelin.com/en/our-wines/paradis/beaune-1er-cru-sur-les-greves-clos-sainte-anne-monopole"]],
+    "producers":[{"producer":"Jaffelin","url":"https://www.maisonjaffelin.com/en/our-wines/paradis/beaune-1er-cru-sur-les-greves-clos-sainte-anne-monopole","type":"上部园具体酒款"}]
+  },{
+    "name":"Beaune premier cru Les Seurey",
+    "location":"[资料描述] Albert Bichot 的济贫院酒款说明把 Les Seurey 放在 Champs Pimont 对面，并列出约0.83公顷用于 Guigone de Salins。它与 Bressandes、Champs Pimont 共同构成这款 Beaune 一级园，不能把整款酒的面积写成 Les Seurey 的总面积。",
+    "style":"[资料描述] 该说明认为 Seurey 对混酿的中段有贡献；红果、融合的烟熏木质和细致单宁则是整款 Guigone de Salins 的描述。酒由济贫院酿造、拍卖后可由 Bichot 培养，成酒也包含后续培养的影响。",
+    "explore":"[判断] 这里可以通过混酿理解地块作用，但不宜把混酿喝到的每一种香气归于 Seurey。探索时记录拍卖年份、培养者及组合，更容易比较出有用信息。",
+    "sources":[["Albert Bichot：Guigone de Salins 地块组成","https://hospices-beaune.com/vins/beaune-1er-cru-cuvee-guigone-de-salins"]],
+    "producers":[{"producer":"Hospices de Beaune","url":"https://hospices-beaune.com/vins/beaune-1er-cru-cuvee-guigone-de-salins","type":"济贫院多园混酿，Bichot 培养资料"}]
+  },{
+    "name":"Beaune premier cru En l'Orme",
+    "location":"[事实] Philippe Germain 的官方目录列出 Beaune 一级园 En l’Orme，红酒标为独占园，另有同名白酒。酒庄位于 Nantoux，但经营地址并不等于地块位于 Hautes-Côtes；这处地块属于 Beaune 的法定一级园。",
+    "style":"[资料描述] ADEGA 在2025年对 Philippe Germain 2021红酒的直接品鉴，记录了成熟红果、清新酸度、坚实而细粒的单宁，以及持续的多汁收尾。该样本的技术信息为15个月法国桶培养、30%新桶；不能将它固定为所有年份或同园白酒的配方。",
+    "explore":"[判断] 先从明确标有 En l’Orme 的 Philippe Germain 红酒或白酒建立样本，询问对应年份的技术资料。这个名称的探索价值在于同一园的两种酒色，而不是先预设它必然浓厚或偏瘦。",
+    "sources":[["Philippe Germain 官方酒款目录","https://philippegermain.com/"],["ADEGA：En l’Orme 2021直接品鉴","https://revistaadega.uol.com.br/vinho/philippe-germain-en-lorme-monopole-beaune-1er-cru-2021_20725.html"]],
+    "producers":[{"producer":"Philippe Germain","url":"https://philippegermain.com/","type":"官方红白酒目录；红酒列为独占"}]
+  }
+  ,{
+    "name":"Beaune premier cru Aux Coucherias",
+    "location":"[资料描述] Boris Champy 的技术表记载其 Aux Coucherias 朝西、坡度明显，分成两个小区，其中较小的一块与旧采石场有关；红色黏土较多，周围有树木与灌丛。酒庄的葡萄藤种于1960年代，其持有部分自1983年开始采用生物动力实践。",
+    "style":"[资料描述] 该酒款主要采用整串、轻柔萃取，技术表列平均15个月培养及约一半新桶。酒庄描述樱桃、甘草、红黑果与较清楚的收尾单宁；这让它不仅是一个朝向特殊的地块，也提供了整串与果实质感结合的具体样本。",
+    "explore":"[判断] 可以比较不同成熟度年份里果味与单宁的比例，尤其留意整串和木桶是否融合。朝西并不自动等于温暖甜美，必须结合实际年份和杯中表现。",
+    "sources":[["Boris Champy：Aux Coucherias 技术表","https://www.domaineborischampy.com/wp-content/uploads/sites/16/2020/06/FT_DBC_ENG_2024_COUCHERIAS.pdf"]],
+    "producers":[{"producer":"Boris Champy","url":"https://www.domaineborischampy.com/wp-content/uploads/sites/16/2020/06/FT_DBC_ENG_2024_COUCHERIAS.pdf","type":"官方技术表"}]
+  },{
+    "name":"Beaune premier cru Belissand",
+    "location":"[资料描述] Villers-la-Faye 的 Domaine Bonnardot 记载其 Belissand 位于 Beaune 南端、向 Pommard 的方向，种于1966年，朝东南，约230米，土层为较深的黏土石灰质土。这里的 Bonnardot 应与其他同姓酒庄按地址区分。",
+    "style":"[资料描述] 酒庄将其黑皮诺描述为红黑果、甘草和巧克力气息，兼有柔顺与浓密感；英语页面对2017另提到仍可感知的木桶。这些描述可用于理解该生产者，而不是给整个园指定必然出现的香气。",
+    "explore":"[判断] 对喜欢中段饱满的人，这是值得单瓶验证的 Beaune 地块。可观察深色果味是否仍鲜活，以及柔软入口之后是否有持续的结构，而不是只看香气浓度。",
+    "sources":[["Domaine Bonnardot：Belissand 地块及酒款","https://domainebonnardot.fr/en/les-vins/"]],
+    "producers":[{"producer":"Bonnardot（Villers-la-Faye）","url":"https://domainebonnardot.fr/en/les-vins/","type":"官方地块与酒款介绍"}]
+  },{
+    "name":"Beaune premier cru Clos des Ursules",
+    "location":"[资料描述] Clos des Ursules 是 Les Vignes Franches 内有围墙的独立部分，属于 Héritiers Louis Jadot 家族产业，并非整个 Vignes Franches 都是独占园。Jadot 将其历史追溯至19世纪的家族资产，是该家 Beaune 酒的重要标志。",
+    "style":"[资料描述] Jadot 的技术介绍记载去梗、开放式槽中较长浸渍，再约18个月桶陈。其官方商店对2020描述红果、复杂感与力量，单宁存在但并不粗硬；合作进口商也强调果味丰厚、结构与深度。",
+    "explore":"[判断] 适合用来观察 Beaune 的厚度与陈年能力，而不是把一级园价格当作保证。年轻年份应关注果实能否包裹单宁，成熟年份则看原有密度是否仍然留在中段。",
+    "sources":[["Louis Jadot：Clos des Ursules","https://www.louisjadot.com/vins/1148-beaune-clos-des-ursules"],["Jadot：2020酒款","https://shop.louisjadot.com/produit/beaune-1er-cru-clos-des-ursules-2018/"]],
+    "producers":[{"producer":"Héritiers Louis Jadot","url":"https://www.louisjadot.com/vins/1148-beaune-clos-des-ursules","type":"家族独占园"}]
+  },{
+    "name":"Beaune premier cru Les Reversés",
+    "location":"[资料描述] Les Reversés 也常写作 Les Reversées。Clos de la Chapelle 的合作进口商介绍其白酒地块朝东南、石灰质土；这是一处不能只按 Beaune 红酒印象理解的园，其具体酒款为霞多丽。",
+    "style":"[资料描述] 该白酒采用整串压榨、短暂澄清和原生酵母桶中发酵，培养12至18个月随年份变化。技术表的品鉴重点是苹果、蜂蜜、花香和延续到尾段的香料，活泼酸度支撑整体。",
+    "explore":"[判断] 可把它作为 Beaune 白酒的另一种入口，与更丰厚的 Clos Saint-Landry 比较。关注酸度是否托起香气和口感，而不是只根据蜂蜜一词判断有残糖或已氧化。",
+    "sources":[["Banville：Clos de la Chapelle Les Reversées 技术表","https://www.banvillewine.com/pdf/en/543-beaune-1er-cru-les-reversees.pdf"]],
+    "producers":[{"producer":"Clos de la Chapelle","url":"https://www.banvillewine.com/pdf/en/543-beaune-1er-cru-les-reversees.pdf","type":"合作进口商白酒技术表"}]
+  },{
+    "name":"Beaune premier cru Les Sceaux",
+    "location":"[资料描述] Beaune 产区协会把 Les Sceaux 置于 Les Reversés 下方，朝东，是一个较少单独出现在酒标上的小地块。Désertaux-Ferrand 则有清楚标示该园的红酒，可将法定名称与实际酒款联系起来。",
+    "style":"[资料描述] Désertaux-Ferrand 的官方说明强调力量、明显单宁与细致红果香，并将它列为自家适合较长保存的酒之一。这里的陈年定位是生产者判断，不代表任何年份都需要同样漫长的等待。",
+    "explore":"[判断] 适合愿意研究单宁结构的人先试一瓶。对偏好即开鲜活果味的人，购买前应查具体年份和近期状态，而不是因地块少见就假定更精细。",
+    "sources":[["Beaune 产区协会地块地图","https://www.vin-beaune.fr/fr_FR/carte-du-terroir"],["Désertaux-Ferrand：Les Sceaux","https://desertaux-ferrand.com/nosvinsdebourgogne/rouges/beaune1ercrusceaux"]],
+    "producers":[{"producer":"Désertaux-Ferrand","url":"https://desertaux-ferrand.com/nosvinsdebourgogne/rouges/beaune1ercrusceaux","type":"官方单园红酒"}]
+  },{
+    "name":"Beaune premier cru Montée Rouge",
+    "location":"[资料描述] Montée Rouge 的重要区别在于同名范围并非全部一级园：Beaune 产区协会说明，较适宜的一部分列为 premier cru，另一部分为村级。酒标等级和地图中的法定范围需要一起核对。",
+    "style":"[资料描述] Beaune 葡萄酒学校酒庄的2024一级园酒款介绍强调鲜明果香，既可年轻饮用，也可观察数年后的演变。这里的学校酒庄是实际生产者，不是一个仅供教学展示的虚拟品牌。",
+    "explore":"[判断] 这是一处适合理解同名地块分级的例子。探索时先确认是 premier cru，再看具体年份；果味易接近的描述不代表村级与一级园可以互相替代。",
+    "sources":[["Beaune 产区协会地块地图","https://www.vin-beaune.fr/fr_FR/carte-du-terroir"],["Domaine du Lycée Viticole：Montée Rouge 2024","https://vins.lavitibeaune.com/fr/vins-medailles/48-beaune-1er-cru-montee-rouge-2024.html"]],
+    "producers":[{"producer":"Domaine du Lycée Viticole de Beaune","url":"https://vins.lavitibeaune.com/fr/vins-medailles/48-beaune-1er-cru-montee-rouge-2024.html","type":"学校酒庄官方酒款"}]
+  },{
+    "name":"Beaune premier cru Les Boucherottes",
+    "location":"[资料描述] Jadot 将 Les Boucherottes 放在 Beaune 与 Pommard 交界附近，深层泥灰岩上覆表层粉土；合作进口商进一步说明它在 Clos des Ursules 稍下方。与 Pommard 接近是一项地理事实，不是把两村风格画等号的理由。",
+    "style":"[资料描述] Jadot 的地块资料强调口感宽度与力量，其酒采用去梗、开放槽中约四周浸渍和18个月桶陈。这里提供的是有较完整萃取和培养过程的结构型表达，并非单凭深土就能预测成酒。",
+    "explore":"[判断] 可与同家 Clos des Ursules 或 Beaune Epenotes 比较，看宽度、单宁和余味各自如何呈现。喜欢密度的人可以关注它，但仍需要区分饱满果实与未融合的硬度。",
+    "sources":[["Louis Jadot：Boucherottes 技术表","https://www.louisjadot.com/bo/wp-content/pdf/vins/vin-1121-beaune-boucherottes.pdf"],["Kobrand：Boucherottes 2021","https://www.kobrandwineandspirits.com/release/louis-jadot-cote-dor-burgundies-beaune-boucherottes-premier-cru-2021/"]],
+    "producers":[{"producer":"Héritiers Louis Jadot","url":"https://www.louisjadot.com/bo/wp-content/pdf/vins/vin-1121-beaune-boucherottes.pdf","type":"官方技术表"}]
+  },{
+    "name":"Beaune premier cru Les Epenotes",
+    "location":"[资料描述] Joseph Drouhin 将 Beaune Epenotes 放在产区南端、邻近 Pommard，土壤为棕土与石砾。边界另一侧的 Pommard Epenots 名称相近，但属于不同产区，不能合成同一园来介绍或匹配酒款。",
+    "style":"[资料描述] Drouhin 的2015酒款页描述红浆果、樱桃及随瓶陈发展的香料气息，结构清楚但不粗硬。酿造说明为去梗，14至16个月桶陈、约20%至25%新桶；2015另强调成熟红果和单宁长度。",
+    "explore":"[判断] 可以用两村的 Epenotes/Epenots 做边界比较，但应尽量控制生产者和年份差异。探索重点是结构和果实的组合，而不是凭一个字母的差别判断谁更好。",
+    "sources":[["Joseph Drouhin：Beaune Epenotes 2015","https://www.drouhin.com/en_US/wine/beaune-premier-cru-epenotes/2015"]],
+    "producers":[{"producer":"Joseph Drouhin","url":"https://www.drouhin.com/en_US/wine/beaune-premier-cru-epenotes/2015","type":"官方年份与地块资料"}]
+  },{
+    "name":"Beaune premier cru Les Fèves",
+    "location":"[资料描述] Château de Meursault 持有 Les Fèves 的61公亩中坡部分，朝南，黏土石灰质土夹石砾和沙。Chanson 的 Clos des Fèves 是这一区域内的围墙园；不能将后者的独占身份扩大到整个 Les Fèves。",
+    "style":"[资料描述] Château de Meursault 描述自己的酒有黑果和木质气息，入口丰富、清新而协调；其技术说明列15至18个月培养、约35%新桶。这里的黑果和桶味是具体酒庄表达，并非名字本身保证的特征。",
+    "explore":"[判断] 可把 Château de Meursault 的 Les Fèves 与 Chanson 的 Clos des Fèves 并列认识，保留地块与围墙园的区别。对密度的判断应同时看清新感和尾韵，避免只凭颜色或桶味判定厚度。",
+    "sources":[["Château de Meursault：Les Fèves","https://www.chateau-meursault.com/en/vins/beaune-premier-cru-feves/"],["Beaune 产区协会地块地图","https://www.vin-beaune.fr/fr_FR/carte-du-terroir"]],
+    "producers":[{"producer":"Château de Meursault","url":"https://www.chateau-meursault.com/en/vins/beaune-premier-cru-feves/","type":"官方持有部分与酒款"}]
+  },{
+    "name":"Beaune premier cru Les Marconnets",
+    "location":"[资料描述] Chanson 将 Marconnets 置于 Beaune 北端较高坡位，记载其中有常年泉水；自家3.2公顷朝东南、黏土石灰质土，以石墙分界，约占全园四成。因此酒名中的 Clos des Marconnets 不意味着全园都由其独占。",
+    "style":"[资料描述] Chanson 的酒款页描述成熟黑加仑、黑莓、香料和木质气息，口感有肉感、密度与展开的单宁。不同年份页列出的培养时长也有变化，例如2018为17个月、2023为18个月，不能把单年工艺视为固定规范。",
+    "explore":"[判断] 这是北部 Beaune 中值得研究果味厚度的一处。可与同家 Bressandes 或 Teurons 比较中段密度、单宁舒展与尾段活力，不需要先假定北部酒必然纤细。",
+    "sources":[["Chanson：Clos des Marconnets","https://www.domaine-chanson.com/vin/beaune-1er-cru-clos-des-marconnets/"]],
+    "producers":[{"producer":"Chanson","url":"https://www.domaine-chanson.com/vin/beaune-1er-cru-clos-des-marconnets/","type":"官方持有部分与多年份资料"}]
+  },{
+    "name":"Beaune premier cru Les Aigrots",
+    "location":"[资料描述] de Montille 的白酒地块为0.49公顷，位于缓坡坡脚，土壤包含黏土、泥灰岩和石灰质成分。酒庄明确说明 Aigrots 并不是以酸味命名，不能从园名发音推断酒必然尖酸。",
+    "style":"[资料描述] 这份资料对应霞多丽白酒，酒庄概括为果味充足、宽阔且年轻时可接近；采用大小木桶结合培养，之后转罐。2023页列15%新桶，所引品鉴描述杏、花香、清楚酸度与融合的橡木。",
+    "explore":"[判断] 可作为寻找有果肉感 Beaune 白酒的样本，并与 Les Reversés 对照。这里也有红酒，购买时不要把这份白酒技术资料套用到同园黑皮诺。",
+    "sources":[["Domaine de Montille：Les Aigrots 白酒","https://www.demontille.com/en_US/wine/beaune-1er-cru-les-aigrots"],["Germain Père & Fils：红酒目录","https://www.domaine-germain.com/vins.html"]],
+    "producers":[{"producer":"de Montille","url":"https://www.demontille.com/en_US/wine/beaune-1er-cru-les-aigrots","type":"白酒技术资料"},{"producer":"Germain Père & Fils","url":"https://www.domaine-germain.com/vins.html","type":"官方目录中的红酒"}]
+  },{
+    "name":"Beaune premier cru Les Perrières",
+    "location":"[资料描述] de Montille 的0.64公顷位于较高坡位、接近 Les Fèves，泥灰质土中石块很多，酒庄把名称与旧采石场联系起来。这里是 Beaune 的红酒地块，不是 Meursault 或 Puligny 的同名 Perrières。",
+    "style":"[资料描述] 酒庄将其概括为深度与结构兼备、需要一定瓶陈。2023页明确列三分之一整串与15%新桶，所引品鉴记录则呈现花香、成熟多汁红果和均衡酸度，说明有结构并不等于没有鲜活果味。",
+    "explore":"[判断] 适合比较同家 Beaune 各园的质感：这里关注单宁和深度，Les Aigrots 白酒则是另一条路径。选红酒年份时，应看结构是否开始融合，而不是以高坡或石多直接预测矿味。",
+    "sources":[["Domaine de Montille：Beaune Les Perrières","https://www.demontille.com/fr_FR/wine/beaune-1er-cru-les-perrieres"]],
+    "producers":[{"producer":"de Montille","url":"https://www.demontille.com/fr_FR/wine/beaune-1er-cru-les-perrieres","type":"官方红酒地块与年份资料"}]
+  },{
+    "name":"Beaune premier cru Les Vignes Franches",
+    "location":"[资料描述] Louis Latour 的地块介绍将 Vignes Franches 放在中坡，黏土中混有细小石砾。名称被解释为历史上免除地租税费的土地；其中 Clos des Ursules 是另有名称的围墙园，不能用其独占关系覆盖全区。",
+    "style":"[资料描述] Latour 的2019酒款页描述酸樱桃、甘草、宽阔而清新的口感和丝滑单宁，伴有摩卡、丁香及较长尾段。技术说明列10至12个月桶陈与25%新桶，是一个果味与培养共同呈现的实例。",
+    "explore":"[判断] 可从它观察 Beaune 南部较丰厚的一面，同时留意丰满是否仍带清新感。与独立装瓶的 Clos des Ursules 比较时，应同时记录生产商差异，不能把所有差别都归于位置。",
+    "sources":[["Louis Latour：Vignes Franches 2019","https://www.louislatour.com/fr/vins/22/beaune-1er-cru-vignes-franches/2019"],["Jadot：Clos des Ursules 与 Vignes Franches 关系","https://www.louisjadot.com/vins/1148-beaune-clos-des-ursules"]],
+    "producers":[{"producer":"Louis Latour","url":"https://www.louislatour.com/fr/vins/22/beaune-1er-cru-vignes-franches/2019","type":"官方单园年份资料"}]
+  }
+  ,{
+    "name":"Beaune premier cru Clos du Roi",
+    "location":"[资料描述] Rapet 将 Beaune Clos du Roi 置于村庄北部缓坡，石砾、沙质且排水良好。其葡萄藤在1985年严寒之后重植；该年份说的是酒庄的种植历史，不是整园藤龄。它与 Corton Clos du Roi 是不同产区。",
+    "style":"[资料描述] Rapet 强调较早成熟、鲜明红果和柔软单宁，口感同时细致而有密度；技术说明约15天发酵浸渍、20%新桶，并尽量减少转运操作。这是一个不必靠粗重单宁来呈现果味厚度的具体样本。",
+    "explore":"[判断] 可以把它放在偏好果味与柔顺质感的探索名单中，比较同家 Cents Vignes 与 Bressandes。品尝时重点看轻柔入口后是否仍有中段，而不是仅把柔软理解为简单。",
+    "sources":[["Rapet：Beaune Clos du Roi","https://www.domaine-rapet.com/fr-vins-de-bourgogne-rapet-beaune-premier-cru-clos-du-roi"]],
+    "producers":[{"producer":"Rapet Père & Fils","url":"https://www.domaine-rapet.com/fr-vins-de-bourgogne-rapet-beaune-premier-cru-clos-du-roi","type":"官方地块与酿造资料"}]
+  },{
+    "name":"Beaune premier cru Le Bas des Teurons",
+    "location":"[资料描述] Domaine des Croix 的合作进口商明确把该酒放在 Les Teurons 下部，红色冲积土，所述葡萄藤种于1960至1970年。地图保留 Le Bas des Teurons 的独立法定名称，不把它简单并入 Les Teurons 的所有酒款。",
+    "style":"[资料描述] des Croix 技术资料列40%至100%整串、木槽原生酵母发酵及旧桶培养。World of Fine Wine 对2020的直接品鉴记录强调深色森林果实、香料、紧凑口感与清新收尾；这份观察仅对应该酒与年份。",
+    "explore":"[判断] 这款有助于测试整串结构是否被足够果实承托。对希望马上喝到舒展果味的人，应先查具体年份状态，不能把整串比例高直接理解为更复杂或一定适口。",
+    "sources":[["Becky Wasserman：des Croix Le Bas de Teurons","https://www.beckywasserman.com/domaines/domaine-des-croix/beaune-1er-cru-le-bas-de-de-teurons/"],["World of Fine Wine：2020实地品鉴","https://worldoffinewine.com/tasting-notes/2020-burgundy-cote-de-beaune-tasting-notes"]],
+    "producers":[{"producer":"Domaine des Croix","url":"https://www.beckywasserman.com/domaines/domaine-des-croix/beaune-1er-cru-le-bas-de-de-teurons/","type":"合作进口商地块资料"}]
+  },{
+    "name":"Beaune premier cru Les Avaux",
+    "location":"[资料描述] Jadot 将 Les Avaux 放在 Bouze 谷地的延伸处，黏土石灰质土覆有冲积物，土层较深、能够储水而仍有排水能力。这里应与独立列名的 Clos des Avaux 区分，后者的酒款信息不能自动代替整个 Les Avaux。",
+    "style":"[资料描述] Jadot 采用去梗、开放槽中较长浸渍及18个月桶陈。Somm Journal 对其2018至2023数个年份的直接品鉴呈现明显差异：2018偏黑莓与烘烤气息，2021酸度更突出，2023则较柔和、以樱桃为中心；园名相同并不抹去年份变化。",
+    "explore":"[判断] 可用 Jadot 的单园酒比较谷地延伸部分与相邻坡面地块的结构，记录果味、酸度和单宁是否协调。较深土层只是背景，不能代替酒的实际浓度与成熟状态。",
+    "sources":[["Louis Jadot：Les Avaux 技术表","https://www.louisjadot.com/bo/wp-content/pdf/vins/vin-1157-beaune-les-avaux.pdf"],["Somm Journal：Les Avaux 多年份直接品鉴，第96页","https://sommjournal.com/wp-content/uploads/2025/03/Somm-Journal-April-May25-comp.pdf"]],
+    "producers":[{"producer":"Louis Jadot","url":"https://www.louisjadot.com/bo/wp-content/pdf/vins/vin-1157-beaune-les-avaux.pdf","type":"官方单园技术表"}]
+  },{
+    "name":"Beaune premier cru Les Bressandes",
+    "location":"[资料描述] Chanson 持有约1.1公顷朝东的上坡部分；des Croix 的进口商则为其0.89公顷记录棕色黏土与层状石砾。两份描述针对不同持有部分，说明地块不能被压缩为一种完全均一的土壤。",
+    "style":"[资料描述] Chanson 的2018描述花香、熟红果、紧实而浓密的质感与成形单宁。des Croix 的资料则列去梗、旧桶培养，展示另一条酿造路径；不能把 Chanson 的品鉴描述直接移给 des Croix。",
+    "explore":"[判断] 很适合同园不同生产者比较：一边关注香气与结构的展开，一边看旧桶培养下果实的呈现。密度、单宁紧实度和喝起来的轻松程度应分开记录。",
+    "sources":[["Chanson：Les Bressandes","https://www.domaine-chanson.com/en/vin/beaune-1er-cru-les-bressandes/"],["Becky Wasserman：des Croix Bressandes","https://www.beckywasserman.com/domaines/domaine-des-croix/beaune-1er-cru-les-bressandes/"]],
+    "producers":[{"producer":"Chanson","url":"https://www.domaine-chanson.com/en/vin/beaune-1er-cru-les-bressandes/","type":"官方年份资料"},{"producer":"Domaine des Croix","url":"https://www.beckywasserman.com/domaines/domaine-des-croix/beaune-1er-cru-les-bressandes/","type":"合作进口商技术资料"}]
+  },{
+    "name":"Beaune premier cru Les Cents Vignes",
+    "location":"[资料描述] des Croix 在 Cents Vignes 的1.10公顷来自多个部分：较高处为棕色石砾黏土，较低处为排水较好的冲积土，葡萄藤有1950年代至1960年代的种植记录。同一个园名因此也可能是一款内部组合酒。",
+    "style":"[资料描述] des Croix 的资料列少量整串与旧桶培养；Besancenot 的同名红酒则强调红果、甘草、柔软圆润的入口和长度。Besancenot 还生产霞多丽白酒，因此酒色同样需要明确。",
+    "explore":"[判断] 可以从红酒比较较易亲近的果味与真实中段厚度。先控制酒色和年份，再研究不同持有位置与培养取向，不要把老藤年龄当成密度保证。",
+    "sources":[["Becky Wasserman：des Croix Cents Vignes","https://www.beckywasserman.com/domaines/domaine-des-croix/beaune-1er-cru-les-cents-vignes/"],["Besancenot：红白酒目录","https://www.domaine-besancenot.fr/nos-vins"]],
+    "producers":[{"producer":"Domaine des Croix","url":"https://www.beckywasserman.com/domaines/domaine-des-croix/beaune-1er-cru-les-cents-vignes/","type":"合作进口商地块资料"},{"producer":"Besancenot","url":"https://www.domaine-besancenot.fr/nos-vins","type":"官方红白酒目录"}]
+  },{
+    "name":"Beaune premier cru Les Chouacheux",
+    "location":"[资料描述] Burgundy Report 的 Beaune 实地介绍将 Les Chouacheux 置于 Vignes Franches 下方的坡面。Jadot 有以 Héritiers Louis Jadot 身份单独装瓶的同名一级园，不能与 Beaune 多园混酿混为一谈。",
+    "style":"[资料描述] Jadot 官方商店对2016的介绍强调成熟后的樱桃、林地、烟草与甘草，提供了一个已有瓶陈的香气样本。这些成熟气息不表示果味一定衰退，也不应改写为所有年轻 Chouacheux 都会立即呈现的特征。",
+    "explore":"[判断] 适合研究果味与成熟香气的平衡。选择老年份时，真正要看的是原有果实是否仍托住口感，不能只因出现林地或烟草便判定复杂度高。",
+    "sources":[["Burgundy Report：Beaune 实地地块介绍","https://www.burgundy-report.com/burgundy-report-extra/07-2010/beaune-village-profile/"],["Louis Jadot：Chouacheux 2016","https://shop.louisjadot.com/produit/beaune-chouacheux-2015/"]],
+    "producers":[{"producer":"Héritiers Louis Jadot","url":"https://shop.louisjadot.com/produit/beaune-chouacheux-2015/","type":"官方2016酒款；页面旧链接保留2015字样"}]
+  },{
+    "name":"Beaune premier cru Les Montrevenots",
+    "location":"[资料描述] Prosper Maufoux 的济贫院酒款介绍把 Montrevenots 置于邻近 Pommard、俯临 Clos des Mouches 的位置。Cyrot-Chaudron 酒款纪念1976年的葡萄园捐赠，采用该园保留下来的老藤果实。",
+    "style":"[资料描述] 这份资料描述清新感与明显的颗粒状单宁结构，强调深度和陈年潜力。济贫院酒的最终表达还受购买酒商的培养影响，不能仅凭同一 cuvée 名称视为不同装瓶者完全一致。",
+    "explore":"[判断] 可与坡位较低的 Beaune 酒比较酸度与单宁触感。若购买济贫院酒，要一并记录年份与培养装瓶者，才方便判断究竟喜欢地块还是某家培养方式。",
+    "sources":[["Prosper Maufoux：Montrevenots Cyrot-Chaudron","https://prosper-maufoux.com/en/nos-vins/hospices-de-beaune-beaune-1er-cru-les-montrevenonts-cuvee-cyrot-chaudron.html"]],
+    "producers":[{"producer":"Hospices de Beaune / Prosper Maufoux","url":"https://prosper-maufoux.com/en/nos-vins/hospices-de-beaune-beaune-1er-cru-les-montrevenonts-cuvee-cyrot-chaudron.html","type":"济贫院酿造与酒商培养酒款"}]
+  },{
+    "name":"Beaune premier cru Les Teurons",
+    "location":"[资料描述] Chanson 在 Beaune 一级园核心地带持有3.8公顷 Les Teurons，朝东南，土壤兼有黏土、石灰质与沙。它是较大的一级园名称之一，应与另列的 Le Bas des Teurons 分开查看，而不是仅靠相似拼写合并。",
+    "style":"[资料描述] Chanson 的酒款说明突出红浆果、紫罗兰与香料，入口有活力，中段密实而多汁，收尾较长。该风格描述对应 Chanson；其不同年份培养时间也并不完全一致。",
+    "explore":"[判断] 可用它观察密度与鲜活感是否同时存在，再与同家 Marconnets 的黑果和骨架比较。不要只以香气红果或黑果来排名，口中持续性更能说明体验差别。",
+    "sources":[["Chanson：Les Teurons","https://www.domaine-chanson.com/vin/beaune-1er-cru-les-teurons/"]],
+    "producers":[{"producer":"Chanson","url":"https://www.domaine-chanson.com/vin/beaune-1er-cru-les-teurons/","type":"官方地块与年份酒款"}]
+  },{
+    "name":"Beaune premier cru Les Toussaints",
+    "location":"[资料描述] Besancenot 将其 Toussaints 放在 Beaune 北部、Bressandes 下方，黏土石灰质土；技术表记录约58公亩黑皮诺持有部分。其经营面积不能当作整个法定地块的总面积。",
+    "style":"[资料描述] Besancenot 的技术表列22个月橡木桶培养。另一生产者 Château de Meursault 则记录15个月培养及约三分之一新桶，描述红果、林地气息，清新与圆润平衡、单宁柔和。不同酒庄的资料应分别阅读，不能组合成一份全园通用配方。",
+    "explore":"[判断] 可与同家北部 Beaune 的 Clos du Roi 比较，重点看较长培养后的果味保持、单宁融合和木质感。工艺信息是理解样本的背景，实际口感仍要由具体年份验证。",
+    "sources":[["Besancenot：Toussaints 技术表","https://www.domaine-besancenot.fr/_files/ugd/5df62d_7552fe06a140489784feecc2ce80de72.pdf"],["Château de Meursault：Toussaints 技术表","https://www.chateau-meursault.com/wp-content/uploads/2022/05/Fiche-technique_Beaune-Premier-Cru-Toussaints.pdf"]],
+    "producers":[{"producer":"Besancenot","url":"https://www.domaine-besancenot.fr/_files/ugd/5df62d_7552fe06a140489784feecc2ce80de72.pdf","type":"官方单园技术表"},{"producer":"Château de Meursault","url":"https://www.chateau-meursault.com/wp-content/uploads/2022/05/Fiche-technique_Beaune-Premier-Cru-Toussaints.pdf","type":"官方单园技术表"}]
+  },{
+    "name":"Beaune premier cru Les Tuvilains",
+    "location":"[资料描述] Denis Carré 将其 Tuvilains 放在 Clos des Avaux 旁的坡脚，约230米、朝东南，棕色石灰质土带冲积物；des Croix 的部分则记录棕色黏土覆盖泥灰岩及1930年种植的藤。两者属于具体持有部分，不应拼成全园统一土层。",
+    "style":"[资料描述] Denis Carré 强调花香、浓度、丝滑单宁与长度；des Croix 的技术资料记载去梗、约16个月桶陈和少量新桶。这里可以找到有结构但不一定粗涩的生产者表达。",
+    "explore":"[判断] 喜欢有内容的中段时可把它作为探索候选，先验证果实是否足够，再看单宁是否细。比较两家时应同时记录年份，避免把工艺或藤龄当成风格的唯一解释。",
+    "sources":[["Denis Carré：Les Tuvilains","https://domaine-denis-carre.com/vins/beaune-1er-cru-les-tuvilains/"],["Becky Wasserman：des Croix Tuvilains","https://www.beckywasserman.com/domaines/domaine-des-croix/beaune-1er-cru-les-tuvilains-rouge/"]],
+    "producers":[{"producer":"Denis Carré","url":"https://domaine-denis-carre.com/vins/beaune-1er-cru-les-tuvilains/","type":"官方地块与酒款"},{"producer":"Domaine des Croix","url":"https://www.beckywasserman.com/domaines/domaine-des-croix/beaune-1er-cru-les-tuvilains-rouge/","type":"合作进口商技术资料"}]
+  },{
+    "name":"Beaune premier cru Pertuisots",
+    "location":"[资料描述] des Croix 的0.53公顷 Pertuisots 来自两个部分，1971和1987年种植，棕色黏土约40至50厘米，下为侏罗纪石灰岩。深度是该酒庄资料中的局部测述，不是整个地块每一点的厚度。",
+    "style":"[资料描述] 其红酒技术资料列20%整串、木槽原生酵母发酵，16个月木桶培养后转罐，新桶约六分之一。Philippe Germain 的目录另有 Pertuisots 白酒，说明此处的红白酒需要分开认识，不能共用一份风味判断。",
+    "explore":"[判断] 探索 des Croix 的红酒时，可与其去梗的 Bressandes 或整串比例更高的 Bas des Teurons 并列，观察果味与结构如何结合；这是对不同酒款的比较，不能简单归因于单一整串变量。",
+    "sources":[["Becky Wasserman：des Croix Pertuisots","https://www.beckywasserman.com/domaines/domaine-des-croix/beaune-1er-cru-les-pertuisots/"],["Philippe Germain：白酒目录","https://philippegermain.com/"]],
+    "producers":[{"producer":"Domaine des Croix","url":"https://www.beckywasserman.com/domaines/domaine-des-croix/beaune-1er-cru-les-pertuisots/","type":"红酒技术资料"},{"producer":"Philippe Germain","url":"https://philippegermain.com/","type":"官方目录中的白酒"}]
+  },{
+    "name":"Beaune premier cru Sur les Grèves",
+    "location":"[资料描述] Sur les Grèves 需要与 Grèves 及更具体的 Clos Sainte-Anne 酒名分别识别。Clos Sainte-Anne 家族资料指出，上部以 Sur les Grèves Clos Sainte-Anne 装瓶，下部采用 Beaune Grèves 名称；地理相连并不等于标签可互换。",
+    "style":"[资料描述] Jaffelin 的上部围墙园是认识这一区域的一款具体样本：资料记载朝东的高坡、浅石灰质土与老藤，酒款描述红果、柔和而密实的口感。这个小范围样本不能代表所有标作 Sur les Grèves 的酒。",
+    "explore":"[判断] 阅读酒单时保留完整名称，尤其不要删掉 Sur 或 Clos Sainte-Anne。品尝可关注上坡样本的果味与收尾，但比较时应明确生产者与具体持有范围。",
+    "sources":[["Clos Sainte-Anne：上下部分与酒标关系","https://clos-sainte-anne.fr/"],["Jaffelin：上部独立酒款","https://www.maisonjaffelin.com/en/our-wines/paradis/beaune-1er-cru-sur-les-greves-clos-sainte-anne-monopole"]],
+    "producers":[{"producer":"Jaffelin","url":"https://www.maisonjaffelin.com/en/our-wines/paradis/beaune-1er-cru-sur-les-greves-clos-sainte-anne-monopole","type":"Clos Sainte-Anne 部分的具体酒款，不代表整个名称范围"}]
+  }
+]

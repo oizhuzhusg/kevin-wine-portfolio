@@ -1,0 +1,143 @@
+/* Research snapshots: links establish wine associations, not land ownership. */
+const WineAtlasKnowledge = (() => {
+  const mortet = 'https://www.domaine-denis-mortet.com/';
+  const meo = 'https://www.meo-camuzet.com/fr/les-vins';
+  const leflaive = 'https://www.leflaive.fr/fr_FR/l-empreinte-des-grands-crus';
+  const drouhin = 'https://www.drouhin.com/fr_FR/vin/chassagne-montrachet-premier-cru-morgeot-marquis-de-laguiche-blanc';
+  const guides = [
+    ['Les Champeaux','gevrey','premier',['champeaux','les champeaux'],'[事实] Denis Mortet 的地块资料记载浅薄、多石的红色土壤，部分葡萄藤位于梯田。描述针对其经营部分，不能视为全园每一处的统一土壤。','https://www.domaine-denis-mortet.com/wp-content/uploads/2019/06/mortet-ft-gevrey-1-cru-champeaux.pdf',['Denis Mortet']],
+    ['Les Cazetiers','gevrey','premier',['les cazetiers'],'[事实] Gevrey-Chambertin 的一级园。Bruno Clair 发布了这一地块的独立资料；与邻近的 Clos Saint-Jacques 是不同名称，不应合并。','https://www.brunoclair.com/fichiers/gevrey-chambertin-lescazetiers-fr.pdf',['Bruno Clair']],
+    ['Aux Combottes','gevrey','premier',['aux combottes','les combottes'],'[事实] 虽处于 Gevrey 南部名园带，Aux Combottes 仍为一级园。Dujac 将它作为独立的 Gevrey-Chambertin 一级园酒款列出。','https://www.dujac.com/en/our-wines/gevrey-chambertin-premier-cru-aux-combottes',['Dujac']],
+    ['La Riotte','morey','premier',['la riotte'],'[事实] Hubert Lignier 的资料把其地块定位在 Clos Saint-Denis 下方的缓坡，土壤为含小石块的黏土石灰土。与位于上坡的 Les Chaffots 不同。','https://hubert-lignier.com/fr/vins/morey-saint-denis-1er-cru-la-riotte',['Hubert Lignier']],
+    ['Les Chaffots','morey','premier',['les chaffots'],'[事实] Hubert Lignier 的地块说明将其位于 Clos Saint-Denis 上方，朝东至东南，接近山谷。这里展示一级园的公开划定范围，不延伸推断同名地籍的其他部分。','https://hubert-lignier.com/en/wines/morey-saint-denis-1er-cru-les-chaffots?format=pdf',['Hubert Lignier']],
+    ['Musigny','chambolle','grand',['musigny'],'[事实] 位于 Clos de Vougeot 上方、Les Amoureuses 与 Echezeaux 之间。BIVB 记载其上段土壤含红黏土；该特级园产黑皮诺红酒，也有少量霞多丽白酒。','https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/musigny,2458,9253.html?args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9MzYwJnw%3D',[]],
+    ['Les Chaumes','vosne','premier',['les chaumes'],'[事实] Méo-Camuzet 的资料把其地块定位在 La Tâche 和 Malconsorts 下方，朝东，土层相对较深、黏土较多。这是酒庄对其地块的描述。','https://www.meo-camuzet.com/pdf/fr/vosne-romanee-les-chaumes-285.pdf',['Méo-Camuzet']],
+    ['Les Perrières','meursault','premier',['les perrieres','perrieres'],'[事实] Bouchard 的地块资料记录了东至东南朝向，以及含石灰岩碎石的泥灰质土壤。Perrières 是 Meursault 一级园，不能与其他村庄的同名园混为一处。','https://bouchard-pereetfils.com/iconic/meursault-perrieres',['Bouchard Père & Fils']],
+    ['Les Pucelles','puligny','premier',['les pucelles'],'[事实] 位于 Puligny 特级园带附近。Domaine Leflaive 记录其经营部分为黏土石灰土，并与邻近 Clavoillon 分别装瓶。','https://www.leflaive.fr/en_US/wine/puligny-montrachet-les-pucelles',['Domaine Leflaive']],
+    ['Clavoillon','puligny','premier',['clavoillon','le clavoillon'],'[事实] Puligny-Montrachet 的一级园。Domaine Leflaive 的资料将 Clavoillon 与邻近 Les Pucelles 分别介绍；酒庄在这里经营一片连贯的葡萄园。',leflaive,['Domaine Leflaive']],
+    ['Morgeot','chassagne','premier',['morgeot'],'[事实] 位于 Chassagne-Montrachet。Drouhin 的 Morgeot Marquis de Laguiche 资料记录缓坡、修道院遗址及石灰质泥灰土；这是一款白葡萄酒，不能据此把整个产区都标成白酒专属。',drouhin,['Joseph Drouhin']],
+    ['Clos des Mouches','beaune','premier',['clos des mouches'],'[事实] 位于 Beaune 南端、接近 Pommard。Drouhin 在这里同时种植黑皮诺和霞多丽；其资料记录中坡、东至东南朝向，以及园内土壤的差异。','https://www.drouhin.com/en_US/wine/beaune-clos-des-mouches-premier-cru-blanc/2010',['Joseph Drouhin']],
+    ['Les Caillerets','volnay','premier',['les caillerets','caillerets'],'[事实] Bouchard 的资料区分了园内较陡、多石灰质的部分，以及中坡黏土石灰质的部分。同一个一级园内，也不必只有一种地块条件。','https://bouchard-pereetfils.com/emblematique/volnay-les-caillerets',['Bouchard Père & Fils']]
+  ].map(([name,village,grade,aliases,text,url,producers])=>({name,village,grade,aliases,text,sources:[['地块资料',url]],producers}));
+  const producers = [
+    {name:'Domaine Denis Mortet',aliases:['Denis Mortet'],text:'[事实] 位于 Gevrey-Chambertin 的家族酒庄。2006年起 Laurence、Arnaud 与 Clémence 延续家族事业；官方目录同时列有村级、一级园与特级园酒款。',source:mortet},
+    {name:'Domaine Hubert Lignier',aliases:['Hubert Lignier'],text:'[事实] 基地位于 Morey-Saint-Denis，La Riotte 与 Les Chaffots 均有独立地块资料。两者在山坡上的位置不同，不能仅凭同一生产商归为相同地块表现。',source:'https://hubert-lignier.com/fr/vins/morey-saint-denis-1er-cru-la-riotte'},
+    {name:'Domaine Méo-Camuzet',aliases:['Méo-Camuzet','Meo Camuzet'],text:'[事实] 官方酒款目录明确区分 Domaine 与 Négoce；Richebourg、Les Chaumes 等列为 Domaine，而部分 Chambolle 酒款列为 Négoce。关联到酒款不等于证明酒庄拥有整块园。',source:meo},
+    {name:'Domaine Leflaive',aliases:['Leflaive'],text:'[事实] 以 Puligny-Montrachet 的白葡萄酒为核心，官方逐园介绍 Les Pucelles、Clavoillon 与特级园。Domaine Leflaive 与 Olivier Leflaive 是不同生产商，地图不会合并两者的记录。',source:leflaive},
+    {name:'Bouchard Père & Fils',aliases:['Domaine Bouchard Père & Fils'],text:'[事实] 官方为 Meursault Perrières、Volnay Les Caillerets 等酒款提供地块资料。这里的关联依据所列酒款，不延伸为完整或实时的土地持有人名册。',source:'https://bouchard-pereetfils.com/iconic/meursault-perrieres'},
+    {name:'Joseph Drouhin',aliases:['Maison Joseph Drouhin','Domaine Joseph Drouhin'],text:'[事实] Clos des Mouches 同时有红、白酒款；Morgeot Marquis de Laguiche 则是另一项独立的地块与合作酒款。生产商、葡萄园所有者与酿造者应分别理解。',source:drouhin}
+  ];
+  const relations = [
+    ...[['gevrey','champeaux'],['gevrey','les champeaux'],['gevrey','lavaux saint jacques'],['gevrey','lavaut saint jacques'],['gevrey','les champonnets'],['gevrey','champonnet'],['gevrey','chambertin'],['gevrey','mazis chambertin'],['chambolle','aux beaux bruns'],['chambolle','bonnes mares'],['vougeot','clos de vougeot'],['vosne','echezeaux']].map(([village,site])=>({village,site,producer:'Denis Mortet',url:mortet,type:'官方酒款目录'})),
+    ...[['vosne','richebourg'],['vosne','les chaumes'],['vosne','aux brulees'],['vosne','au cros parantoux'],['vosne','cros parantoux'],['vosne','echezeaux'],['nuits','aux boudots'],['nuits','aux murgers'],['vougeot','clos de vougeot']].map(([village,site])=>({village,site,producer:'Méo-Camuzet',url:meo,type:'官方 Domaine 酒款目录'})),
+    ...guides.flatMap(g=>g.producers.map(producer=>({village:g.village,site:g.aliases[0],producer,url:g.sources[0][1],type:'酒款 / 地块资料'})))
+  ];
+  const moreySource='https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/79294/79359.pdf';
+  const vosneSource='https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/57644/57709.pdf';
+  // Style statements retain their producer or regional attribution; these are not causal soil models.
+  const articles = Object.fromEntries([
+    ['Les Champeaux',
+      '[事实] 它属于 Gevrey-Chambertin 一级园。Mortet 的资料记录了梯田、干石墙和浅薄多石的红土；这是其经营部分的实地说明，而非全园土壤测绘。',
+      '[资料描述] Denis Mortet 将自己的 Champeaux 描述为单宁铺满口腔、尾段带新鲜浆果，入口至收尾较完整，并具陈年能力。这里的重点是果实与结构的连续性，不只是颜色浓或力量大。',
+      '[判断] 可从 Denis Mortet 开始：它提供了可核对的地块与酿造资料，也适合用来观察你重视的果味密度、中段和余味。是否值得买仍要看年份、状态与报价。',
+      [['Denis Mortet 地块与风格',guides[0].sources[0][1]]]],
+    ['Les Cazetiers',
+      '[事实] Bruno Clair 记载其 Cazetiers 地块朝东至东南，平均海拔约325米，土壤为黏土石灰质。它与 Clos Saint-Jacques 都是 Gevrey 一级园，但不是同一地块。',
+      '[资料描述] Bruno Clair 对这款酒强调黑果、香料、肉感与丝滑单宁；同庄 Clos Saint-Jacques 的简介则强调红果。它们可作为风格对照，不能据此断言每个年份都按同一方式表现。',
+      '[判断] Bruno Clair 是有依据的切入点。其肉感与单宁质地的描述值得你关注，优先比较有一定瓶龄、果味仍充足的具体年份，而不是只凭一级园名气下单。',
+      [['Bruno Clair Cazetiers',guides[1].sources[0][1]],['Bruno Clair Clos Saint-Jacques','https://www.brunoclair.com/vins/gevrey-chambertin-clos-saint-jacques-1er-cru/']]],
+    ['Aux Combottes',
+      '[事实] Dujac 将其地块定位在 Gevrey 南部、Les Monts Luisants 陡坡下方的中坡，朝东。资料还区分了较低处的棕红土与上坡的石灰岩细碎石；它的法定等级仍是一级园。',
+      '[资料限制] 这份地块资料主要讲地形地质，不能据此确定花香、果味密度或整串带来的口感。生产商和年份必须分别看，也不能把你某一瓶的短暂开放当作整个园的特性。',
+      '[判断] Dujac 可作为进一步了解这一园的生产商样本；你的 Hubert Lignier 2018 记录则提供另一款酒的实际体验。更有意义的是比较果味能否托住结构、开放后能维持多久，不预设另一家一定更好。',
+      [['Dujac 地块研究','https://www.dujac.com/en/pdf/10-gevrey-chambertin-premier-cru-aux-combottes.pdf']]],
+    ['La Riotte',
+      '[事实] Hubert Lignier 将其地块定位在 Clos Saint-Denis 下方的缓坡，土中含许多小石块；Les Chaffots 则在同一特级园上方，是理解上下坡位置的直接对照。',
+      '[资料描述] 酒庄将 La Riotte 概括为年轻时较开放、丰盈易饮，带讨喜的红果。这是 Hubert Lignier 酒款的概括，不等于所有生产商的 La Riotte 都早熟柔软。',
+      '[判断] 若再试 Hubert Lignier，La Riotte 比其强调紧致感的 Chaffots 更值得优先验证，但只是基于酒庄描述的候选。你对 Aux Combottes 的7.5分意味着不能仅凭名气恢复高匹配判断。',
+      [['Hubert Lignier La Riotte',guides[3].sources[0][1]],['Hubert Lignier Les Chaffots','https://hubert-lignier.com/en/wines/morey-saint-denis-1er-cru-les-chaffots']]],
+    ['Les Chaffots',
+      '[事实] 酒庄介绍正文将它定位在 Clos Saint-Denis 上方、约330米高度，坡面朝东至东南，靠近山谷。与位于下方缓坡的 La Riotte 相比，位置与地形条件不同。',
+      '[资料描述] Hubert Lignier 的正文强调颜色较深、纯净紧致和成熟单宁，并认为有陈年潜力。[资料限制] 同一页面的 Climat 栏误列 Les Blanchards；此处仅引用与标题一致的介绍正文，地块名称与边界以 INAO 为准。',
+      '[判断] 可以用 Hubert Lignier 的这款酒研究紧致结构，但若目标是马上获得饱满鲜活的果味，它不是仅凭资料就能排在 La Riotte 前面的选择。',
+      [['Hubert Lignier Les Chaffots','https://hubert-lignier.com/en/wines/morey-saint-denis-1er-cru-les-chaffots']]],
+    ['Musigny',
+      '[事实] BIVB 将 Musigny 定位在 Clos de Vougeot 上方、Les Amoureuses 与 Echezeaux 之间。它不仅产黑皮诺红酒，也有少量白酒；与下方 Clos de Vougeot 是不同特级园。',
+      '[资料描述] BIVB 对红 Musigny 的概括强调有汁液感的酒体、平衡、单宁结构、复杂度与长度。因此“Chambolle 就是轻薄”不适合用作这里的风格结论。',
+      '[判断] Joseph Drouhin 有独立 Musigny 酒款资料，可作为了解该园的入口。名园的价格溢价不等于你的饮用收益，购买时仍需验证具体瓶子的密度、成熟状态与价格。',
+      [['BIVB Musigny',guides[5].sources[0][1]],['Joseph Drouhin Musigny','https://www.drouhin.com/en_US/wine/musigny-grand-cru']]],
+    ['Les Chaumes',
+      '[事实] Méo-Camuzet 的两块葡萄园位于 La Tâche、Malconsorts 下方，朝东，土层较深且黏土较多。酒庄称它较早成熟，但这不能直接换算成酒的甜度。',
+      '[资料描述] 酒庄强调丰满与细致并存、亲和力较好，同时指出年轻时的张力和单宁需要时间融合。相比追求巨大力量，它的资料更突出完整感与细腻。',
+      '[判断] Méo-Camuzet 的 Domaine Les Chaumes 是值得研究的酒款。对你而言，观察重点是丰满是否延续到中段，而不是只被 Vosne 香气吸引；适饮判断需具体到年份。',
+      [['Méo-Camuzet Les Chaumes',guides[6].sources[0][1]]]],
+    ['Les Perrières',
+      '[事实] 这里指 Meursault 的一级园 Perrières，不是其他村庄的同名园。Bouchard 的资料记载东至东南朝向、多石灰岩碎石的土壤，名字也与石料、采石有关。',
+      '[资料描述] Bouchard 描述其酒有花香、轻微木质气息，口感宽阔而细致，并有鲜明的弹性与清新感。资料中的“矿物感”是感官表达，不是石头味直接进入葡萄酒的证据。',
+      '[判断] 可以从 Bouchard 的具体年份了解这种兼具宽度与清新感的表达。你不喜欢缺乏内容的尖酸白酒，购买前应重点核对酒体和成熟度，而不是把 Perrières 自动当作圆润奶油型。',
+      [['Bouchard Perrières 风格与地块','https://bouchard-pereetfils.com/iconic/meursault-perrieres']]],
+    ['Les Pucelles',
+      '[事实] Leflaive 将其定位在 Bienvenues-Bâtard-Montrachet、Bâtard-Montrachet 附近的东向地带，邻近 Clavoillon。接近特级园不改变它自身的一级园等级。',
+      '[事实] Leflaive 当前酒款资料记录桶中发酵和酒泥培养，之后转入罐中继续细酒泥培养。[资料限制] 这提供酿造背景，却不足以保证每个年份都有浓厚奶油感或低酸度。',
+      '[判断] Domaine Leflaive 的 Pucelles 与 Clavoillon 适合同庄同年份对照，重点看口感宽度、酸度融合和余味。这里是探索建议，并非认为更贵的 Pucelles 一定更合你的口味。',
+      [['Leflaive 地块位置',leflaive],['Leflaive Les Pucelles',guides[8].sources[0][1]]]],
+    ['Clavoillon',
+      '[事实] Clavoillon 是 Puligny-Montrachet 一级园，靠近 Les Pucelles。Leflaive 描述其经营部分为一片连贯的葡萄园；这不等于地图多边形属于其独占范围。',
+      '[资料描述] Leflaive 用丰盈与细致概括 Clavoillon，并认为它体现 Puligny 及酒庄的风格。资料没有提供足够依据，把它与 Pucelles 简化成固定的“浓厚对轻盈”。',
+      '[判断] Domaine Leflaive 是明确有资料支持的切入点。比较其 Clavoillon 与 Pucelles 时，先控制年份和饮用状态，再判断差价是否换来了更好的长度与复杂度。',
+      [['Leflaive 地块与风格',leflaive]]],
+    ['Morgeot',
+      '[事实] Drouhin 的 Morgeot Marquis de Laguiche 资料描述缓坡、修道院遗址与石灰质泥灰土。Morgeot 属于 Chassagne-Montrachet；以下风格说的是这款白酒，不概括整个名称下的所有红白酒。',
+      '[资料描述] Drouhin 描述其酒有花香、杏和丝滑质地，陈年后可发展烘烤坚果与香料，并强调香气持续性。这些是生产商的风格参照，不是每瓶一定出现的香气清单。',
+      '[判断] Joseph Drouhin 的 Marquis de Laguiche 可用于探索你喜欢的圆润白酒方向，重点仍是酒体是否有内容、余味是否完整。不要把其他生产商的 Morgeot 自动视为同一种表现。',
+      [['Drouhin Morgeot Marquis de Laguiche',drouhin]]],
+    ['Clos des Mouches',
+      '[事实] 位于 Beaune 南端、接近 Pommard。Drouhin 的葡萄园位于中坡，东至东南朝向，同时种植黑皮诺与霞多丽；因此选酒时必须先分清红白。',
+      '[资料描述] Drouhin 对白酒的描述包含花香、逐步展开的果香、成熟后的坚果与蜂蜜，以及圆润但不沉重的口感。红酒不能直接套用这一份白酒风格说明。',
+      '[判断] Joseph Drouhin 的白 Clos des Mouches 值得作为探索样本：它的资料方向接近你喜欢的圆润、顺滑，又保留鲜活感的白酒。选择有陈年香气的年份时，仍需确认果味与保存状态。',
+      [['Drouhin Clos des Mouches blanc','https://www.drouhin.com/en_US/wine/beaune-clos-des-mouches-premier-cru-blanc']]],
+    ['Les Caillerets',
+      '[事实] 这里指 Volnay 一级园。Bouchard 区分其园内较北、较陡的 Caillerets Porte 与中坡的 Caillerets Travers，两部分的土壤及位置不同，不能用一个土壤词覆盖全园。',
+      '[资料描述] Bouchard 对 Ancienne Cuvée Carnot 的描述是入口较宽、浓度明显但不压迫，单宁成熟包裹，伴随红果与花香。它提供了一个不以纤薄为主的 Volnay 样本。',
+      '[判断] Bouchard Ancienne Cuvée Carnot 值得单瓶验证中段密度；不能因为你不喜欢部分酸度主导的酒，就排除全部 Volnay，也不能凭这份描述直接预测8.5分。',
+      [['Bouchard Caillerets 地块与品鉴',guides[12].sources[0][1]]]],
+    ['Clos Saint-Jacques',
+      '[事实] 它是 Gevrey-Chambertin 一级园，与 Cazetiers 分别划定。Bruno Clair 对其部分的资料记载黏土石灰土和不同石灰岩基底；不能视为全园统一地质。',
+      '[资料描述] Bruno Clair 的简介强调平衡的红果表达，而同庄 Cazetiers 强调黑果、香料和肉感。[判断] 同庄对照比直接给整园贴“更优雅”或“更强壮”的标签更有依据。',
+      '[判断] 可从 Bruno Clair 两款酒的同年份比较开始，观察果味层次、单宁质地和持续性。Clos Saint-Jacques 的声望不应替代对具体年份与售价的判断。',
+      [['Bruno Clair Clos Saint-Jacques','https://www.brunoclair.com/vins/gevrey-chambertin-clos-saint-jacques-1er-cru/'],['Bruno Clair Cazetiers',guides[1].sources[0][1]]]],
+    ['Clos de la Roche',
+      '[事实] 位于 Morey 北部，向 Gevrey 方向延伸；往南依次是 Clos Saint-Denis 等特级园。Dujac 的地块研究记录朝东坡面以及由低处到上坡的土壤、碎石差异。',
+      '[资料描述] BIVB 将 Clos de la Roche 概括为较坚实、深沉，而 Clos Saint-Denis 更强调细微层次。这是产区层面的概括，生产商、年份与瓶龄都可能改变实际对照。',
+      '[判断] Dujac 同时有两个园的地块资料，适合进行同庄比较。Clos de la Roche 的力量不必然等于你要的果肉感；要确认果味能否托住单宁，而非只是结构更重。',
+      [['BIVB Morey 特级园比较',moreySource],['Dujac Clos de la Roche','https://www.dujac.com/en/pdf/29-clos-de-la-roche-grand-cru.pdf']]],
+    ['Clos Saint-Denis',
+      '[事实] 位于 Clos de la Roche 南侧的 Morey 特级园带。Dujac 研究的地块朝东至东南，园内上坡与较低处的土层和碎石情况有差异；并非一块均质的平地。',
+      '[资料描述] BIVB 强调其细微层次，与较坚实深沉的 Clos de la Roche 构成对照。细腻并不等于寡淡，但也没有依据保证每家、每年都有足够中段密度。',
+      '[判断] 可从 Dujac 的酒款了解这个园。对你而言，比较时应同时记录细腻程度与中段内容，避免只因香气漂亮、特级园等级高就抬高购买优先级。',
+      [['BIVB Morey 特级园比较',moreySource],['Dujac Clos Saint-Denis','https://www.dujac.com/fr/pdf/48-clos-saint-denis-grand-cru.pdf']]],
+    ['Romanée-Saint-Vivant',
+      '[事实] 与 Romanée-Conti 相邻，是独立的 Vosne 特级园。BIVB 资料概括其土层较邻近 Romanée-Conti 更深；这是地块资料，不是“土更深所以必然更甜”的因果结论。',
+      '[资料描述] Domaine de la Romanée-Conti 将自己的 Romanée-Saint-Vivant 描述为优雅外表下保持力量和平衡。你的 Lucien Le Moine 2009 的峰值与后续变化，应保留为特定酒款的体验，而非全园定论。',
+      '[判断] DRC 可作为该园风格的研究参照，并非因此推荐按名气高价购买。你重视整晚的持续性，选择具体酒款时，稳定的果味与长度比短暂华丽更重要。',
+      [['BIVB Vosne 特级园',vosneSource],['DRC Romanée-Saint-Vivant','https://www.romanee-conti.fr/fr/9-grand-crus/8/romanee-st-vivant']]],
+    ['Richebourg',
+      '[事实] 它是 Vosne-Romanée 独立的特级园。BIVB 资料记录坡位、朝向及土层差异；地图显示的是法定范围，不是每家酒庄的持有分界。',
+      '[资料描述] Méo-Camuzet 强调其 Richebourg 的力量、细致、长度与持续变化，也指出需要时间展开复杂性。浓度与细腻同时存在是这家酒庄的描述，而不是“Richebourg 必定厚重”。',
+      '[判断] 可从 Méo-Camuzet 的资料建立参照。它描述的方向与你重视的长度和变化有关，但即饮状态与价格门槛必须单独评估，不能因为理论匹配就接受任何溢价。',
+      [['BIVB Vosne 特级园',vosneSource],['Méo-Camuzet Richebourg','https://www.meo-camuzet.com/en/the-wines/1/richebourg']]],
+    ['Romanée-Conti',
+      '[事实] 它与 Romanée-Saint-Vivant 相邻，是单独划定的特级园，也是一块独占园。Domaine de la Romanée-Conti 是生产商名称，其余酒款不因此属于这一地块。',
+      '[资料描述] BIVB 对这一组 Vosne 特级园的共同描述包括红黑果、紫罗兰、香料及有结构的酒体。[资料限制] 这不是专门针对 Romanée-Conti 的逐年品鉴，不能据此证明它一定胜过邻园。',
+      '[判断] 这里的生产商参照是 Domaine de la Romanée-Conti。地图将其作为风土知识条目，不把稀缺性、收藏价格直接转换成适合你购买的结论。',
+      [['BIVB Vosne 特级园',vosneSource],['DRC 酒款目录','https://www.romanee-conti.fr/fr/9-grand-crus']]]
+  ].map(([name,location,style,explore,sources])=>[name,{location,style,explore,sources}]));
+  relations.push(
+    {village:'morey',site:'clos saint denis',producer:'Dujac',url:'https://www.dujac.com/fr/pdf/48-clos-saint-denis-grand-cru.pdf',type:'酒庄地块研究'},
+    {village:'chambolle',site:'musigny',producer:'Joseph Drouhin',url:'https://www.drouhin.com/en_US/wine/musigny-grand-cru',type:'官方酒款资料'},
+    {village:'vosne',site:'romanee saint vivant',producer:'Domaine de la Romanée-Conti',url:'https://www.romanee-conti.fr/fr/9-grand-crus/8/romanee-st-vivant',type:'官方酒款资料'},
+    {village:'vosne',site:'romanee conti',producer:'Domaine de la Romanée-Conti',url:'https://www.romanee-conti.fr/fr/9-grand-crus',type:'官方酒款目录'}
+  );
+  producers.push({name:'Domaine de la Romanée-Conti',aliases:['DRC'],text:'[事实] 官方目录列有 Romanée-Conti、Romanée-Saint-Vivant、Richebourg 等不同特级园酒款。酒庄名称与其中一块独占园同名，但其所有酒款不能都归入 Romanée-Conti 地块。',source:'https://www.romanee-conti.fr/fr/9-grand-crus'});
+  return {guides,producers,relations,articles};
+})();

@@ -1,0 +1,1116 @@
+[
+  {
+    "name": "Chassagne-Montrachet premier cru Abbaye de Morgeot",
+    "location": "[资料描述] Berthelemot 将这里联系到村南 Morgeot 的修道院遗址：Maizières 修士约于1150年在此建立附属机构，旧小教堂遗迹位于坡脚。其自有地块约0.53公顷、海拔230至240米，土层含带铁氧化物的红色黏土和石灰岩碎屑；这些数据只描述该庄部分。",
+    "style": "[资料描述] Berthelemot 的霞多丽酒款说明突出杏仁、果园水果与白花，入口丰厚而收尾保留清新、矿物感。网页虽列出2024年份，通用品鉴说明不应视为每个年份的独立实品记录。",
+    "explore": "[判断] 可把修道院历史与杯中风格分开理解。探索这款白酒时关注丰厚中段能否保持清爽；不要把邻近 La Chapelle 的酒或所有 Morgeot 混酿当作同一地块。",
+    "sources": [
+      [
+        "Berthelemot：Abbaye de Morgeot",
+        "https://www.domaineberthelemot.com/en/wine/17/chassagne-montrachet-1er-cru-abbaye-de-morgeot"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Berthelemot",
+        "url": "https://www.domaineberthelemot.com/en/wine/17/chassagne-montrachet-1er-cru-abbaye-de-morgeot",
+        "type": "官方地块与白酒资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Blanchot dessus",
+    "location": "[资料描述] Coffinet-Duvernay 的进口商将其地块定位于 Montrachet 南侧，坡位略低于该特级园；描述石砾表层、黏土石灰质土和石灰岩底层。邻近特级园是位置参照，并不意味着等级或酒质等同。",
+    "style": "[资料描述] 该庄白酒的进口商说明列出约15个月培养及约三分之一新桶，描述梨、苹果、蜂蜜与草本气息，兼有丰厚感与细致度。这是生产商样本，不是整园固定的酿造配方。",
+    "explore": "[判断] 适合与同庄 Dent de Chien 并列，观察较丰润的果味与酸度如何结合。核对完整名称中的 dessus，不能只凭 Blanchot 词根连接其他葡萄园。",
+    "sources": [
+      [
+        "Palm Bay：Coffinet-Duvernay Blanchots Dessus",
+        "https://www.palmbay.com/wines/domaine-coffinet-duvernay/chassagne-montrachet-1er-cru-les-blanchots-dessus-2/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Coffinet-Duvernay",
+        "url": "https://www.palmbay.com/wines/domaine-coffinet-duvernay/chassagne-montrachet-1er-cru-les-blanchots-dessus-2/",
+        "type": "合作进口商白酒资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Bois de Chassagne",
+    "location": "[资料描述] 勃艮第 Climats 申遗档案把本名地块列在 AT 地籍区，与同属 Bois de Chassagne 命名组的 Les Embazées、Les Baudines 分行记录；2009年法定表也保留这一分组关系。地籍地块与较宽的酒标名称必须区分，不能把邻园坡位和土壤直接移植到这里。",
+    "style": "[资料描述] HH&C 的2019—2020年酒单明确说明：Blain-Gagnard 的2017年村级 Chassagne-Montrachet 白酒，有30%的葡萄合计来自一级园 Champs Gains 与 Bois de Chassagne，再与村级来源混酿；不是 Bois 单独占30%。酒商描述整款酒花香清晰、果味鲜活、中等酒体。[事实] 这是具名混酿来源与年份样本，不是本名地块单独风味或其精确地籍位置的证明。",
+    "explore": "[判断] 可从 Blain-Gagnard 2017村级白酒追问一级园葡萄的降级混酿安排，比只寻找本名酒标更有线索；仍需酒庄确认此处 Bois 指 AT 本名地块还是较宽命名组。独立土层、坡向及单园年份表现暂不下结论。",
+    "sources": [
+      [
+        "2009年法定地名分组表（历史资料）",
+        "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000021191001/2024-11-30"
+      ],
+      [
+        "Climats 申遗档案：Bois de Chassagne 的 AT 地籍记录",
+        "https://www.climats-bourgogne.com/fichiers/14candidature-climats-tome1_1413279760.pdf"
+      ],
+      [
+        "HH&C 2019—2020酒单：Blain-Gagnard 2017村级白酒来源（第33页）",
+        "https://www.hhandc.co.uk/wp-content/uploads/HHC-Wine-List-2019-2020.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Blain-Gagnard",
+        "url": "https://www.hhandc.co.uk/wp-content/uploads/HHC-Wine-List-2019-2020.pdf",
+        "type": "酒商记载的2017村级白酒混酿来源；非独立装瓶，本名地籍位置待确认"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Cailleret",
+    "location": "[资料描述] Vincent Girardin 将其 Le Cailleret 葡萄来源置于村庄南出口、Les Champs Gains 上方，朝东，石砾较多，具有巴通期石灰岩环境。资料所述树龄与土壤针对其酒款来源；Cailleret 也涉及较宽的酒标命名，不能与所有含 Cailleret 的小地名直接画等号。",
+    "style": "[资料描述] Girardin 技术表列出细酒泥培养约18个月、15%新桶且不搅桶，品鉴强调柠檬、活泼感和较长余味；所谓硅石或矿物感是感官用语，不是酒液中岩石成分的检测结论。",
+    "explore": "[判断] 可从 Girardin 的 Le Cailleret 建立样本，再查其他生产者具体来自 En Cailleret、Vigne Derrière 还是别的部分。只有瓶名相似，不能用于证明各酒的葡萄来源相同。",
+    "sources": [
+      [
+        "Vincent Girardin：Le Cailleret 技术表",
+        "https://www.vincentgirardin.com/fr/vins/pdf/chassagne-montrachet-1er-cru-le-cailleret.pdf"
+      ],
+      [
+        "Maison Harbour：2013年 Caillerets 地块记录",
+        "https://www.maisonharbour.com/2013/10/03/chassagne-montrachet/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Vincent Girardin",
+        "url": "https://www.vincentgirardin.com/fr/vins/pdf/chassagne-montrachet-1er-cru-le-cailleret.pdf",
+        "type": "官方白酒技术表，具体来源以酒庄说明为准"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Champs Jendreau",
+    "location": "[资料描述] Bruno Colin 的 La Boudriotte 技术表明确将其0.24公顷来源写作 Champs Jeandreau，记载1951及1977年种植、黏土石灰质土。此酒庄拼写与地图采用的 Champs Jendreau 不同，法定名称清单提供了核对依据。",
+    "style": "[资料描述] 该庄以 La Boudriotte 名称装瓶的霞多丽，技术表描述白花、果味、圆润肉感与清新收尾。上述感官说明针对这份明确记载小地名的酒庄样本，而非所有 Boudriotte 酒。",
+    "explore": "[判断] 这是从较大酒标名称追溯小地块的实用例子。寻找 Bruno Colin 样本时应保留技术表和年份信息，不要因正标没有 Champs Jendreau 就认定该地块没有商业表达。",
+    "sources": [
+      [
+        "Bruno Colin：La Boudriotte 地块技术表",
+        "https://mobile.domaine-bruno-colin.com/assets/vins_fiche/pdf/en/chassagne_montrachet_premier_cru_la_boudriotte_blanc_bruno_colin_EN.bf3f6542.pdf"
+      ],
+      [
+        "2011年核准产区规范：一级园名称清单",
+        "https://www.bourgogne-wines.jp/our-wines-our-terroir/all-bourgogne-wines/gallery_files/site/321/19990/20208.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Bruno Colin",
+        "url": "https://mobile.domaine-bruno-colin.com/assets/vins_fiche/pdf/en/chassagne_montrachet_premier_cru_la_boudriotte_blanc_bruno_colin_EN.bf3f6542.pdf",
+        "type": "官方来源地块资料，酒标为 La Boudriotte"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Chassagne",
+    "location": "[资料描述] 此处的 Chassagne 是一级园小地名，不是整座村庄的简称。Maison Harbour 的田间记录把它列为 Caillerets 名称体系中的组成地名；Patrick Essa 的2013年记录将它与村屋上方坡地联系起来。",
+    "style": "[事实] 本次没有找到足以确认 Chassagne 本名部分单独来源的年份品鉴。Maison Harbour 关于自己 En Caillerets 葡萄的资料，不能顺带证明其也采购或拥有 Chassagne 地块。",
+    "explore": "[判断] 探索时要求供应方提供 lieu-dit 或地籍来源，避免把任意 Chassagne-Montrachet 村级酒误挂在这个一级园上。现阶段应保留生产商空缺，而不是按村名匹配酒款。",
+    "sources": [
+      [
+        "Maison Harbour：2013年 Caillerets 地块记录",
+        "https://www.maisonharbour.com/2013/10/03/chassagne-montrachet/"
+      ],
+      [
+        "酿酒师 Patrick Essa：Caillerets 地形记录（2013）",
+        "https://www.degustateurs.pro/article-climat-premier-cru-caillerets-a-chassagne-montrachet-116451240.html"
+      ]
+    ],
+    "producers": []
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Chassagne du Clos Saint-Jean",
+    "location": "[资料描述] 种植者 Patrick Essa 在2013年署名文章中，把 Les Murées 定位在 Chassagne du Clos Saint-Jean 正下方，并认为后者是 Clos Saint-Jean 最初的核心部分。这提供了具体上下坡关系；关于起源的说法是 Essa 的历史判断，不等于已查证的创园年代。2009年法定表仅将本地名的一部分列入 Clos Saint-Jean 命名组。",
+    "style": "[事实] Essa 同文品评的 Lamy-Pillot Clos Saint-Jean 红酒2009明确来自下方 Les Murées，因此其中红黏土和酒感描述不能移到本地块。本次仍未找到明确来自 Chassagne du Clos Saint-Jean 本名地块、可核对年份的酒款来源说明，不登记猜测生产者或独立风味。",
+    "explore": "[判断] 可把此处作为了解 Clos Saint-Jean 核心与下坡 Les Murées 关系的入口，要求生产者明确地块在两者哪一侧。比较时先核实葡萄来源，不把宽泛 Clos Saint-Jean 标签或 Essa 对邻园的品评当成本园样本。",
+    "sources": [
+      [
+        "2009年法定地名分组表（历史资料）",
+        "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000021191001/2024-11-30"
+      ],
+      [
+        "Patrick Essa（2013）：Les Murées 与 Chassagne du Clos Saint-Jean 的坡位及历史解释",
+        "https://www.degustateurs.pro/article-chassagne-montrachet-clos-saint-jean-rouge-2009-domaine-lamy-pillot-a-chassagne-montrachet-116578570.html"
+      ]
+    ],
+    "producers": []
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Clos Chareau",
+    "location": "[资料描述] Château de la Crée 的资料描述其在 Morgeot 区域的0.36公顷地块，坡位较低、朝东南，上部较多石灰质，下部黏土较深。经营面积和内部土层差异属于酒庄所述持有部分，而非整个法定园面积。",
+    "style": "[资料描述] 酒庄2016年白酒页列示15个月培养、30%新桶，法文品鉴以白花、烟燧气息、鲜明入口和逐渐展开的圆润酒体为主，酸度延续到收尾。法英页面措辞不同，此处采用法文版本，不拼成统一的独立品评。",
+    "explore": "[判断] 这款酒可帮助检验低坡位白酒是否仍能保持鲜活。应核对 Château de la Crée、Maison Evenstad 等实际瓶标与年份，不能仅凭共同出现 Clos Chareau 就推定所有商业版本配方相同。",
+    "sources": [
+      [
+        "Château de la Crée：Clos Chareau 2016",
+        "https://www.la-cree.com/fr/les-vines/29/chassagne-montrachet-premier-cru-morgeot-clos-chareau"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Château de la Crée",
+        "url": "https://www.la-cree.com/fr/les-vines/29/chassagne-montrachet-premier-cru-morgeot-clos-chareau",
+        "type": "官方2016白酒资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Clos Pitois",
+    "location": "[资料描述] Roger Belland 的经销技术表明确将来源置于 Morgeot 内的 Clos Pitois，描述浅薄、多石的石灰质土及其老藤黑皮诺。该酒使用 Clos Pitois 的围墙园名称，应与泛称 Morgeot 的混酿区分。",
+    "style": "[资料描述] Vertdevin 对 Belland 2016年红酒的实际品鉴记录了肉感黑莓、草莓和紫李子。它提供的是特定年份红酒样本，不是全园白酒的风味说明；经销技术表也明确标作 Rouge。",
+    "explore": "[判断] 先确认酒色，再比较年份。适合研究 Chassagne 的黑皮诺表达，但不能因村庄以白酒知名便把此处红酒描述改写成霞多丽的浓郁风格。",
+    "sources": [
+      [
+        "Delaunay：Roger Belland Clos Pitois 红酒技术表",
+        "https://vincod.com/12J68F/get/tech-sheet/3731PY2VNB"
+      ],
+      [
+        "Vertdevin：Roger Belland Clos Pitois 2016 红酒实品品鉴",
+        "https://vertdevin.com/vins/domaine-roger-belland-morgeot-clos-pitois-2016-monopole-chassagne-montrachet-1er-cru/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Roger Belland",
+        "url": "https://vincod.com/12J68F/get/tech-sheet/3731PY2VNB",
+        "type": "经销技术表，红葡萄酒"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Clos Saint-Jean",
+    "location": "[资料描述] Morey-Coffinet 的2022年页面记载其0.20公顷朝东南、黏土中石灰质较多，黑皮诺种植于1978年。面积、树龄和朝向均针对这家酒庄的地块，不能扩大成整个 Clos Saint-Jean 的统一条件。",
+    "style": "[事实] 这个可核实样本为红酒，酒庄记载14至16个月培养、约40%至50%新桶，并不过滤。[判断] 这些工艺能作为比较酒体与木桶影响的线索，但没有独立品鉴时，不据此捏造固定的果香或单宁强度。",
+    "explore": "[判断] 把它与 Belland Clos Pitois 的红酒进行同年份比较比直接对照本村白酒更清楚。购买时仍需看酒色，因为园名本身不能代替生产商的葡萄品种说明。",
+    "sources": [
+      [
+        "Morey-Coffinet：Clos Saint-Jean 2022",
+        "https://www.morey-coffinet.com/fr_FR/vin/chassagne-montrachet-1er-cru-clos-saint-jean/2022"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Morey-Coffinet",
+        "url": "https://www.morey-coffinet.com/fr_FR/vin/chassagne-montrachet-1er-cru-clos-saint-jean/2022",
+        "type": "官方2022红酒地块与工艺资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Dent de Chien",
+    "location": "[资料描述] Coffinet-Duvernay 的进口商将其地块放在特级园上方、坡面转向 Saint-Aubin 的位置，表土偏浅、多石且富石灰质。这里应与 Saint-Aubin 的 Murgers des Dents de Chien 分开，后者不是本条目的别名。",
+    "style": "[资料描述] Coffinet-Duvernay 白酒资料描述梨、苹果、白花和湿石感，整体较紧致、清脆；所列培养约15个月、三分之一新桶。湿石感是品鉴词汇，不能拿来证明某种土壤直接进入酒液。",
+    "explore": "[判断] 可与同庄 Blanchot dessus 比较线条感与丰润度。探访或找酒时必须同时核对村名、等级和完整园名，尤其不要将复数 Dents 的 Saint-Aubin 酒误接到这里。",
+    "sources": [
+      [
+        "Palm Bay：Coffinet-Duvernay Dent de Chien",
+        "https://www.palmbay.com/wines/domaine-coffinet-duvernay/chassagne-montrachet-1er-cru-dent-de-chien-2/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Coffinet-Duvernay",
+        "url": "https://www.palmbay.com/wines/domaine-coffinet-duvernay/chassagne-montrachet-1er-cru-dent-de-chien-2/",
+        "type": "合作进口商白酒资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru En Cailleret",
+    "location": "[资料描述] Morey-Coffinet 的合作进口商明确将葡萄来源写作 En Cailleret，面积约0.65公顷，表层多石灰岩碎石，并列有1985、1990年种植记录。网页网址仍含 Les Caillerets，但标题与正文提供了 En Cailleret 的直接来源说明；不是凭复数酒名推定地块。",
+    "style": "[资料描述] Gaja Distribuzione 对该庄酒款的说明强调活力、优雅、白垩般口感与较长的咸鲜收尾；记载15个月培养、35%新桶。以上是这份酒款资料，不是整园或历年的统一工艺。",
+    "explore": "[判断] 适合追踪同一生产者多个年份，观察紧致感随瓶龄如何变化。若需要精确到地图多边形，还应向酒庄核对持有位置，而不要仅凭酒标复数形式进行边界合并。",
+    "sources": [
+      [
+        "Gaja Distribuzione：Morey-Coffinet En Cailleret",
+        "https://www.gajadistribuzione.it/prodotto/chassagne-montrachet-1er-cru-les-caillerets-2/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Morey-Coffinet",
+        "url": "https://www.gajadistribuzione.it/prodotto/chassagne-montrachet-1er-cru-les-caillerets-2/",
+        "type": "合作进口商明确指名 En Cailleret 的地块与白酒资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru En Remilly",
+    "location": "[资料描述] Philippe Colin 将其约0.1992公顷地块置于 Saint-Aubin 山谷出口、特级园坡面延伸处。资料明确标示 Chassagne-Montrachet；同名 Saint-Aubin En Remilly 的资料不能替代本园。",
+    "style": "[资料描述] Philippe Colin 的酒款说明以丰厚感、矿物感、轻微烘烤和燧石气息为线索。这些属于其白酒表达，而不是海拔或邻近特级园就能推导出的品质保证。",
+    "explore": "[判断] 最有价值的比较之一是同年份的 Chassagne En Remilly 与 Saint-Aubin En Remilly，但须保留两者独立身份。探索时关注酸度和果肉感，而不是把地名相同当成风土相同的证据。",
+    "sources": [
+      [
+        "Philippe Colin：Chassagne En Remilly",
+        "https://philippe-colin.fr/vins/chassagne-montrachet-en-remilly/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Philippe Colin",
+        "url": "https://philippe-colin.fr/vins/chassagne-montrachet-en-remilly/",
+        "type": "官方 Chassagne 一级园白酒资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru En Virondot",
+    "location": "[资料描述] Marc Morey 的进口商把其来源描述为约350米的高坡、浅薄石灰质土，并称该庄经营、装瓶这一约2.1公顷园的葡萄。这是经营与生产说明，不能不经产权证据便改写成全园单一所有权。",
+    "style": "[资料描述] Banville 的技术表记录桶中酒泥培养后再入罐，品鉴提到青柠、花香、香草和糕点气息，口感圆润而带多汁活力。这是 Marc Morey 的酒款样本，高坡并不意味着成酒必然瘦削。",
+    "explore": "[判断] 可把它作为观察高坡酒如何兼顾果肉感与鲜活度的样本。核对具体年份的培养说明，并区分独家经营、独家装瓶与产权意义上的独占园。",
+    "sources": [
+      [
+        "Banville：Marc Morey En Virondot 技术表",
+        "https://www.banvillewine.com/pdf/en/tasting-handout/314-chassagne-montrachet-1er-cru-en-virondot.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Marc Morey",
+        "url": "https://www.banvillewine.com/pdf/en/tasting-handout/314-chassagne-montrachet-1er-cru-en-virondot.pdf",
+        "type": "合作进口商地块与白酒技术表"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Ez Crets",
+    "location": "[资料描述] Bruno Colin 的 La Maltroie 白酒技术表把0.55公顷来源明确记作 Ez Crets，并列出不同年代的种植部分。黏土石灰质土的说明针对该庄地块，不能视为整个 Ez Crets 的完整土壤剖面。",
+    "style": "[资料描述] 该庄以 La Maltroie 装瓶的样本描述蜜饯柑橘、桃、梨及杏仁，口感宽阔而集中；技术表采用350升桶培养后再入罐。这里可以建立小地名与酒款的联系，是因为技术表明示来源，而不是两园名字相近。",
+    "explore": "[判断] 找酒时可搜索 Bruno Colin La Maltroie，但应留存对应的 Ez Crets 来源说明。与其他 La Maltroie 比较时，要把不同地块来源和酒庄做法同时纳入，而非一律称为同一片葡萄园。",
+    "sources": [
+      [
+        "Bruno Colin：La Maltroie 白酒技术表",
+        "https://www.domaine-bruno-colin.com/assets/vins_fiche/pdf/fr/chassagne_montrachet_premier_cru_la-maltroie_blanc_bruno_colin.eb48a8d2.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Bruno Colin",
+        "url": "https://www.domaine-bruno-colin.com/assets/vins_fiche/pdf/fr/chassagne_montrachet_premier_cru_la-maltroie_blanc_bruno_colin.eb48a8d2.pdf",
+        "type": "官方 Ez Crets 来源，酒标为 La Maltroie"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Ez Crottes",
+    "location": "[资料描述] 本名在一级园法定清单中独立列出。Lamy-Pillot 的商业渠道材料把 Ez Crottes 与 Guerchère 列作其 Morgeot 红酒的来源；这只能确认该材料中的混酿联系，未提供本园完整面积、坡向或土壤剖面。",
+    "style": "[资料描述] 所引2023年 Morgeot 红酒材料提到覆盆子、甘草、林地气息及细致单宁。[事实] 这是包含其他地块的成酒描述，无法把某一种香气分配给 Ez Crottes，本次也未查到可核实的单独装瓶品鉴。",
+    "explore": "[判断] 适合从 Morgeot 混酿的来源清单继续追踪。购买前向酒庄核实所选年份是否仍采用此地块，不能把一份经销材料当作永久葡萄来源或单园风格证据。",
+    "sources": [
+      [
+        "2011年核准产区规范：一级园名称清单",
+        "https://www.bourgogne-wines.jp/our-wines-our-terroir/all-bourgogne-wines/gallery_files/site/321/19990/20208.pdf"
+      ],
+      [
+        "QoQa：Lamy-Pillot 2023 酒款材料（商业渠道）",
+        "https://download.qoqa.ch/fr/offers/83078.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Lamy-Pillot",
+        "url": "https://download.qoqa.ch/fr/offers/83078.pdf",
+        "type": "商业渠道混酿来源线索，非单园酒，需核对年份"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Francemont",
+    "location": "[资料描述] Bruno Colin 的 Morgeot 白酒技术表明确指向 Francemont 的0.41公顷，种植于1963年，土壤为黏土石灰质。这个小地名有可追溯的生产商样本，不必用笼统的 Morgeot 村南介绍替代。",
+    "style": "[资料描述] 该技术表的霞多丽经350升桶培养后入罐，酒庄描述年轻时较含蓄，逐渐呈现圆润、力量与清新并存的口感及较长余味。树龄与培养方案仅属于 Bruno Colin 所述部分。",
+    "explore": "[判断] 可将这款标作 Morgeot 的酒与同庄来自 Champs Jendreau、标作 La Boudriotte 的酒并列。这样的比较能检验来源差异，但不能排除采收与酿造的影响。",
+    "sources": [
+      [
+        "Bruno Colin：Morgeot / Francemont 技术表",
+        "https://mobile.domaine-bruno-colin.com/assets/vins_fiche/pdf/en/chassagne_montrachet_premier_cru_morgeot_blanc_bruno_colin_EN.64acfb6c.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Bruno Colin",
+        "url": "https://mobile.domaine-bruno-colin.com/assets/vins_fiche/pdf/en/chassagne_montrachet_premier_cru_morgeot_blanc_bruno_colin_EN.64acfb6c.pdf",
+        "type": "官方 Francemont 来源，酒标为 Morgeot"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Guerchère",
+    "location": "[资料描述] 一级园清单独列 Guerchère；Lamy-Pillot 的渠道材料将它列入 Morgeot 红酒来源，而 World of Fine Wine 的地块采访也讨论了该庄在此一带的 Morgeot 组成。资料可建立来源联系，但不足以断言这里全部由该庄经营。",
+    "style": "[资料描述] 2023年渠道材料中的 Morgeot 红酒同时涉及 Ez Crottes，描述红果、甘草及有酸度支撑的口感。[事实] 该混酿不能用来独立量化 Guerchère 的果味、单宁或陈年潜力。",
+    "explore": "[判断] 这里更适合作为辨读 Morgeot 配方的线索。比较酒款时保留地块组合，向生产者索取分开酿造或来源确认；不要因相邻或同属一个标示组便推定土壤相同。",
+    "sources": [
+      [
+        "2011年核准产区规范：一级园名称清单",
+        "https://www.bourgogne-wines.jp/our-wines-our-terroir/all-bourgogne-wines/gallery_files/site/321/19990/20208.pdf"
+      ],
+      [
+        "QoQa：Lamy-Pillot 2023 酒款材料（商业渠道）",
+        "https://download.qoqa.ch/fr/offers/83078.pdf"
+      ],
+      [
+        "World of Fine Wine：2023年勃艮第地块采访",
+        "https://worldoffinewine.com/news-features/2023-burgundy-guide-villages-vineyards"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Lamy-Pillot",
+        "url": "https://download.qoqa.ch/fr/offers/83078.pdf",
+        "type": "Morgeot 混酿来源，商业渠道资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru La Boudriotte",
+    "location": "[资料描述] Bruno Colin 的资料解释 La Boudriotte 与若干较小地名的标示关系，其自家酒的葡萄明确来自 Champs Jeandreau。因此应区分较宽的 La Boudriotte 酒标与地图上本名地块，不能把该庄持有面积填成本名园总面积。",
+    "style": "[资料描述] 该庄白酒是一个已核实小地名来源的 La Boudriotte 商业样本，说明强调圆润、清新及矿物感收尾。[事实] 这一品鉴不能证明本名 La Boudriotte 小地块单独具有同样风味，本次未找到可无歧义拆分它的单独品鉴。",
+    "explore": "[判断] 比较同名酒之前先核对来源是否为 Champs Jendreau、Les Fairendes 或本名部分。把酒标理解为来源调查的起点，能避免把同一称谓下的不同土地误当成纯粹的酒庄差异。",
+    "sources": [
+      [
+        "Bruno Colin：La Boudriotte 地块技术表",
+        "https://mobile.domaine-bruno-colin.com/assets/vins_fiche/pdf/en/chassagne_montrachet_premier_cru_la_boudriotte_blanc_bruno_colin_EN.bf3f6542.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Bruno Colin",
+        "url": "https://mobile.domaine-bruno-colin.com/assets/vins_fiche/pdf/en/chassagne_montrachet_premier_cru_la_boudriotte_blanc_bruno_colin_EN.bf3f6542.pdf",
+        "type": "La Boudriotte 标示样本，明确来源为 Champs Jendreau，非本名小地块证明"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru La Cardeuse",
+    "location": "[资料描述] Benoit Moreau 的进口商分别提供此园红、白酒资料：白酒部分约0.15公顷，位于中坡，表土约10厘米，带黏土与泥灰岩；红酒部分约0.25公顷分布在白酒地块上下。数字仅指其经营部分。",
+    "style": "[事实] 白酒采用1960年种植的霞多丽，旧桶发酵培养约16个月；红酒来自不同树龄的黑皮诺，整串比例随年份调整，采用温和提取。[判断] 此处不能用单一的浓厚红酒形象概括；工艺资料也不足以替代实际风味品鉴。",
+    "explore": "[判断] 可以选择同庄同年红、白两款，观察同一地名下不同品种与位置的表达。更重要的是先核对酒色，避免把传统红酒印象变成这里不产白酒的错误结论。",
+    "sources": [
+      [
+        "Becky Wasserman：Benoit Moreau La Cardeuse 白酒",
+        "https://www.beckywasserman.com/domaines/benoit-moreau-larlesienne/chassagne-montrachet-1er-cru-blanc-la-cardeuse/"
+      ],
+      [
+        "Becky Wasserman：Benoit Moreau La Cardeuse 红酒",
+        "https://www.beckywasserman.com/domaines/benoit-moreau-larlesienne/chassagne-montrachet-1er-cru-rouge-la-cardeuse/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Benoit Moreau",
+        "url": "https://www.beckywasserman.com/domaines/benoit-moreau-larlesienne/chassagne-montrachet-1er-cru-blanc-la-cardeuse/",
+        "type": "合作进口商白酒地块资料"
+      },
+      {
+        "producer": "Benoit Moreau",
+        "url": "https://www.beckywasserman.com/domaines/benoit-moreau-larlesienne/chassagne-montrachet-1er-cru-rouge-la-cardeuse/",
+        "type": "合作进口商红酒地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru La Chapelle",
+    "location": "[资料描述] Louis Jadot 的资料把 Clos de la Chapelle 放在 Morgeot 旧教堂后方，描述较深的泥灰质黏土。其所述 Duc de Magenta 围墙园与 Jadot 的生产合作，不能扩大成整个 La Chapelle 法定地名都是同一独占产业。",
+    "style": "[资料描述] Kobrand 对 Jadot 2018年 Clos de la Chapelle 白酒的说明提到柑橘、白花、湿土气息及宽阔而绵长的口感。此处作为有明确围墙园来源的样本，不代表 La Chapelle 所有地块和酒色。",
+    "explore": "[判断] 适合把修道院遗址、围墙园产权及瓶上生产者三个层次分开。比较 Abbaye de Morgeot 时应确认实际葡萄来源，不能仅凭都与教堂有关就把两款酒视为同园。",
+    "sources": [
+      [
+        "Louis Jadot：Morgeot Clos de la Chapelle 技术表",
+        "https://www.louisjadot.com/bo/wp-content/pdf/vins/vin-1487-chassagne-montrachet-morgeot-clos-de-la-chapelle-blanc.pdf"
+      ],
+      [
+        "Kobrand：Louis Jadot Clos de la Chapelle 2018",
+        "https://www.kobrandwineandspirits.com/release/louis_jadot_cote_d_or_burgundies_chassagne_montrachet_morgeot_clos_de_la_chapelle_premier_cru_blanc_2018/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Louis Jadot / Duc de Magenta",
+        "url": "https://www.louisjadot.com/bo/wp-content/pdf/vins/vin-1487-chassagne-montrachet-morgeot-clos-de-la-chapelle-blanc.pdf",
+        "type": "官方 Clos de la Chapelle 白酒资料，范围限所述围墙园"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru La Grande Borne",
+    "location": "[资料描述] Fontaine-Gagnard 的 Morgeot 白酒技术表明确给出 lieu-dit La Grande Borne，记录其0.7044公顷、1956年种植的霞多丽，浅土中有小石块且排水较好。这些都是酒庄持有部分的数据。",
+    "style": "[资料描述] 酒庄形容这款酒年轻时较内敛，随发展呈现饱满力量与矿物感。它以 Morgeot 装瓶，但技术表明确的小地名让关联有依据；不能据此认定所有 Morgeot 都来自 La Grande Borne。",
+    "explore": "[判断] 是值得用技术表反查正标的地块。可与同庄 Vigne Derrière 来源的 Les Caillerets 比较结构与展开速度，避免将酒标上的大名称当作唯一可用的地理信息。",
+    "sources": [
+      [
+        "Fontaine-Gagnard：La Grande Borne / Morgeot 白酒",
+        "https://mobile.domaine-fontaine-gagnard.com/wine-pdf.php?lang=fr&wine=chassagne-montrachet-1er-cru-morgeot-blanc"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Fontaine-Gagnard",
+        "url": "https://mobile.domaine-fontaine-gagnard.com/wine-pdf.php?lang=fr&wine=chassagne-montrachet-1er-cru-morgeot-blanc",
+        "type": "官方 La Grande Borne 来源，酒标为 Morgeot"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru La Grande Montagne",
+    "location": "[资料描述] Hachette 对 Lamy-Pillot 的资料将其约0.15公顷部分置于 Morgeot 上方的高坡。这里的 La Grande Montagne 是具体酒款所述来源，不能不加区分地借用历史命名组中其他高坡园的面积和土壤。",
+    "style": "[资料描述] Hachette 品鉴的2015年白酒有草本、柑橘、白花与布里欧修气息，评价重点是酸度、丰润感及木桶的平衡。评价对应当年的 Lamy-Pillot，不是本园长期固定风格。",
+    "explore": "[判断] 适合与同庄较低坡位的 Morgeot 白酒比较，但应控制年份和瓶况。高坡位置不自动意味着酸度更高，也不应仅凭 Montagne 一词推算海拔。",
+    "sources": [
+      [
+        "Hachette：Lamy-Pillot Grande Montagne 2015",
+        "https://www.hachette-vins.com/guide-vins/les-vins/dom-lamy-pillot-grande-montagne-2015-2018/201824889/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Lamy-Pillot",
+        "url": "https://www.hachette-vins.com/guide-vins/les-vins/dom-lamy-pillot-grande-montagne-2015-2018/201824889/",
+        "type": "Hachette 2015年酒款与地块记录"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru La Maltroie",
+    "location": "[资料描述] Coffinet-Duvernay 的进口商把其地块放在村庄中部附近，描述石砾表层与较深的含矿物黏土、石灰岩底层。与此不同，部分生产商的 La Maltroie 标签明确采用 Ez Crets 或其他小地名来源，故不能统一套用这份土壤描述。",
+    "style": "[资料描述] Coffinet-Duvernay 的白酒资料描述熟梨、忍冬及薄荷气息，口感有力量，酸度维持平衡；列出约15个月培养和三分之一新桶。这是该庄酒款的说明，不是所有 La Maltroie 的模板。",
+    "explore": "[判断] 可与来自 Ez Crets 的 Bruno Colin 同名酒并列，先研究来源，再比较口感。没有地块说明时不要把生产商样本直接扩展成整个命名区域的平均性格。",
+    "sources": [
+      [
+        "Palm Bay：Coffinet-Duvernay La Maltroie",
+        "https://www.palmbay.com/wines/domaine-coffinet-duvernay/chassagne-montrachet-1er-cru-la-maltroie/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Coffinet-Duvernay",
+        "url": "https://www.palmbay.com/wines/domaine-coffinet-duvernay/chassagne-montrachet-1er-cru-la-maltroie/",
+        "type": "合作进口商白酒资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru La Romanée",
+    "location": "[资料描述] Morey-Coffinet 的2022年地块页记录其0.81公顷朝东南，土壤为较富石灰质的黏土与泥灰岩，霞多丽包含1957及2015年种植部分。这里是 Chassagne 的一级园，不能与 Vosne 的同名特级园混为一谈。",
+    "style": "[事实] 酒庄为该2022年白酒列出14至16个月培养与约30%至50%新桶。[判断] 老藤与较年轻种植并存，不能把整款酒宣传成全部1957年老藤；所引页面也不足以支持自创的果香、酸度或陈年窗口。",
+    "explore": "[判断] 适合与同庄 Les Fairendes 的同年份白酒比较。观察具体瓶况与培养表现，不要把 La Romanée 名称所带来的其他产区声望当成此园的证据。",
+    "sources": [
+      [
+        "Morey-Coffinet：La Romanée 2022",
+        "https://www.morey-coffinet.com/fr_FR/vin/chassagne-montrachet-1er-cru-la-romanee/2022"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Morey-Coffinet",
+        "url": "https://www.morey-coffinet.com/fr_FR/vin/chassagne-montrachet-1er-cru-la-romanee/2022",
+        "type": "官方2022白酒地块与工艺资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru La Roquemaure",
+    "location": "[资料描述] Hachette 的 Fleurot-Larose 资料介绍 Morgeot 内约0.62公顷的 Clos de la Roquemaure。它是一个可识别的围墙园样本；页面的 monopole 说明只用于所述 Clos，不能据此宣称法定 La Roquemaure 全部归一家所有。",
+    "style": "[资料描述] Hachette 对2018年白酒记录了黄油、花香、柑橘，口感宽厚有肉感，同时保留酸度，余味有木桶影响。年份、生产者及围墙园来源都应随描述保留。",
+    "explore": "[判断] 这款酒适合作为追查本园的起点，但不要删去 Clos 就把范围默认为完全一致。讨论丰满度时也要保留2018年份条件，而非给所有 La Roquemaure 酒贴上浓厚标签。",
+    "sources": [
+      [
+        "Hachette：Fleurot-Larose Clos de la Roquemaure 2018",
+        "https://www.hachette-vins.com/guide-vins/les-vins/dom-fleurot-larose-clos-de-la-roquemaure-monopole-2018-2022/202262723/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Fleurot-Larose",
+        "url": "https://www.hachette-vins.com/guide-vins/les-vins/dom-fleurot-larose-clos-de-la-roquemaure-monopole-2018-2022/202262723/",
+        "type": "Hachette 2018白酒，范围限 Clos de la Roquemaure"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Baudines",
+    "location": "[资料描述] Louis Latour 将其 Baudines 来源放在林缘坡顶、海拔约315米，描述外观偏白、较紧实的黏土石灰质土。这是有出处的高坡位置记录，但不能将该数值看成整个多边形所有点的海拔。",
+    "style": "[资料描述] 酒庄2020年页面收录的 Burghound 品鉴强调柑橘、煮梨和轻微花香，口感有活力、收尾很干；其较早年份记录并非完全相同。页面工艺所列桶陈与新桶比例仅适用于 Louis Latour 的说明。",
+    "explore": "[判断] 可选同庄不同年份观察高坡酒在成熟条件变化下的口感，而不是直接由林缘位置断言每年都清瘦。把2020年品鉴与2018年或2014年的评论分开读取尤其重要。",
+    "sources": [
+      [
+        "Louis Latour：Baudines 2020",
+        "https://www.louislatour.com/en/wines/190/chassagne-montrachet-1er-cru-baudines/2020"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Louis Latour",
+        "url": "https://www.louislatour.com/en/wines/190/chassagne-montrachet-1er-cru-baudines/2020",
+        "type": "官方2020年份页及所引品鉴"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Boirettes",
+    "location": "[资料描述] HH&C 对 Marc-Antonin Blain 的2024年 Morgeot 红酒明确列出 Les Brussonnes 与 Les Boirettes 两个来源地块，位于 Abbaye de Morgeot 与 Santenay 村界之间，两处所用藤株均记为1920年代种植。小串、厚皮小果和低产量也是该酒商对这些老藤的描述，不代表整个法定园具有同一树龄或种植状态。",
+    "style": "[资料描述] HH&C 描述上述2024年两地混酿红酒果味成熟、口腔中段充实，单宁柔和且收尾清新；不能从这款混酿分离出 Boirettes 的单独贡献。Liberty Wines 另列 Jean-Noël Gagnard 的2019年 Les Boirettes 本名酒款，但页面没有可明确归于该款的独立品鉴，不能挪用同页其他酒的风味。",
+    "explore": "[判断] 可分别沿 Jean-Noël Gagnard 的本名酒款和 Marc-Antonin Blain 的 Morgeot 红酒追查，前者用于寻找独立样本，后者用于理解老藤小地块如何进入较宽标签。两条线索不应合并为同一配方；精确土层及独立年份风味仍需补证。",
+    "sources": [
+      [
+        "INAO：Les Boirettes 白酒名称档案",
+        "https://www.inao.gouv.fr/produit/chassagne-montrachet-premier-cru-les-boirettes-blanc-9778"
+      ],
+      [
+        "HH&C：Marc-Antonin Blain Morgeot 红酒2024，两处老藤来源",
+        "https://www.hhandc.co.uk/all-wines/2024-chassagne-montrachet-rouge-1er-morgeot-domaine-marc-antonin-blain/"
+      ],
+      [
+        "Liberty Wines：Jean-Noël Gagnard Les Boirettes 2019 酒款档案",
+        "https://www.libertywines.co.uk/our-portfolio/DG310-chassagne-montrachet-1er-cru-les-boirettes"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Jean-Noël Gagnard",
+        "url": "https://www.libertywines.co.uk/our-portfolio/DG310-chassagne-montrachet-1er-cru-les-boirettes",
+        "type": "进口商确认的2019本名酒款；页面未提供独立品鉴"
+      },
+      {
+        "producer": "Domaine Marc-Antonin Blain",
+        "url": "https://www.hhandc.co.uk/all-wines/2024-chassagne-montrachet-rouge-1er-morgeot-domaine-marc-antonin-blain/",
+        "type": "2024 Morgeot 红酒的两地混酿来源之一，非独立Boirettes装瓶"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Bondues",
+    "location": "[资料描述] 历史分组表将 Les Bondues 联系到 Les Chenevottes 名称组。Darviot-Perrin 的进口商提供了本名黑皮诺酒的独立资料，描述其藤龄平均约60年；这一年龄仅指该庄来源，不是整园统一种植年份。",
+    "style": "[资料描述] Alliance Wine 的2023年资料记录樱桃、覆盆子、木槿花气息及丰润而细致的结构；完全去梗、以淋皮为主，12个月桶陈后再入罐。这个明确红酒样本不能照搬到 Chenevottes 的白酒上。",
+    "explore": "[判断] 可用它观察村北命名体系中容易被白酒遮住的红酒表达。优先与同年份 Clos Saint-Jean 红酒比较果味与单宁，不必仅因 Chenevottes 关联便寻找所谓共同白酒风格。",
+    "sources": [
+      [
+        "2009年法定地名分组表（历史资料）",
+        "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000021191001/2024-11-30"
+      ],
+      [
+        "Alliance Wine：Darviot-Perrin Les Bondues 2023 红酒",
+        "https://www.alliancewine.com/domaine-darviot-perrin/chassagne-montrachet-rouge-1er-cru-les-bondues-2023-6580"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Darviot-Perrin",
+        "url": "https://www.alliancewine.com/domaine-darviot-perrin/chassagne-montrachet-rouge-1er-cru-les-bondues-2023-6580",
+        "type": "合作进口商2023红酒资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Brussonnes",
+    "location": "[资料描述] La Revue du vin de France 收录 Simon Colin 的 Morgeot Les Brussonnes，提供了本名与 Morgeot 同时出现在酒款中的实证。历史表中的较宽分组与这一具体酒款来源，不应被解释为组内每个小地名完全相同。",
+    "style": "[资料描述] La RVF 对 Simon Colin 2021年红酒的记录突出黑醋栗、轻盈修长的轮廓、脆爽感和酸度，而非浓厚肉感。这是生产者与年份的实品例证，不是所有 Les Brussonnes 的普遍结论。",
+    "explore": "[判断] 该样本适合检验 Morgeot 红酒一定厚重的刻板印象。购买时保留 Les Brussonnes 后缀和年份，不要将 Simon Colin 的其他 Morgeot 酒款自动视为同一来源。",
+    "sources": [
+      [
+        "La RVF：Simon Colin Morgeot Les Brussonnes",
+        "https://www.larvf.com/chassagne-montrachet-premier-cru-morgeot-les-brussonnes%2C4813629.asp"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Simon Colin",
+        "url": "https://www.larvf.com/chassagne-montrachet-premier-cru-morgeot-les-brussonnes%2C4813629.asp",
+        "type": "La RVF 2021红酒品鉴记录"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Champs gain",
+    "location": "[资料描述] Becky Wasserman 为 Benoit Moreau 提供明确标作 Chassagne-Montrachet Champs Gain 的资料，确认使用采购的有机霞多丽葡萄。页面没有给出足够精确的地籍、土层和面积，本条不从酒商的概括方位推定整个法定地块位置。",
+    "style": "[事实] 该酒采用自然酵母，在旧桶中发酵培养约16个月，压榨前是否破碎取决于成熟度。[判断] 这些资料支持它作为低新桶干预的工艺比较样本，但不能在没有品鉴记录时编写固定柑橘香或矿物强度。",
+    "explore": "[判断] 同名词组也见于其他村庄，必须核对 Chassagne-Montrachet。尤其应区别采购葡萄的生产关联与土地所有权，不能把进口商列有此酒理解成 Benoit Moreau 拥有整园。",
+    "sources": [
+      [
+        "Becky Wasserman：Benoit Moreau Champs Gain",
+        "https://www.beckywasserman.com/domaines/benoit-moreau-larlesienne/chassagne-montrachet-1er-cru-champs-gain/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Benoit Moreau",
+        "url": "https://www.beckywasserman.com/domaines/benoit-moreau-larlesienne/chassagne-montrachet-1er-cru-champs-gain/",
+        "type": "合作进口商资料，采购葡萄而非产权证明"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Chaumes",
+    "location": "[资料描述] 法定清单将 Les Chaumes 与 Les Chaumées 分别列名。World of Fine Wine 的2023年采访把 Lamy-Pillot 的 Boudriotte 来源联系到 Chaumes 与 Champs Jendreau；这是可追踪的混酿线索，不能由近似拼写转用 Chaumées 的高坡资料。",
+    "style": "[资料描述] 采访对该 Boudriotte 白酒的讨论偏向较细致的表达。[事实] 由于它涉及多个地块，不能确定其中 Les Chaumes 的独立风格。Morey-Coffinet 的 Les Chaumes 2022页面则未标一级园，不能用作本一级园的已确认酒款。",
+    "explore": "[判断] 此处首要工作是辨别级别和重音：Les Chaumes 不等于 Les Chaumées，村级 Les Chaumes 也不能自动配入一级园。Lamy-Pillot 可作为进一步核实来源的对象，而不是已证实的单园装瓶。",
+    "sources": [
+      [
+        "2011年核准产区规范：一级园名称清单",
+        "https://www.bourgogne-wines.jp/our-wines-our-terroir/all-bourgogne-wines/gallery_files/site/321/19990/20208.pdf"
+      ],
+      [
+        "World of Fine Wine：2023年勃艮第地块采访",
+        "https://worldoffinewine.com/news-features/2023-burgundy-guide-villages-vineyards"
+      ],
+      [
+        "Morey-Coffinet：Les Chaumes 2022（村级，排除误配用）",
+        "https://www.morey-coffinet.com/fr_FR/vin/chassagne-montrachet-les-chaumes/2022"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Lamy-Pillot",
+        "url": "https://worldoffinewine.com/news-features/2023-burgundy-guide-villages-vineyards",
+        "type": "采访所述 Boudriotte 多地块来源，非独立 Les Chaumes 装瓶"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Chaumées",
+    "location": "[资料描述] Vincent & François Jouard 将其 Clos de la Truffière 部分放在村北中坡、朝东，坡较陡，红色表土较薄且多石。约0.71公顷是这家酒庄所述部分，不是整个 Les Chaumées 法定园的面积。",
+    "style": "[资料描述] Jouard 的白酒说明强调花香、果香及核果，口感细致，酸度清楚、余味较长。其具体围墙园资料比村级白酒概述更有指向性，但仍不能代表全园所有生产者。",
+    "explore": "[判断] 可从 Jouard 的 Clos de la Truffière 后缀追踪来源，观察细致度与果肉感是否兼容。不要把资料复制给少一个重音字母的 Les Chaumes，两者在法定名单中独立存在。",
+    "sources": [
+      [
+        "Vincent & François Jouard：Les Chaumées Clos de la Truffière",
+        "https://www.vf-jouard.com/fr_FR/vin/chassagne-montrachet-1er-cru-les-chaumees-clos-de-la-truffiere"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Vincent & François Jouard",
+        "url": "https://www.vf-jouard.com/fr_FR/vin/chassagne-montrachet-1er-cru-les-chaumees-clos-de-la-truffiere",
+        "type": "官方白酒资料，范围限 Clos de la Truffière 部分"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Combards",
+    "location": "[资料描述] Patrick Essa 在2013年的地形记录中将 Les Combards 置于村屋上方、Caillerets 范围的较高部分，并讨论较凉、成熟较晚的条件。这是有署名的酿酒师田间观察，不是最新地籍测量。",
+    "style": "[资料描述] Essa 将此部分的表达形容为较锐利，并在当时提及 Coffinet 与 Gagnard 的地块。[事实] 本次未获得能将某一现售年份瓶款无歧义落到 Les Combards 的生产者技术表，故不把历史持有线索登记成已核实的现行生产商关系。",
+    "explore": "[判断] 探索 Caillerets 时可专门询问其是否来自 Les Combards。历史评论可指引下一步调查，但不能代替年份品鉴，更不能把同组 En Cailleret 的工艺和土壤深度移植过来。",
+    "sources": [
+      [
+        "酿酒师 Patrick Essa：Caillerets 地形记录（2013）",
+        "https://www.degustateurs.pro/article-climat-premier-cru-caillerets-a-chassagne-montrachet-116451240.html"
+      ]
+    ],
+    "producers": []
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Commes",
+    "location": "[资料描述] Patrick Essa 在 Domaine Buisson-Charles 网站2016年的村庄解读中，将 Les Commes 描述为沿国道展开的狭长黏土地带，并将其与 Les Bondues、Les Chenevottes 本名地块分开讨论。这是有署名种植者的地形与表土观察，不是全园钻探结论，也不能从 Commes 字形臆测成陡坡。",
+    "style": "[资料描述] Philipson Wine 的 Thomas Morey Les Chenevottes 白酒2024页面明确列出 Les Bondues、Les Commes、Les Chenevottes 三个来源，品鉴以成熟柑橘、梨及奶油般质感描述整款酒。[事实] 该来源说明来自经销商，尚未取得酒庄技术表复核；混酿品鉴不能视作 Les Commes 独立味型，也不能推算三地比例。",
+    "explore": "[判断] 可沿 Thomas Morey 2024 Chenevottes 这一具体线索，向酒庄核实路旁狭长地块的持有范围与混酿比例。读地图时将路旁 Commes 与较宽 Chenevottes 标签分开，比根据同名酒的丰润感推导土层更可靠；独立装瓶及独立风味仍未确认。",
+    "sources": [
+      [
+        "INAO：Les Commes 白酒名称档案",
+        "https://www.inao.gouv.fr/produit/chassagne-montrachet-premier-cru-les-commes-blanc-9794"
+      ],
+      [
+        "Patrick Essa／Domaine Buisson-Charles（2016）：Commes 路旁黏土地带观察",
+        "https://www.buisson-charles.com/2016/01/comprendre-le-vignoble-de-chassagne-montrachet.html"
+      ],
+      [
+        "Philipson Wine：Thomas Morey Chenevottes 2024 三地块来源说明",
+        "https://philipsonwine.com/produkter/2024-chassagne-montrachet-blanc-1-cru-les-chenevottes-domaine-thomas-morey"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Thomas Morey",
+        "url": "https://philipsonwine.com/produkter/2024-chassagne-montrachet-blanc-1-cru-les-chenevottes-domaine-thomas-morey",
+        "type": "经销商记载的2024 Chenevottes 三地块混酿来源；待酒庄直接复核"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Embazées",
+    "location": "[资料描述] Seguin-Manuel 将其来源放在村南、Abbaye de Morgeot 上方坡地。这个相对位置有助于把 Les Embazées 与低处修道院周边的小园区分，而不需要凭村级介绍猜测本园海拔或地下水。",
+    "style": "[资料描述] Seguin-Manuel 的霞多丽资料描述鲜果、矿物感、烘烤和香草，入口精确、收尾带咸感；说明桶中发酵后有约15个月酒泥培养。这是该生产者的工艺与品鉴，不是整园统一味型。",
+    "explore": "[判断] 适合与来源较低的 Abbaye de Morgeot 同年份白酒比较清新感和果肉感。若不同生产者并列，应把木桶做法也纳入解释，不能把全部差别都归因于坡位。",
+    "sources": [
+      [
+        "Seguin-Manuel：Les Embazées",
+        "https://www.seguin-manuel.com/fr/vin/55/chassagne-montrachet-les-embazees"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Seguin-Manuel",
+        "url": "https://www.seguin-manuel.com/fr/vin/55/chassagne-montrachet-les-embazees",
+        "type": "官方地块与白酒资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Fairendes",
+    "location": "[资料描述] Jouard 将其 Morgeot Les Fairendes 来源置于村南，描述泥灰质石灰土、下部红土较深，上部土层较细薄。Morey-Coffinet 的2022年页则记载自家0.47公顷部分在2017年重植，显示同名园的树龄不能一概而论。",
+    "style": "[资料描述] Jouard 的白酒说明偏向丰润、黄油质感而保持精确感；Morey-Coffinet 提供的是另一持有部分的年轻种植及培养资料。两者不能拼成一块既全部老藤、又全部重植的虚构葡萄园。",
+    "explore": "[判断] 这是比较同园不同地块和树龄的合适入口。买酒时核对生产者、年份及重植信息，不要因为 Fairendes 与 Petites Fairendes 名称相似就将葡萄来源合并。",
+    "sources": [
+      [
+        "Vincent & François Jouard：Morgeot Les Fairendes",
+        "https://www.vf-jouard.com/fr_FR/vin/chassagne-montrachet-1er-cru-morgeot-les-fairendes"
+      ],
+      [
+        "Morey-Coffinet：Les Fairendes 2022",
+        "https://www.morey-coffinet.com/fr_FR/vin/chassagne-montrachet-1er-cru-les-fairendes/2022"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Vincent & François Jouard",
+        "url": "https://www.vf-jouard.com/fr_FR/vin/chassagne-montrachet-1er-cru-morgeot-les-fairendes",
+        "type": "官方 Morgeot Les Fairendes 白酒"
+      },
+      {
+        "producer": "Morey-Coffinet",
+        "url": "https://www.morey-coffinet.com/fr_FR/vin/chassagne-montrachet-1er-cru-les-fairendes/2022",
+        "type": "官方2022年份地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Grandes Ruchottes",
+    "location": "[资料描述] Benoit Moreau 的进口商说明其约0.17公顷位于高坡，土层约20至25厘米；种植由约三分之一1939年老藤和约三分之二2019年重植部分组成。此比例及土层深度仅描述该庄来源。",
+    "style": "[事实] 资料确认霞多丽、自然酵母及旧桶培养约16个月，但未提供可独立核对的特定年份风味品鉴。[判断] 高坡、薄土和老藤不能直接推出必然浓缩或咸鲜，也不能忽略相当比例的年轻种植。",
+    "explore": "[判断] 值得跟踪同一生产者连续年份，观察重植部分逐渐成熟后的表现。不要只摘取1939年便把整款酒说成全园古老藤；该页可以支持种植史，不能代替实品评估。",
+    "sources": [
+      [
+        "Becky Wasserman：Benoit Moreau Grandes Ruchottes",
+        "https://www.beckywasserman.com/domaines/benoit-moreau-larlesienne/chassagne-montrachet-1er-cru-grandes-ruchottes/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Benoit Moreau",
+        "url": "https://www.beckywasserman.com/domaines/benoit-moreau-larlesienne/chassagne-montrachet-1er-cru-grandes-ruchottes/",
+        "type": "合作进口商地块与工艺资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Grands Clos",
+    "location": "[资料描述] Coffinet-Duvernay 的进口商将其地块置于村南 Morgeot，描述下部泥灰质、中部偏白的石灰质土、上部更石砾化的内部变化。这是其酒款来源的局部剖面，不是整个 Les Grands Clos 的完整地质调查。",
+    "style": "[资料描述] 进口商对该白酒的主体说明强调花香、力量与矿物感，并列出酒泥培养后再入罐的方式。[事实] 页面夹有其他酒款的评论及可疑发酵温度单位，本条未采用这些内容，也未据其作年份品鉴结论。",
+    "explore": "[判断] 适合用来理解同一地块内部可能存在的土层差异。阅读商业页面时需核对评论对应的酒名，不能把旁列 Clos Saint-Jean 的评分和香气移到 Les Grands Clos。",
+    "sources": [
+      [
+        "Palm Bay：Coffinet-Duvernay Morgeot Les Grands Clos",
+        "https://www.palmbay.com/wines/domaine-coffinet-duvernay/chassagne-montrachet-1er-cru-morgeot-les-grands-clos/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Coffinet-Duvernay",
+        "url": "https://www.palmbay.com/wines/domaine-coffinet-duvernay/chassagne-montrachet-1er-cru-morgeot-les-grands-clos/",
+        "type": "合作进口商主体酒款资料，排除错配评论与温度字段"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Macherelles",
+    "location": "[资料描述] Hachette 的 Roux Père et Fils 条目给出本名白酒及黏土、泥灰质环境的描述。该条目的土壤说明限于所评酒的来源，本次不将未经交叉核实的面积或邻园边界写成全园事实。",
+    "style": "[资料描述] Hachette 对2013年白酒的品鉴以梨、烤苹果、香草和花香为线索，口感圆润，同时有酸度支撑。这是2013年 Roux 的具体表达，并非从霞多丽品种推演出的模板。",
+    "explore": "[判断] 可用它作为具有年份锚点的历史样本，再寻找同庄较新年份进行对照。若讨论全园风格，还需要更多不同生产者的资料，而不是把一个年份的圆润感推广为恒定特征。",
+    "sources": [
+      [
+        "Hachette：Roux Père et Fils Les Macherelles 2013",
+        "https://www.hachette-vins.com/guide-vins/les-vins/dom-roux-pere-et-fils-les-macherelles-2013-2016/201614634/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Roux Père et Fils",
+        "url": "https://www.hachette-vins.com/guide-vins/les-vins/dom-roux-pere-et-fils-les-macherelles-2013-2016/201614634/",
+        "type": "Hachette 2013白酒实品记录"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Murées",
+    "location": "[资料描述] Fontaine-Gagnard 的技术表介绍 Clos des Murées 的0.343公顷围墙园、1971年种植的霞多丽，土少而多石。独占说明针对这座 Clos；不能仅凭名称对应就把全部法定 Les Murées 都认定为该庄独占。",
+    "style": "[资料描述] 酒庄以花香、细致感、优雅和协调描述此白酒。相较笼统的 Clos Saint-Jean 分组资料，这个围墙园样本更具体，但它仍只代表 Fontaine-Gagnard 所述部分。",
+    "explore": "[判断] 先用完整的 Clos des Murées 酒名建立样本，再核对它与地图范围的关系。不要把围墙园面积当作整园面积，也不应将邻近红酒地块的单宁或黑果描述接到这款霞多丽上。",
+    "sources": [
+      [
+        "Fontaine-Gagnard：Clos des Murées 技术表",
+        "https://mobile.domaine-fontaine-gagnard.com/wine-pdf.php?lang=fr&wine=chassagne-montrachet-1er-cru-clos-des-murees"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Fontaine-Gagnard",
+        "url": "https://mobile.domaine-fontaine-gagnard.com/wine-pdf.php?lang=fr&wine=chassagne-montrachet-1er-cru-clos-des-murees",
+        "type": "官方 Clos des Murées 白酒，范围限所述围墙园"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Pasquelles",
+    "location": "[资料描述] Bruno Colin 的 Les Vergers 技术表明确写出葡萄来自 Les Pasquelles 的0.33公顷，种植年份为1974和1986，黏土石灰质土。这里的关联由生产商说明建立，不是因为两个地名相似。",
+    "style": "[资料描述] 技术表描述杏仁、榛子和鲜果，口感协调、清新，较丰富的香气与活泼收尾并存；350升桶培养后再入罐。它是明确来源于 Pasquelles、但使用 Les Vergers 正标的白酒样本。",
+    "explore": "[判断] 找酒时可先锁定 Bruno Colin Les Vergers 并保留来源表，不能要求瓶上一定出现 Pasquelles 才认可这条线索。与其他 Vergers 比较时先确认来源，避免把地块差异全部解释成酿酒风格。",
+    "sources": [
+      [
+        "Bruno Colin：Les Vergers / Les Pasquelles 技术表",
+        "https://mobile.domaine-bruno-colin.com/assets/vins_fiche/pdf/en/chassagne_montrachet_premier_cru_les-vergers_blanc_bruno_colin_EN.7604ce57.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Bruno Colin",
+        "url": "https://mobile.domaine-bruno-colin.com/assets/vins_fiche/pdf/en/chassagne_montrachet_premier_cru_les-vergers_blanc_bruno_colin_EN.7604ce57.pdf",
+        "type": "官方 Les Pasquelles 来源，酒标为 Les Vergers"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Petites Fairendes",
+    "location": "[资料描述] Climats 申遗档案第160—161页提供了独立的历史地籍线索：Les Petites Fairendes 对应1966年 AW 区115至120号，表列面积81阿尔55平方米，即0.8155公顷；Les Fairendes 另列 AW 78至114号。前者列在 La Boudriotte 或 Morgeot 名称体系下，但两处并非因名称相近就可合并。[事实] 这些是档案采用的历史地籍数据，不是今天的种植面积、产权清单或现行一级园边界测量。",
+    "style": "[事实] 本次没有找到 Les Petites Fairendes 独立地块的可靠年份品鉴或明确生产商来源表。Bruno Colin 在相关页面所述自家酒来自 Champs Jendreau，不是其经营 Petites Fairendes 的证明；Morey-Coffinet 的 Fairendes 资料也不能跨用。",
+    "explore": "[判断] 下一步可把 AW 115至120号这组历史编号交给种植者核对地籍沿革，再追查 La Boudriotte 或 Morgeot 酒款是否真正采用这里的葡萄。目前独特的可核实信息是历史地块身份；土层、坡向、持有者和独立风味仍待直接证据，不能用邻园填补。",
+    "sources": [
+      [
+        "2011年核准产区规范：一级园名称清单",
+        "https://www.bourgogne-wines.jp/our-wines-our-terroir/all-bourgogne-wines/gallery_files/site/321/19990/20208.pdf"
+      ],
+      [
+        "Climats 申遗档案第160—161页：1966年地籍编号及历史面积",
+        "https://www.climats-bourgogne.com/fichiers/14candidature-climats-tome1_1413279760.pdf"
+      ],
+      [
+        "Bruno Colin：La Boudriotte 地块技术表",
+        "https://mobile.domaine-bruno-colin.com/assets/vins_fiche/pdf/en/chassagne_montrachet_premier_cru_la_boudriotte_blanc_bruno_colin_EN.bf3f6542.pdf"
+      ]
+    ],
+    "producers": []
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Petits Clos",
+    "location": "[资料描述] Hachette 对 Bachey-Legros 的2010年 Les Petits Clos 条目明确记录 Morgeot 内的老藤来源及黏土石灰质环境；当时约60年的藤龄是历史记录，不能不加年份地当作今天的数值。",
+    "style": "[资料描述] Wine Enthusiast 对该庄2018年白酒记录了初始燧石般还原气息，随后呈现柠檬、奶油感与白垩般质地，并强调在该年份中保留的清新和平衡。这里的还原气息是该瓶品鉴观察，不是地下石灰岩的直接味道。",
+    "explore": "[判断] 适合观察 Morgeot 小地块白酒的厚度与清新是否兼容。保留 Les Petits Clos 后缀，不能将它与 Les Grands Clos 因大小词相对就推定为同园上下两半。",
+    "sources": [
+      [
+        "Hachette：Bachey-Legros Les Petits Clos 2010",
+        "https://www.hachette-vins.com/guide-vins/les-vins/domaine-bachey-legros-morgeot-vieilles-vignes-les-petits-clos-2010-2013/20132404/"
+      ],
+      [
+        "Wine Enthusiast：Bachey-Legros Les Petits Clos 2018",
+        "https://www.wineenthusiast.com/buying-guide/domaine-bachey-legros-2018-morgeot-premier-cru-les-petits-clos-vieilles-vignes-chassagne-montrachet/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Bachey-Legros",
+        "url": "https://www.wineenthusiast.com/buying-guide/domaine-bachey-legros-2018-morgeot-premier-cru-les-petits-clos-vieilles-vignes-chassagne-montrachet/",
+        "type": "2018白酒独立品鉴；地块资料另见 Hachette"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Places",
+    "location": "[资料描述] Heitz-Lochardet 的进口商在2018年 La Maltroie 白酒介绍中明确列出 Ez Crets 与 Les Places 两处来源，描述其地块在酒庄花园下方、黏土较多。合计面积和土壤说明属于该酒款来源，不能拆成 Les Places 单独的精确面积或剖面。",
+    "style": "[资料描述] 进口商转述的2018年品鉴强调烟熏、咸感、清新和深度。[事实] 这是两处来源组成的 La Maltroie 成酒，不足以判断 Les Places 单独贡献了哪些香气，也不能证明两处葡萄比例在其他年份不变。",
+    "explore": "[判断] 可以沿 Heitz-Lochardet La Maltroie 技术资料继续追问年份配方。探索重点是来源组合的透明度，而不是把整款混酿当作 Les Places 的独立单园酒。",
+    "sources": [
+      [
+        "Artisan Cellars：Heitz-Lochardet 2018 La Maltroie 来源说明",
+        "https://www.artisan-cellars.com/wp-content/uploads/2021/01/20210105_Heitz-Lochardet_2018_whites_landed.html"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Heitz-Lochardet",
+        "url": "https://www.artisan-cellars.com/wp-content/uploads/2021/01/20210105_Heitz-Lochardet_2018_whites_landed.html",
+        "type": "合作进口商2018 La Maltroie 双地块来源，非单园装瓶"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Rebichets",
+    "location": "[资料描述] Fontaine-Gagnard 的 La Maltroie 技术表把 Les Rebichets 与 Ez Cretz 同列为来源；历史法定表又把 Rebichets 的部分联系到 Clos Saint-Jean。资料涉及不同部分和标示层次，不应因此宣布整个 Rebichets 等同 La Maltroie 或 Clos Saint-Jean。",
+    "style": "[资料描述] Fontaine-Gagnard 对其 La Maltroie 白酒描述成熟果味、易接近的口感及矿物感。[事实] 其0.7606公顷、土层及风味说明针对组合来源，不能拆为 Les Rebichets 单独的数据或风格。",
+    "explore": "[判断] 这是需要生产者地块图才能进一步解释的条目。可从该庄来源表建立混酿联系，但不要自行修订地图边界，也不要把一份技术表与历史分组表的差别隐去。",
+    "sources": [
+      [
+        "Fontaine-Gagnard：La Maltroie 来源技术表",
+        "https://mobile.domaine-fontaine-gagnard.com/wine-pdf.php?lang=en&wine=chassagne-montrachet-1er-cru-la-maltroie"
+      ],
+      [
+        "2009年法定地名分组表（历史资料）",
+        "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000021191001/2024-11-30"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Fontaine-Gagnard",
+        "url": "https://mobile.domaine-fontaine-gagnard.com/wine-pdf.php?lang=en&wine=chassagne-montrachet-1er-cru-la-maltroie",
+        "type": "官方 La Maltroie 双地名来源，具体分界待核实"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Les Vergers",
+    "location": "[资料描述] Fernand et Laurent Pillot 的合作进口商提供本名一级园白酒资料。与此同时，Bruno Colin 的 Les Vergers 明确来自 Les Pasquelles，说明常见正标名称未必只指地图上最狭义的本名部分。",
+    "style": "[资料描述] Pillot 的资料以柑橘、白花、精确感和矿物感为主要线索，认为瓶陈后可呈现更圆润的花香、石感与蘑菇气息；其培养约11至12个月。这些是该酒款说明，不是对所有 Vergers 生产商或每个年份的承诺。",
+    "explore": "[判断] 在比较 Pillot、Bruno Colin 或其他同名酒之前，先确认各自实际来源。也不应由 Vergers 的字面果园含义直接推断现代土壤、历史种植或酒一定有某种果香。",
+    "sources": [
+      [
+        "Palm Bay：Fernand et Laurent Pillot Les Vergers",
+        "https://www.palmbay.com/wines/domaine-fernand-et-laurent-pillot/chassagne-montrachet-1er-cru-les-vergers-3/"
+      ],
+      [
+        "Bruno Colin：Les Vergers / Les Pasquelles 技术表",
+        "https://mobile.domaine-bruno-colin.com/assets/vins_fiche/pdf/en/chassagne_montrachet_premier_cru_les-vergers_blanc_bruno_colin_EN.7604ce57.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Fernand et Laurent Pillot",
+        "url": "https://www.palmbay.com/wines/domaine-fernand-et-laurent-pillot/chassagne-montrachet-1er-cru-les-vergers-3/",
+        "type": "合作进口商 Les Vergers 白酒资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Petingeret",
+    "location": "[资料描述] 村庄2014年规划报告的农业遗产清单，将北侧 Pétingeret 与 Les Vergers 的清石堆（meurgers）纳入19世纪遗存记录；清出的石块有时由干砌石墙拦护。这是具体的田间整地历史证据，不说明今天每一段石堆仍在，也不能由石堆推算土层厚度。法定 Petingeret 名称与 Les Vergers 有历史命名联系，但不能与 Saint-Aubin 的 Clos du Pitangeret 混同。",
+    "style": "[资料描述] 酒商 Borgogna Mon Amour 的 Jean-Marc Pillot 2021 Vergers Clos Saint-Marc 页面明确把其来源联系到 Petingeret，并转述 Jean-Marc 选择较古老 Clos Saint-Marc 名称的解释；Rosenthal 进口商另确认该庄 Clos Saint-Marc 位于 Vergers 范围，拥有百年以上藤株。[事实] 两份资料分别支持具体小地名线索和老藤酒款身份，尚不是本名全园的土壤或独立风味证明，本条不据老藤年龄编造口感。",
+    "explore": "[判断] 现在可沿 Jean-Marc Pillot 的 Vergers Clos Saint-Marc 追查具体地块，而不必只寻找 Petingeret 酒标。小地名连接仍以酒商转述为依据，宜再向酒庄核对；田间参访则可询问规划档案所列清石堆的位置与保存情况，避免把所有 Vergers 装瓶都算作本园。",
+    "sources": [
+      [
+        "INAO：Petingeret 白酒名称档案",
+        "https://www.inao.gouv.fr/node/3104/printable/pdf"
+      ],
+      [
+        "2009年法定地名分组表（历史资料）",
+        "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000021191001/2024-11-30"
+      ],
+      [
+        "Chassagne-Montrachet 2014村庄规划报告：农业遗产清单第197页，Pétingeret 清石堆",
+        "https://data.geopf.fr/annexes/gpu/documents/DU_21150/d9f934731c8d9843449f1b24d898de2e/21150_rapport_20140131.pdf"
+      ],
+      [
+        "Borgogna Mon Amour：Jean-Marc Pillot 2021 Clos Saint-Marc，Petingeret 来源及庄主命名解释",
+        "https://www.borgognamonamour.it/it/C%C3%B4te-de-Beaune/1074-Chassagne-Montrachet-1er-cru-Vergers-Clos-St-Marc-2021-Jean-Marc-Pillot.html"
+      ],
+      [
+        "Rosenthal Wine Merchant：Jean-Marc Pillot，Clos Saint-Marc 百年藤及 Vergers 位置",
+        "https://www.rosenthalwinemerchant.com/growers/jean-marc-pillot-1016/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Jean-Marc Pillot",
+        "url": "https://www.borgognamonamour.it/it/C%C3%B4te-de-Beaune/1074-Chassagne-Montrachet-1er-cru-Vergers-Clos-St-Marc-2021-Jean-Marc-Pillot.html",
+        "type": "酒商明确联系Petingeret的Vergers Clos Saint-Marc酒款；小地名来源待酒庄直接复核"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Tonton Marcel",
+    "location": "[资料描述] Hachette 对 Mestre Père et Fils 的2019年酒款记录了约0.25公顷的独占来源。资料中的面积与 monopole 是所述生产者样本，不能在未核对地籍的情况下扩大为所有使用 Tonton Marcel 地名的法定范围。",
+    "style": "[资料描述] Hachette 对2019年白酒的品鉴提到桃、蜜饯水果、菠萝，口感多汁圆润，收尾仍有清新及香料感。页面涉及名字由来的轶事不作为经过验证的历史事实使用。",
+    "explore": "[判断] 这是有具体年份样本而命名故事容易抢过证据的地块。可从 Mestre 2019或其他能核实来源的年份入手，比较成熟果味与收尾平衡；不要凭名字故事推导土壤或酒质。",
+    "sources": [
+      [
+        "Hachette：Mestre Père et Fils Tonton Marcel 2019",
+        "https://www.hachette-vins.com/guide-vins/les-vins/mestre-pere-et-fils-tonton-marcel-monopole-2019-2022/202262727/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Mestre Père et Fils",
+        "url": "https://www.hachette-vins.com/guide-vins/les-vins/mestre-pere-et-fils-tonton-marcel-monopole-2019-2022/202262727/",
+        "type": "Hachette 2019白酒与所述独占地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Tête du Clos",
+    "location": "[资料描述] Vincent Dancer 的进口商将其来源定位于 Morgeot 较高部分，黏土石灰质土，霞多丽种植于1954年。该种植年份属于 Dancer 所述地块，不代表整个 Tête du Clos 全部同龄。",
+    "style": "[资料描述] Paris Wine Company 描述这款白酒兼有张力、活力、丰富感与酸度支撑，并记载桶中培养约12个月后入罐约6个月。这份说明支持一个生产者的表达，不能据坡位推算其他酒庄的成熟度。",
+    "explore": "[判断] 可与同庄或相近年份的较低坡位 Morgeot 酒比较中段厚度及酸度衔接。不要只摘取老藤年份就推断产量、浓度或固定陈年能力；这些仍需具体年份资料。",
+    "sources": [
+      [
+        "Paris Wine Company：Vincent Dancer Tête du Clos",
+        "https://pariswinecompany.com/product/chassagne-montrachet-1er-cru-tete-du-clos/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Vincent Dancer",
+        "url": "https://pariswinecompany.com/product/chassagne-montrachet-1er-cru-tete-du-clos/",
+        "type": "合作进口商地块与白酒技术资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Vide Bourse",
+    "location": "[资料描述] Albert Bichot 的技术表将此处放在 Bâtard-Montrachet 附近、旧 Couches 道路一带，描述排水良好的多石黏土石灰质环境。邻近特级园是位置事实，不意味着本园的法定等级或表现与其相同。",
+    "style": "[资料描述] Bichot 白酒资料描述柑橘与花香，发展后出现干果和香料，口感丰富、余味较长；培养约14至16个月，新桶约30%至35%。这套工艺属于该酒款，不能成为全园统一标准。",
+    "explore": "[判断] 适合观察浓郁度与长度是否伴有清新收尾。探索时把完整园名、生产者与年份放在特级园邻近关系之前，不应仅凭地理邻接将它包装成廉价 Bâtard 替代品。",
+    "sources": [
+      [
+        "Albert Bichot：Vide Bourse 技术表",
+        "https://www.albert-bichot.com/fichiers/chassagne-montrachet-premier-cru-vide-bourse-domaines-albert-bichot-vin-co-j1l0jf_1708422459.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Albert Bichot",
+        "url": "https://www.albert-bichot.com/fichiers/chassagne-montrachet-premier-cru-vide-bourse-domaines-albert-bichot-vin-co-j1l0jf_1708422459.pdf",
+        "type": "官方 Vide Bourse 白酒技术表"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Vigne Blanche",
+    "location": "[资料描述] Pierre Girardin 的进口商明确列出2023年 Vigne Blanche 白酒，称其来自 Morgeot 内较适合白酒、石灰质明显的部分。该说明针对酒款来源，不能只凭 Blanche 字面就推断整片法定地块的颜色、地质或历史。",
+    "style": "[事实] Skurnik 确认100%霞多丽，自然酵母，456升桶中发酵培养12个月后再入不锈钢罐8个月，不澄清、不过滤。[判断] 这些是可核实的工艺线索；页面没有足够具体的实品风味记录，因此不补写固定花果香或咸度。",
+    "explore": "[判断] 可将此酒与同年份其他 Morgeot 小地名白酒比较质地和木桶感。大桶规格本身不能证明木味必然轻，也不能把进口商的来源说明延伸为 Pierre Girardin 对整园的产权。",
+    "sources": [
+      [
+        "Skurnik：Pierre Girardin Vigne Blanche 2023",
+        "https://www.skurnik.com/sku/chassagne-montrachet-1er-vigne-blanche-pierre-girardin/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Pierre Girardin",
+        "url": "https://www.skurnik.com/sku/chassagne-montrachet-1er-vigne-blanche-pierre-girardin/",
+        "type": "合作进口商2023白酒来源与工艺资料"
+      }
+    ]
+  },
+  {
+    "name": "Chassagne-Montrachet premier cru Vigne Derrière",
+    "location": "[资料描述] Fontaine-Gagnard 的 Les Caillerets 技术表明确写出 Vigne Derrière 来源，约0.56公顷，位于村庄最后几幢房屋后方；上部较陡、土浅偏白，下部黏土较丰富。种植年代与坡内差异仅描述其持有部分。",
+    "style": "[资料描述] 酒庄将这款白酒理解为较高部分的矿物感与较低部分的丰富感相结合，另有香料气息。它以 Les Caillerets 装瓶，地块关联来自酒庄明确的 lieu-dit 说明，而不是泛泛的同义词推断。",
+    "explore": "[判断] 很适合用来说明同一酒庄地块内部也有坡位差异。可与来自 La Grande Borne 的同庄 Morgeot 比较，但不能把 Vigne Derrière 这份局部剖面套用于整个 Cailleret 命名范围。",
+    "sources": [
+      [
+        "Fontaine-Gagnard：Les Caillerets / Vigne Derrière 技术表",
+        "https://mobile.domaine-fontaine-gagnard.com/wine-pdf.php?lang=en&wine=chassagne-montrachet-1er-cru-les-caillerets"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Fontaine-Gagnard",
+        "url": "https://mobile.domaine-fontaine-gagnard.com/wine-pdf.php?lang=en&wine=chassagne-montrachet-1er-cru-les-caillerets",
+        "type": "官方 Vigne Derrière 来源，酒标为 Les Caillerets"
+      }
+    ]
+  }
+]

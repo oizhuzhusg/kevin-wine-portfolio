@@ -152,6 +152,43 @@ form { display: grid; gap: 12px; }
   line-height: 1.5;
 }
 .cabinet-layout strong, .storage-location { color: var(--ink); font-weight: 750; }
+#inventory-problems, #refresh-error {
+  border-left: 3px solid #a46724;
+  padding: 10px 14px;
+  background: #fff5df;
+  color: #644015;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
+.cabinet-vacancies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 10px;
+  margin: 0 0 16px;
+}
+.vacancy-group {
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent-2);
+  padding: 10px 12px;
+  background: #fbfdfc;
+}
+.vacancy-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+.vacancy-heading span { color: var(--muted); }
+.vacancy-slots { display: flex; flex-wrap: wrap; gap: 6px; }
+.vacancy-slot {
+  padding: 4px 6px;
+  border: 1px solid #cfe0d7;
+  background: #fff;
+  color: #1e5b47;
+  font-size: 11px;
+}
 .bottle-location-list {
   display: grid;
   gap: 4px;
@@ -369,6 +406,79 @@ tr:hover td { background: #fafafa; }
 .map-wine-row strong { display: block; font-size: 13px; line-height: 1.35; }
 .map-wine-row span { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; line-height: 1.4; }
 .map-detail-link { display: inline-flex; margin-top: 14px; color: var(--accent); font-size: 13px; font-weight: 750; text-decoration: none; cursor: pointer; }
+.atlas-layer-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding: 10px 0 14px; }
+.atlas-layer-bar select { margin-left: auto; }
+#wine-map .toolbar { flex-wrap: wrap; }
+#wine-map .filters { display: flex; flex-wrap: wrap; max-width: 100%; gap: 8px; }
+#wine-map select { width: auto; max-width: 240px; min-width: 0; }
+#atlas-retry[hidden] { display: none; }
+#wine-map .map-panel { border-radius: 0; }
+#wine-map .map-legend > span:last-child { margin-left: 0; }
+.legend-dot.grand { background: #962f4b; }
+.legend-dot.premier { background: #ba8726; }
+.legend-dot.unknown { background: #668272; }
+.legend-dot.public { background: #246e75; }
+.atlas-status { min-height: 40px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; font-size: 12px; color: var(--muted); }
+.atlas-sidebar { min-width: 0; border-left: 1px solid var(--line); max-height: calc(min(68vh, 680px) + 100px); overflow: auto; background: #fff; }
+.atlas-search { display: grid; gap: 6px; padding: 14px 18px; font-size: 12px; font-weight: 700; position: sticky; top: 0; background: #fff; z-index: 2; }
+.atlas-search input { width: 100%; min-width: 0; }
+.atlas-sidebar .map-details { border: 0; border-radius: 0; overflow: visible; }
+.atlas-sidebar h3 { overflow-wrap: anywhere; line-height: 1.3; }
+.atlas-sidebar h4 { font-size: 13px; margin: 20px 0 8px; }
+.atlas-sidebar p { font-size: 13px; line-height: 1.75; overflow-wrap: anywhere; }
+.atlas-eyebrow { color: var(--muted); margin: 0 0 6px; }
+.atlas-village-list { display: grid; }
+.atlas-village-list button, .atlas-result { display: grid; text-align: left; width: 100%; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 12px 4px; background: transparent; color: var(--ink); white-space: normal; overflow-wrap: anywhere; }
+.atlas-village-list button:hover, .atlas-result:hover { background: #f1f6f4; }
+.atlas-village-list strong, .atlas-result strong { font-size: 13px; }
+.atlas-village-list span, .atlas-result span { font-size: 11px; color: var(--muted); font-weight: 400; padding-top: 3px; }
+#atlas-results:not(:empty) { padding: 0 18px 12px; border-bottom: 1px solid var(--line); }
+#atlas-results .hint { font-size: 12px; line-height: 1.6; }
+.atlas-sources { display: grid; gap: 8px; font-size: 12px; margin-top: 16px; }
+.atlas-sources a { color: #246e75; overflow-wrap: anywhere; }
+.atlas-sources small { color: var(--muted); }
+.atlas-related { margin: 4px 6px 4px 0; }
+.atlas-personal { border-top: 1px solid var(--line); margin-top: 20px; }
+.atlas-region-card { border-bottom: 1px solid var(--line); margin: -18px -18px 18px; padding: 18px; background: #f7faf8; }
+.atlas-region-card h3 { margin-bottom: 3px; }
+.atlas-region-card p { margin: 12px 0 0; }
+.atlas-region-personal { display: grid; gap: 3px; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 12px; }
+.atlas-region-personal span { color: var(--muted); line-height: 1.55; }
+.atlas-personal h5 { margin: 16px 0 7px; font-size: 12px; color: var(--muted); }
+.atlas-marker { display: block; width: 132px; text-align: center; color: #283c3e; font-size: 12px; font-weight: 700; text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff; line-height: 14px; padding: 2px 0; }
+.atlas-marker.country { font-size: 14px; }
+.atlas-marker.village { font-size: 11px; }
+.atlas-tooltip { max-width: min(300px, 75vw); white-space: normal; font-size: 12px; line-height: 1.65; }
+.atlas-tooltip strong { font-size: 13px; }
+.atlas-climat-label { display: block; color: #673a45; font-size: 11px; font-weight: 650; width: 130px; text-align: center; line-height: 14px; text-shadow: 0 1px #fff, 1px 0 #fff, -1px 0 #fff, 0 -1px #fff; }
+.atlas-label-icon { pointer-events: none; }
+.atlas-climat-label { overflow: hidden; overflow-wrap: anywhere; line-height: 14px; }
+.atlas-climat-label small { display:block; font-size:10px; color:#4b3650; font-weight:600; line-height:14px; }
+.atlas-facts { display:grid; grid-template-columns:64px minmax(0,1fr); gap:8px; font-size:12px; }
+.atlas-facts dt { color:var(--muted); }
+.atlas-facts dd { margin:0; overflow-wrap:anywhere; }
+.atlas-producer-row { padding:10px 0; border-bottom:1px solid var(--line); }
+.atlas-producer-row button { padding:0; border:0; border-radius:0; background:transparent; color:#246e75; text-align:left; }
+.atlas-producer-row small { display:block; margin-top:5px; font-size:11px; color:var(--muted); }
+.atlas-producer-row a { color:#246e75; }
+.atlas-note { border-bottom:1px solid var(--line); padding:10px 0; font-size:12px; }
+.atlas-note summary { cursor:pointer; line-height:1.65; overflow-wrap:anywhere; }
+.atlas-note p { white-space:pre-wrap; }
+.atlas-record-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+@media (max-width: 980px) {
+  .topbar .tabs { max-width: 100%; min-width: 0; }
+  .atlas-sidebar { max-height: none; border-left: 0; border-top: 1px solid var(--line); }
+  #wine-world-map { min-height: 340px; height: 52vh; }
+  .atlas-village-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; }
+}
+@media (max-width: 620px) {
+  #wine-map .filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
+  #wine-map .filters select { width: 100%; }
+  #wine-map-village { grid-column: 1 / -1; }
+  .atlas-layer-bar { gap: 10px; font-size: 12px; }
+  .atlas-layer-bar select { margin-left: 0; }
+  .atlas-marker { font-size: 11px; }
+}
 .star-rating {
   display: inline-flex;
   gap: 2px;
@@ -537,3 +647,13 @@ code { background: #eceff3; padding: 2px 4px; border-radius: 4px; }
   .target-notes { min-width: 0; }
   #toast { left: 14px; right: 14px; bottom: 14px; text-align: center; }
 }
+#wine-world-map .leaflet-interactive:focus:not(:focus-visible),
+#wine-world-map:focus:not(:focus-visible) { outline: none; }
+#wine-world-map .leaflet-interactive:focus-visible { outline: 2px dashed #343434; outline-offset: 3px; }
+.atlas-guide h4 { margin: 18px 0 6px; font-size: 14px; }
+.atlas-guide p { line-height: 1.75; overflow-wrap: anywhere; }
+.atlas-geography p { line-height: 1.75; overflow-wrap: anywhere; }
+.atlas-neighbours { padding-left: 18px; }
+.atlas-neighbours li { margin: 8px 0; }
+.atlas-neighbours small { display: block; }
+#atlas-legal-name { width: 100%; min-width: 0; margin: 8px 0; font-size: 13px; }

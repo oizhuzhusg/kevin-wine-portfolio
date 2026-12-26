@@ -1,0 +1,998 @@
+[
+  {
+    "name": "Gevrey-Chambertin premier cru Au Closeau",
+    "location": "[资料描述] 位于 Gevrey 村南出口、Mazis-Chambertin 对面。Drouhin-Laroze 记载园地朝东、约280米高，基岩为海百合石灰岩；全园约0.53公顷，其经营0.44公顷，不能把接近八成的比例写成独占园。",
+    "style": "[资料描述] Drouhin-Laroze 将自己的酒描述为红黑果、酸樱桃与香料气息，入口丰润而单宁丝滑，仍有清新感。其一级园系列列示约40%新桶，这属于酒庄做法，不是地块必然拥有的香草味。",
+    "explore": "[判断] 适合作为研究小面积一级园的独立样本；可与同庄 Clos Prieur 对照果实厚度和口感。面积小与紧邻特级园，都不足以证明品质或适饮期相同。",
+    "sources": [
+      [
+        "Drouhin-Laroze：Au Closeau",
+        "https://www.drouhin-laroze.com/fr/nos-vins/6/gevrey-chambertin-premier-cru-au-closeau"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Drouhin-Laroze",
+        "url": "https://www.drouhin-laroze.com/fr/nos-vins/6/gevrey-chambertin-premier-cru-au-closeau",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Bel Air",
+    "location": "[资料描述] Joseph Drouhin 将 Bel Air 放在 Clos de Bèze 上方的高坡，土壤概述为黏土石灰质。Trapet-Rochelandet 也说明其毗邻 Ruchottes；这些位置资料比把它笼统写成村内强劲型一级园更有辨识度。",
+    "style": "[资料描述] Trapet-Rochelandet 描述野生浆果、红醋栗与鲜脆口感，并公开不同年份的整串差异：2015年全整串，2016年约一半，2018年约三成。香气与触感必须连同年份、酿造一起读。",
+    "explore": "[判断] 先选同庄不同整串比例的年份，再比较邻近高坡园。不要从较高位置直接推出每瓶酒必然高酸或轻盈。",
+    "sources": [
+      [
+        "Trapet-Rochelandet：Bel Air",
+        "https://www.domaine-trapetrochelandet.com/vins/gevrey-chambertin-bel-air/17"
+      ],
+      [
+        "Joseph Drouhin：Bel Air 2023",
+        "https://www.drouhin.com/fr_FR/vin/gevrey-chambertin-premier-cru-bel-air/2023"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Trapet-Rochelandet",
+        "url": "https://www.domaine-trapetrochelandet.com/vins/gevrey-chambertin-bel-air/17",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Champonnet",
+    "location": "[资料描述] Domaine du Couvent 将其置于 Ruchottes 向北延伸、接近 Lavaux 谷口的复杂断裂地带。酒庄两块地合计约1.1公顷，上部涉及 Prémeaux 石灰岩，下部较多黏土；这些描述属于其持有部分，不宜覆盖整园。",
+    "style": "[资料描述] 该庄以去梗和温和萃取、约20%新桶表现此酒，强调柔顺、细致与含蓄，而非浓烈奔放。页面所列不同地块的植株年代，也提示酒款并非单一树龄样本。",
+    "explore": "[判断] 可与同庄 La Romanée 比较谷口不同坡位的表现，重点观察质地和展开速度；不要仅凭邻接 Ruchottes 就把它当成特级园替代品。",
+    "sources": [
+      [
+        "Domaine du Couvent：Champonnets",
+        "https://www.domaineducouvent.com/index.php/gevrey-chambertin-1er-cru-champonnets/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine du Couvent",
+        "url": "https://www.domaineducouvent.com/index.php/gevrey-chambertin-1er-cru-champonnets/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Cherbaudes",
+    "location": "[资料描述] Rossignol-Trapet 将 Les Cherbaudes 置于 Chapelle-Chambertin 与 Clos Prieur Haut 之间，朝东、坡度较缓。其资料描述棕色石灰质土与裂隙明显的灰色板状石灰岩；法语 laves 在这里指石板，不是火山熔岩。",
+    "style": "[资料描述] 该庄仅经营约12.36公亩，描述花香、果香、矿物感与绒面般而有分量的口感。这里的“矿物感”是品鉴语言，并非酒中能直接尝到岩石的化学证明。",
+    "explore": "[判断] 可以与同庄 Chapelle 做相邻园对照，观察口感宽度和余味；小份额酒庄样本不能代表整片 Cherbaudes 的所有生产商。",
+    "sources": [
+      [
+        "Rossignol-Trapet：Les Cherbaudes",
+        "https://rossignol-trapet.com/nos-vins/gevrey-chambertin-1er-cru-les-cherbaudes/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Rossignol-Trapet",
+        "url": "https://rossignol-trapet.com/nos-vins/gevrey-chambertin-1er-cru-les-cherbaudes/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Clos Prieur",
+    "location": "[资料描述] Drouhin-Laroze 的一级园资料将这里定位于村南，Mazis 在西、Chapelle 在南，朝东约280米，含海百合石灰岩。其0.30公顷持有部分不等于约1.97公顷的一级园范围；购买时须核对一级园标识。",
+    "style": "[资料描述] 该庄描述黑果与炖煮果实、胡椒香草、酸樱桃，单宁柔和，尾段丝滑。另据 Trapet 官网收录的2019年品鉴，该庄样本呈李子、野生浆果和细致单宁；两者不能混成一份无年份的标准答案。",
+    "explore": "[判断] 适合比较不同生产商对同一一级园的处理；也要将村庄级同名酒与一级园分开，避免仅按 Clos Prieur 字样归档。",
+    "sources": [
+      [
+        "Drouhin-Laroze：Clos Prieur",
+        "https://www.drouhin-laroze.com/en/our-wines/9/gevrey-chambertin-premier-cru-clos-prieur"
+      ],
+      [
+        "Trapet：Clos Prieur及2019年评论",
+        "https://domaine-trapet.fr/fr/vins-bourgogne/terroirs-et-vins/5/clos-prieur"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Drouhin-Laroze",
+        "url": "https://www.drouhin-laroze.com/en/our-wines/9/gevrey-chambertin-premier-cru-clos-prieur",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Clos des Varoilles",
+    "location": "[资料描述] Prieuré Roch 官方记载2020年接手约6公顷的 Clos de Varoilles 独占园，位于 Combe de Lavaux 的庇护环境。该庄特别强调谷地条件在炎热年份保留清新感；这是酒庄对其园地的解释，不是每年气温的测量结果。",
+    "style": "[资料描述] 现经营者以力量、优雅和清新并存描述此酒。本条未把旧经营者的酿造参数或老年份风味套到2020年后的酒款，公开页面也不足以建立各坡段土层厚度的可靠比较。",
+    "explore": "[判断] 选购时把经营者及年份列为首要信息。旧 Domaine des Varoilles 与 Prieuré Roch 的纵向品鉴有价值，但不能把生产变化误记成单纯的年份差异。",
+    "sources": [
+      [
+        "Prieuré Roch：Clos de Varoilles",
+        "https://domaine-prieure-roch.com/climat/clos-de-varoilles/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Prieuré Roch",
+        "url": "https://domaine-prieure-roch.com/climat/clos-de-varoilles/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Clos du Chapitre",
+    "location": "[资料描述] Nuiton-Beaunoy 将其描述为村内教堂下方、朝东、有围墙、面积接近1公顷的独占园，土壤为较深厚的棕色石灰质土。本条指 Gevrey 的 Clos du Chapitre，不是 Fixin 的近似名称酒款。",
+    "style": "[资料描述] 该庄酒款页描述红色果实、矿物感和打磨细致的单宁，采用小型温控罐及较长时间细酒泥培养。这里有具体酒款依据，但未取得可供跨年份比较的逐年技术表。",
+    "explore": "[判断] 适合探索村落建筑与葡萄园交织的位置。应以完整产区、一级园和生产商三项识别，不能用“修道院章节园”的译名串联不同村庄的酒。",
+    "sources": [
+      [
+        "Nuiton-Beaunoy：Clos du Chapitre Monopole",
+        "https://nuiton-beaunoy.fr/produit/gevrey-chambertin-monopole-clos-du-chapitre/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Nuiton-Beaunoy",
+        "url": "https://nuiton-beaunoy.fr/produit/gevrey-chambertin-monopole-clos-du-chapitre/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Combe au Moine",
+    "location": "[资料描述] Faiveley 的商业酒名为 La Combe aux Moines，资料将其置于 Les Cazetiers 稍上方、朝东的陡坡。其约1.03公顷持有地含化石黏土和白色泥灰岩；本条保留地图中的法定名称，不自行改写地图键名。",
+    "style": "[资料描述] 该庄描述鲜红果、香料和烟熏木质气息，入口饱满、余味持久、单宁柔顺。这是 Faiveley 的酒款画像，不应被扩展成整个园永远柔软易饮。",
+    "explore": "[判断] 与同庄 Cazetiers 或 Lavaux Saint-Jacques 同年份比较，更容易检验坡位与口感差异。园名中的修士意象不宜自动转换成已证实的种植史。",
+    "sources": [
+      [
+        "Faiveley：La Combe aux Moines",
+        "https://domaine-faiveley.com/en/wine-detail/gevrey-chambertin-la-combe-aux-moines-premier-cru/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Faiveley",
+        "url": "https://domaine-faiveley.com/en/wine-detail/gevrey-chambertin-la-combe-aux-moines-premier-cru/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Craipillot",
+    "location": "[资料描述] Gérard Seguin 将其定位在 Lavaux 谷口、Clos Saint-Jacques 下方。资料记载泥灰质碎屑与谷地带下的石块，并提到 Grand Vaux 排水沟；酒庄约0.90公顷的地块只是全园约2.75公顷的一部分。",
+    "style": "[资料描述] 该庄将自己的样本描述为果味鲜活，带甘草和紫罗兰，结构不特别庞大而细致悠长。去梗、天然酵母及约40%新桶等参数属于其酒款做法，不能解释成园地法规。",
+    "explore": "[判断] 这是观察谷口堆积与名园下坡位置的好样本。品鉴时可检验细致度而非预设“Gevrey 必须厚重”，也不要将排水描述直接等同于干旱年份优势。",
+    "sources": [
+      [
+        "Gérard Seguin：Craipillot",
+        "https://www.domaine-gerardseguin.com/vin/gevrey-chambertin-1er-cru-craipillot/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Gérard Seguin",
+        "url": "https://www.domaine-gerardseguin.com/vin/gevrey-chambertin-1er-cru-craipillot/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru En Ergot",
+    "location": "[资料描述] Trapet 官方进口商的2021年份册记载：酒庄经营约0.6公顷，而整园约1.2公顷，位置在 Petite Chapelle 下方，石灰质较少；1877年已由家族持有。册子明确这是此前用于 Capita、2021年首次独立装瓶的地块。",
+    "style": "[资料描述] 进口商于2023年秋品尝的2021年样本有深色浆果、燧石般香气与紧收的口感，强调凝聚感而非立即舒展。这是指定年份的直接品鉴，不是所有 En Ergot 酒的固定性格。",
+    "explore": "[判断] 优先从 Trapet 2021建立独立样本，再与之后年份比较。旧年份 Capita 含此园并不意味着整瓶 Capita 都能归为 En Ergot。",
+    "sources": [
+      [
+        "Corney & Barrow：Trapet 2021年份册，第15页",
+        "https://www.corneyandbarrow.com/media/wysiwyg/2021_Trapet_release.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Trapet",
+        "url": "https://www.corneyandbarrow.com/media/wysiwyg/2021_Trapet_release.pdf",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Estournelles-Saint-Jacques",
+    "location": "[资料描述] Duroché 的地块表将其置于山坡较高处，能够接受清晨日照；经营部分涉及海百合石灰岩及 Ostrea acuminata 泥灰岩，葡萄种于1981年。树龄与土壤组合是这份酒庄样本的数据，不能覆盖全园。",
+    "style": "[资料描述] Duroché 用邻近 Clos Saint-Jacques 的香料感与 Lavaut Saint-Jacques 的深度作比喻，并注明不澄清、不过滤。这是风格类比，不表示它由两座邻园混酿，也不是两园风格的数学平均。",
+    "explore": "[判断] 可围绕同一年份的高坡一级园做横向品鉴，观察香料、密度和收尾。缺少具体年份评论时，应把酒庄风格概述与实瓶表现分开记录。",
+    "sources": [
+      [
+        "Duroché：Estournelles-Saint-Jacques技术表",
+        "https://mobile.domaine-duroche.com/wine-pdf.php?lang=en&wine=gevrey-chambertin-estournelles-saint-jacques"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Duroché",
+        "url": "https://mobile.domaine-duroche.com/wine-pdf.php?lang=en&wine=gevrey-chambertin-estournelles-saint-jacques",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Fonteny",
+    "location": "[资料描述] Bruno Clair 进口商记载 Clos du Fonteny 是 Fonteny 上部约0.68公顷的独占围园，朝东至东南、约295米，贫瘠白黏土与浅表石灰岩。独占关系只属于这个子地块，不能把整个 Fonteny 写成独占园。",
+    "style": "[资料描述] Huguenot 的 Fonteny 技术表描述黑果、蓝莓，入口柔和而有密度，单宁细致；其地块约280米，并列出随年份变化的整串比例。这与 Bruno Clair 较高位置的资料应分开使用，不拼成一块虚构的标准地块。",
+    "explore": "[判断] 可以比较普通 Fonteny 标示与 Clos du Fonteny，先确认经营部分，再判断差异来自坡位、藤龄还是酿造。不要仅凭酒名多了 Clos 就先行排序。",
+    "sources": [
+      [
+        "Becky Wasserman：Bruno Clair Clos du Fonteny",
+        "https://www.beckywasserman.com/domaines/bruno-clair/gevrey-chambertin-1er-cru-clos-du-fonteny-monopole/"
+      ],
+      [
+        "Huguenot：Fonteny技术表",
+        "https://domainehuguenot.com/wp-content/uploads/2026/03/14.-FT-Gevrey-Chambertin-1er-Cru-Fonteny-vin-rouge-EN-2026.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Bruno Clair",
+        "url": "https://www.beckywasserman.com/domaines/bruno-clair/gevrey-chambertin-1er-cru-clos-du-fonteny-monopole/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Issarts",
+    "location": "[资料描述] Faiveley 以 Clos des Issarts 销售其约0.61公顷独占围园，位于村庄西南、Ruchottes 邻侧、Mazis 上方，内部有两层台地及小建筑。此处地图键保留 Issarts；不把酒款标签的 Clos 擅自加到法定名称上。",
+    "style": "[资料描述] Faiveley 描述成熟果实、木香与甘草，入口圆润，单宁丝滑而平衡。上下台地可能需要分别观察，但本条没有可靠的分区装瓶样本，因此不替各台地指定固定风味。",
+    "explore": "[判断] 适合研究一个小园内部仍存在地形差异的情况。邻接特级园和独占身份是定位信息，不是等价等级或必然物超所值的证据。",
+    "sources": [
+      [
+        "Faiveley：Clos des Issarts Monopole",
+        "https://domaine-faiveley.com/en/wine-detail/gevrey-chambertin-clos-des-issarts-premier-cru-monopole/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Faiveley",
+        "url": "https://domaine-faiveley.com/en/wine-detail/gevrey-chambertin-clos-des-issarts-premier-cru-monopole/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru La Bossière",
+    "location": "[资料描述] Rosenthal 旗下 RWM 的 Harmand-Geoffroy 2022酒款资料把 La Bossière 放在 Lavaux 一带较高、偏凉的位置，并标示为酒庄独占园。本次未取得可核验的逐层土壤剖面，不用附近园的岩层厚度来补齐。",
+    "style": "[资料描述] 进口商在2022年酒款页沿用的地块风格概述强调优雅、偏严肃的骨架和野生浆果气息；页面没有标明这是2022年的独立品鉴笔记。较凉位置不能保证任何年份都轻盈，也不等于年轻时已经开放。",
+    "explore": "[判断] 可作为研究冷凉坡位的对照，但先根据实瓶年份判断成熟度与单宁。面积、岩层和历史细节在新增一手材料出现前宜保持留白。",
+    "sources": [
+      [
+        "RWM Selections：Harmand-Geoffroy La Bossière 2022",
+        "https://rwmselections.com/products/domaine-harmand-geoffroy-gevrey-chambertin-1er-cru-la-bossiere-monopole-2022"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Harmand-Geoffroy",
+        "url": "https://rwmselections.com/products/domaine-harmand-geoffroy-gevrey-chambertin-1er-cru-la-bossiere-monopole-2022",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru La Perrière",
+    "location": "[资料描述] Domaine des Perdrix 的2017技术表记载其0.2734公顷地块位于 Mazis 下方、隔路相望，坡度温和，涉及砾石和黏土，并提到旧浅采石坑的填积背景。上述土壤及面积针对酒庄经营部分，不是全园剖面。",
+    "style": "[资料描述] 2017表描述花香、香料、饱满感与清新长尾，培养15个月、约30%新桶。2016表则更突出黑醋栗、蓝莓及丰厚力量，并列约40%新桶；两年差异不能只归因于土壤。",
+    "explore": "[判断] 适合做同庄跨年份对照，分开记录果实成熟度、新桶及酸度感受。采石场词源有助记忆，但不能由此推断酒有可测量的“石头味”。",
+    "sources": [
+      [
+        "Domaine des Perdrix：La Perrière 2017技术表",
+        "https://www.perdrix.com/f/vintage/232/gevrey-chambertin-premier-cru-la-perriere-2017.pdf"
+      ],
+      [
+        "Domaine des Perdrix：La Perrière 2016",
+        "https://www.perdrix.com/fr/vin/20/gevrey-chambertin-premier-cru-la-perriere/2016"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine des Perdrix",
+        "url": "https://www.perdrix.com/f/vintage/232/gevrey-chambertin-premier-cru-la-perriere-2017.pdf",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru La Romanée",
+    "location": "[资料描述] Domaine du Couvent 将这座略超1公顷的独占园置于约350米、朝南、靠树林的 Combe Chaudron 出口，表层为浅而多石的白色泥灰质与坡积物。酒庄还记载1960年代重植以前曾混有霞多丽；这是其历史叙述。",
+    "style": "[资料描述] 酒庄描述细致、优雅与柔顺单宁，而非用高海拔直接推演成尖锐酸度。本次没有取得足够逐年酒评来概括冷年与热年的差异，也不把白色泥灰岩转译成确定的味觉成分。",
+    "explore": "[判断] 需要写出完整 Gevrey 名称，避免与 Vosne 的 La Romanée 特级园混淆。可与同庄 Champonnet 对比朝向、谷口位置和触感，而不是按同名联想评级。",
+    "sources": [
+      [
+        "Domaine du Couvent：La Romanée Monopole",
+        "https://www.domaineducouvent.com/index.php/gevrey-chambertin-1er-cru-la-romanee-monopole/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine du Couvent",
+        "url": "https://www.domaineducouvent.com/index.php/gevrey-chambertin-1er-cru-la-romanee-monopole/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Lavaut Saint-Jacques",
+    "location": "[资料描述] Faiveley 酒标采用 Lavaux Saint-Jacques 拼法；其2013年购入部分约0.9866公顷，朝南，含黏土及化石岩石。本条保留地图 Lavaut Saint-Jacques 的精确键名，不把拼写变体另建成一座园。",
+    "style": "[资料描述] Faiveley 对自己酒款的描述为黑莓、蓝莓，口感集中、丰润，单宁有厚度，收尾可带皮革气息。这份样本并不支持把全园笼统写成轻薄冷峻，也不代表所有年份同样成熟。",
+    "explore": "[判断] 用同庄 Combe aux Moines 作对照，可关注朝向与果实成熟度，但需要控制年份及培养阶段。谷地名称本身不是温度、酸度或成熟时间的直接测量。",
+    "sources": [
+      [
+        "Faiveley：Lavaux Saint-Jacques",
+        "https://domaine-faiveley.com/en/wine-detail/gevrey-chambertin-lavaux-saint-jacques-premier-cru/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Faiveley",
+        "url": "https://domaine-faiveley.com/en/wine-detail/gevrey-chambertin-lavaux-saint-jacques-premier-cru/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Les Corbeaux",
+    "location": "[资料描述] Rossignol-Trapet 描述其约15公亩地块所在低处较平、土壤较厚，上方坡度轻微且石块增加，属于棕色石灰质土环境。这个上下变化提示同园并不均一，不能把酒庄小部分的条件扩展到所有持有人。",
+    "style": "[资料描述] 该庄描述浓郁黑醋栗、草莓、覆盆子与丝滑而有分量的口感，余味较长。这是一家酒庄的概述，未提供可支持“总是野味重”或“必然粗犷”的证据。",
+    "explore": "[判断] 可以与同庄 Cherbaudes 比较果实密度及单宁表面感。地图上相邻并不等于完全相同的土深、藤龄和水分条件。",
+    "sources": [
+      [
+        "Rossignol-Trapet：Les Corbeaux",
+        "https://rossignol-trapet.com/nos-vins/gevrey-chambertin-1er-cru-les-corbeaux/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Rossignol-Trapet",
+        "url": "https://rossignol-trapet.com/nos-vins/gevrey-chambertin-1er-cru-les-corbeaux/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Les Goulots",
+    "location": "[资料描述] Heresztyn-Mazzini 官网保存的 Winehog 2020年份实访品鉴，将 Les Goulots 放在接近 Brochon 边界的高坡，并以较冷凉的环境解释其表现。本条没有把这篇酒评扩写成未经核对的全园地质剖面。",
+    "style": "[资料描述] 2022年6月实访品尝的2020年样本被描述为鲜活、紧致、酸度线条清晰，略带还原气息，具有强度却不显沉重。还原表现是当时样本状态，不应作为园地永久香气标签。",
+    "explore": "[判断] 适合与同庄较低坡位的酒比较线条与密度；若年轻样本闭合，应记录醒酒变化，避免把还原或未展开简单判断为地块缺陷。",
+    "sources": [
+      [
+        "Heresztyn-Mazzini官网：Winehog 2020年份实访",
+        "https://static.heresztyn-mazzini.com/media/revues/85/visit-to-domaine-heresztyn-mazzini-tasting-the-2020s.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Heresztyn-Mazzini",
+        "url": "https://static.heresztyn-mazzini.com/media/revues/85/visit-to-domaine-heresztyn-mazzini-tasting-the-2020s.pdf",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Petits Cazetiers",
+    "location": "[资料描述] Domaine Gallois 将此园描述为 Cazetiers 延伸部分、Combe aux Moines 下方，朝东且较受遮护，土壤涉及泥灰岩与石灰岩。其藤株种于1954年；官网“唯一以此名申报”的说法不能改写成拥有整个法定园。",
+    "style": "[资料描述] Gallois 对这款小产量酒强调细腻、含蓄、绒面触感及不张扬的单宁。官网的多个酒款共页，本条只采用 Petits Cazetiers 段落，不把 Les Goulots 的年份或地块数据移植过来。",
+    "explore": "[判断] 可作为大名园附近较少单独出现的标签研究。先确认是否独立装瓶及生产商，再与 Les Cazetiers 比较，不把名称中的 Petits 当作质量较低的结论。",
+    "sources": [
+      [
+        "Domaine Gallois：Petits Cazetiers独立段落",
+        "https://domaine-gallois.com/vins-bourgogne-gevrey-chambertin/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Gallois",
+        "url": "https://domaine-gallois.com/vins-bourgogne-gevrey-chambertin/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Gevrey-Chambertin premier cru Poissenot",
+    "location": "[资料描述] Patrick Essa 的实地坡地分析将 Poissenot 置于 Varoilles 与 Estournelles 一带较高位置、朝南，土层较薄且多石。本次地理说明采用这位作者的分析，不把零售商互相转述的精确全园面积当作已核实数据。",
+    "style": "[资料描述] RVF 对 Geantet-Pansiot 2014年样本的直接评论指出深色外观，以及萃取、木桶和单宁带来的偏重表现。这提醒我们：高坡并不自动等于轻盈；该评价只指这次品鉴及年份，不代表现今全部酒款。",
+    "explore": "[判断] 值得与同庄不同年份复核，尤其观察果实能否承接培养痕迹。暂不采用未经一手资料确认的井与鱼词源，也不把同名酒款间的技术参数混用。",
+    "sources": [
+      [
+        "Patrick Essa：Gevrey Côte Saint-Jacques地块分析",
+        "https://www.degustateurs.pro/2018/06/les-premiers-crus-de-la-cote-saint-jacques-a-gevrey-chabertin-version-2018.html"
+      ],
+      [
+        "RVF：Geantet-Pansiot及Poissenot 2014品鉴",
+        "https://www.larvf.com/%2Cdomaine-geantet-pansiot%2C10550%2C400771.asp"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Geantet-Pansiot",
+        "url": "https://www.larvf.com/%2Cdomaine-geantet-pansiot%2C10550%2C400771.asp",
+        "type": "独立媒体直接品鉴，2014年样本"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Aux Charmes",
+    "location": "[资料描述] Michel Magnien 将 Aux Charmes 置于 Clos de la Roche 下方、靠近 Mazoyères 与村界，土壤描述较轻。这里的 Aux Charmes 是 Morey 一级园，不应因为同含 Charmes 就并入 Gevrey 的 Charmes-Chambertin 特级园。",
+    "style": "[资料描述] Michel Magnien 的酒款介绍强调讨喜而细致的表达；Amiot 的进口商 Ansonia 也把自家 Aux Charmes 与更有骨架的 Millandes 区分，描述为较易接近。这些是生产商样本之间的相对比较，不是全园统一的早饮期限。",
+    "explore": "[判断] 可从同庄 Aux Charmes 与 Millandes 的同年份组合入门，观察柔和度与支撑感。购买时必须核对 Morey 一级园，而非按 Charmes 这个常见词搜索后直接归类。",
+    "sources": [
+      [
+        "Michel Magnien：Aux Charmes",
+        "https://www.domaine-magnien.com/en/vin/32/morey-saint-denis-premier-cru-aux-charmes"
+      ],
+      [
+        "Ansonia：Amiot各酒款比较",
+        "https://ansoniawines.com/learn-wines-region/burgundy/pierre-amiot-et-fils/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Michel Magnien",
+        "url": "https://www.domaine-magnien.com/en/vin/32/morey-saint-denis-premier-cru-aux-charmes",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Aux Cheseaux",
+    "location": "[资料描述] Arlaud 的2023资料列示经营面积约0.71公顷，土壤含黏土石灰质、泥灰岩和白色碎石。Hachette 对 Louis Remy 酒款的记录把园地定位在接近 Gevrey 边界、Clos de la Roche 下方；不同持有人的面积不可合并为整园面积。",
+    "style": "[资料描述] Arlaud 2023列示约三分之一整串、15至18个月培养和不超过20%新桶。作为有年份的风格实例，Hachette 对 Louis Remy 1997的早期品鉴记载黑果与桶香、细而紧的质地，当时酸度和单宁尚待融合。",
+    "explore": "[判断] 可以先用 Arlaud 建立现代样本，再把老年份评论作为历史对照。1997年当年的“需要等待”不是今天这瓶老酒仍应长期存放的结论。",
+    "sources": [
+      [
+        "Arlaud：Aux Cheseaux",
+        "https://www.arlaud.com/fr_FR/domaine-arlaud/morey-saint-denis-1er-cru-aux-cheseaux"
+      ],
+      [
+        "Hachette：Louis Remy Aux Chéseaux 1997",
+        "https://www.hachette-vins.com/guide-vins/les-vins/domaine-louis-remy-aux-cheseaux-1997-2001/20015004/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Arlaud",
+        "url": "https://www.arlaud.com/fr_FR/domaine-arlaud/morey-saint-denis-1er-cru-aux-cheseaux",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Clos Baulet",
+    "location": "[资料描述] Terre de Vins 实访报道将 Clos Baulet 置于 Lambrays 庄园对面，与 Clos Sorbè 相望，描述棕色土壤。全园约0.87公顷，Lambrays 经营约三分之一；这与该庄持有的 Clos Sorbè 约1公顷是两组不同数据。",
+    "style": "[资料描述] 报道直接品尝 Lambrays 2022：香气宽阔柔和，酒体有肉感，约一半整串使口感保有紧张感，单宁细颗粒状。不要把邻园 Clos Sorbè 的红土或更修长的描述移植到此酒。",
+    "explore": "[判断] 最有信息量的组合是同庄同年的 Clos Baulet 与 Clos Sorbè。比较宽度、单宁颗粒及回味，胜过仅凭两者距离近就推定相同风格。",
+    "sources": [
+      [
+        "Terre de Vins：Lambrays 2022实访与逐款品鉴",
+        "https://www.terredevins.com/actualites/2022-la-belle-annee-du-clos-des-lambrays"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine des Lambrays",
+        "url": "https://www.terredevins.com/actualites/2022-la-belle-annee-du-clos-des-lambrays",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Clos Sorbè",
+    "location": "[资料描述] Michel Magnien 的专页将 Clos Sorbè 放在村庄下方、Les Sorbès 与 Clos Baulet 之间，朝东，涉及泥灰质黏土石灰岩及白色碎石。地图中的 Clos Sorbè 与 Les Sorbès 是分开的名称，本条不把带围园词的名字自动等同于另一座园。",
+    "style": "[资料描述] François Legros 的独立酒款页描述覆盆子、樱桃、黑醋栗与紫罗兰气息。它提供具体生产商的风格实例，但没有支持统一适饮期的逐年数据，不能仅凭果香描述就断言一定轻盈早饮。",
+    "explore": "[判断] 可先比较 Legros 与 Magnien 的独立装瓶，再研究与邻近 Clos Baulet 的差异。重音、单复数及 Clos 的有无应保留在酒标核对中。",
+    "sources": [
+      [
+        "Michel Magnien：Clos Sorbe",
+        "https://www.domaine-magnien.com/fr/vin/77/morey-saint-denis-premier-cru-clos-sorbe"
+      ],
+      [
+        "François Legros：Clos Sorbè",
+        "https://domainefrancoislegros.com/product/morey-saint-denis-1er-cru-clos-sorbe"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Michel Magnien",
+        "url": "https://www.domaine-magnien.com/fr/vin/77/morey-saint-denis-premier-cru-clos-sorbe",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Clos des Ormes",
+    "location": "[资料描述] Alliance Wine 的 Georges Lignier 2024酒款表明确标为一级园，描述缓坡上的石灰岩与黏土，并列该庄持有约2公顷。不能把其他生产商只标村庄级的同名 Clos des Ormes 酒款直接视为相同等级样本。",
+    "style": "[资料描述] 该进口商对2024年样本列示野樱桃、红醋栗、紫罗兰与细致单宁；同页收录2026年1月桶样评论，指出颜色偏淡但内部有结构、酸度鲜明且略有苦边。桶样状态和成瓶表现须区别。",
+    "explore": "[判断] 优先按酒标一级园及具体年份筛选，再观察颜色与口感结构是否一致。此例尤其不适合用颜色深浅替代集中度或陈年潜力判断。",
+    "sources": [
+      [
+        "Alliance Wine：Georges Lignier Clos des Ormes 2024",
+        "https://www.alliancewine.com/domaine-georges-lignier/morey-st-denis-rouge-clos-des-ormes-2024-5866"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Georges Lignier",
+        "url": "https://www.alliancewine.com/domaine-georges-lignier/morey-st-denis-rouge-clos-des-ormes-2024-5866",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Côte Rotie",
+    "location": "[资料描述] Burgundy Report 将 Côte Rotie 归入特级园上方的高坡一级园带；Patrick Essa 在2016年的地形分析进一步指出，它属于 Morey 少数转向南面的坡段，并称住宅从19世纪末起逐渐占用这片坡地。这是作者的历史地形描述，尚未以逐宗旧地籍核实，不能写成全园今天已无葡萄。[事实] 2009年法令表明确列为 Côte Rotie 同名 lieu-dit 的一部分；法定一级园范围不等于整个历史地名范围或实际在产面积。",
+    "style": "[事实] 追加生产商、历史资料与原始实访检索后，仍未找到可核对的 Côte Rotie 独立装瓶技术表或直接品鉴，也未确认现存种植面积、经营者与混酿去向。[资料描述] Bill Nanson 在2008年村庄报告及2020年本人参与的讨论中均说明未见此园装瓶；讨论里关于葡萄可能进入 Ponsot 酒款的说法没有生产商证实，不采用为事实。",
+    "explore": "[判断] 这条更适合从南向坡地、住宅化与法定边界的关系理解，而不是编写固定风味。后续核查应以市政府保存的 INAO 地块划界图、历史地籍及经营者采收记录为重点；查不到酒标不等于法律禁止标示，也不等于园地从未酿酒。土层、当代种植状态及酒款流向仍需一手证据。",
+    "sources": [
+      [
+        "BIVB：Morey-Saint-Denis一级园名单",
+        "https://www.vins-bourgogne.fr/vins-et-terroirs/la-bourgogne-et-ses-appellations/morey-saint-denis%2C2377%2C9170.html?args=Y29tcF9pZD0yMjA1JmFjdGlvbj12aWV3RmljaGUmaWQ9MzU3Jnw%3D"
+      ],
+      [
+        "Burgundy Report：2008年Morey村庄实访",
+        "https://www.burgundy-report.com/burgundy-report-extra/07-2008/morey-saint-denis-village-profile/"
+      ],
+      [
+        "Patrick Essa：2016年Morey中央坡地分析与住宅化历史描述，非地籍原件",
+        "https://www.degustateurs.pro/2016/06/morey-saint-denis-les-premiers-crus-du-centre.html"
+      ],
+      [
+        "Légifrance：2009年Morey法令，climat与部分lieu-dit对应表及划界图保存规定",
+        "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021188605/2011-12-04"
+      ],
+      [
+        "WineBerserkers：2020年讨论中Bill Nanson本人的检索经历；其他人的Ponsot猜测未采信",
+        "https://www.wineberserkers.com/t/morey-saint-denis-cote-rotie/160489"
+      ]
+    ],
+    "producers": []
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru La Bussière",
+    "location": "[资料描述] Roumier 的 Clos de la Bussière 资料记载约2.5925公顷独占围园，位于 Morey 南部，朝东、约265米，地形略呈隆起，含铁质黏土和岩石。酒庄追溯其与12世纪修道院的联系；本条地图名称保留 La Bussière。",
+    "style": "[资料描述] Roumier 对酒款强调黑樱桃、黑醋栗、充实力量及较明显的单宁，带少许粗犷感，需要时间融合。2024页面列示约80%去梗、16个月培养、25%新桶；这些参数不能转写为全园历年固定工艺。",
+    "explore": "[判断] 适合作为 Roumier 酒系里研究 Morey 结构感的样本，但不应拿 Chambolle 名声预设它必然纤巧。成熟年份、瓶龄与醒酒过程值得分别记录。",
+    "sources": [
+      [
+        "Georges Roumier：Clos de la Bussière",
+        "https://www.roumier.com/fr_FR/vin/morey-saint-denis-clos-de-la-bussiere"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Georges Roumier",
+        "url": "https://www.roumier.com/fr_FR/vin/morey-saint-denis-clos-de-la-bussiere",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Le Village",
+    "location": "[资料描述] Burgundy Report 的2008年实访把 Le Village 放在村庄下方、接近 La Riotte 的零碎小园地带，葡萄园与花园、附属建筑交错；2023年对 Lambrays 的实访又将用于 Les Loups 的 Le Village 等一级园来源概括为较低坡位、土较深且较暖，不能把这组来源概述当作 Le Village 全园剖面。[事实] 2009年法令明确只将同名 lieu-dit 的一部分列为一级园，因此村庄级 Le Village 与本条必须区分。",
+    "style": "[资料描述] 酒商 Guillaume Lecointre 记载于2023年12月初品尝 Vincent Jeanniard 的2022年酒，明确将 Le Village 一级园列为较有结构的坡地酒，并主观判断比同庄 Les Blanchards 更值得等待；这是有日期的商业品鉴，不据此杜撰独有香气或统一适饮年限。Salesa 目录第15页亦独立列出此单园酒。[事实] 同一酒商说明2021年因量少合并了 Morey 各一级园，故2021年无园名一级园不能直接归为 Le Village。",
+    "explore": "[判断] 可以从 Vincent Jeanniard 的2022年单园酒建立样本，再与同庄 Les Blanchards 比较结构，而非停留在拍卖标签证据。[资料描述] Burgundy Report 于2023年11月28日访问 Jacques Devauges，确认 Le Village 是 Lambrays 2022年 Les Loups 的一级园来源之一，另有年轻藤 Clos des Lambrays；这证实具体混酿去向，但混酿品鉴不能拆成 Le Village 的纯园风味。[事实] 本次未能从 Vincent 官网取得技术页，精确持有面积、藤龄、土层及各年混酿比例仍待核实，不采用网络独占园说法。",
+    "sources": [
+      [
+        "INAO：Morey-Saint-Denis",
+        "https://inao.gouv.fr/node/2741/printable/print"
+      ],
+      [
+        "iDealwine：Vincent Jeanniard Le Village 2014实物批次，仅用于酒款身份",
+        "https://www.idealwine.com/fr/acheter-vin/B2136558-6564-3-bouteilles-Morey-Saint-Denis-1er-Cru-Le-Village-Vincent-Jeanniard-2014-Rouge"
+      ],
+      [
+        "BIVB：Morey-Saint-Denis名称名单",
+        "https://www.vins-bourgogne.fr/vins-et-terroirs/la-bourgogne-et-ses-appellations/morey-saint-denis%2C2377%2C9170.html?args=Y29tcF9pZD0yMjA1JmFjdGlvbj12aWV3RmljaGUmaWQ9MzU3Jnw%3D"
+      ],
+      [
+        "Légifrance：2009年Morey法令，Le Village仅部分lieu-dit列为一级园",
+        "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021188605/2011-12-04"
+      ],
+      [
+        "Burgundy Report：2008年实访，Le Village周边位置与历史混酿记录",
+        "https://www.burgundy-report.com/burgundy-report-extra/07-2008/morey-saint-denis-village-profile/"
+      ],
+      [
+        "Salesa：Vincent Jeanniard代理销售目录，第15页列Le Village一级园；未以全庄参数代替单园数据",
+        "https://salesa.ch/downloads/Catalogue_FR.pdf"
+      ],
+      [
+        "Guillaume Lecointre／Champagne Paris：2022年实际品尝及2021年合并一级园记录",
+        "https://www.paris-champ.fr/cuvee/vincent-jeanniard/"
+      ],
+      [
+        "Burgundy Report：2023年11月28日Lambrays实访，2022 Les Loups的Le Village来源",
+        "https://www.burgundy-report.com/burgundy-report-extra/12-2023/clos-des-lambrays-2022/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Vincent Jeanniard",
+        "url": "https://www.paris-champ.fr/cuvee/vincent-jeanniard/",
+        "type": "合作酒商2022年单园酒实际品尝及2021年合并酿造记录；非酒庄官方技术表"
+      },
+      {
+        "producer": "Domaine des Lambrays",
+        "url": "https://www.burgundy-report.com/burgundy-report-extra/12-2023/clos-des-lambrays-2022/",
+        "type": "庄园实访确认Le Village进入2022 Les Loups；非Le Village独立装瓶"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Les Charrières",
+    "location": "[资料描述] Amiot et Fils 将自家约0.2161公顷地块置于 Clos de la Roche 下方、Clos des Ormes 与 Les Faconnières 之间，朝东至东南、约260米。其表层土较浅，含黏土、粉砂和砂；这些比例描述属于该庄经营部分。",
+    "style": "[资料描述] 该庄酒款页描述黑色浆果、清新感和饱满度，结构明确但单宁柔和，列示约30%新桶。它并未给出逐年份一致性证明，因此不能写成所有 Charrières 都有相同桶香与成熟程度。",
+    "explore": "[判断] 适合与同庄 Millandes 的邻近地块比较，特别注意果实宽度、酸度和单宁触感。园名与旧车道的联系可作酒庄词源说法，不应推导成现今耕作方式。",
+    "sources": [
+      [
+        "Amiot et Fils：Les Charrières",
+        "https://domaineamiotetfils.fr/morey-saint-denis-1er-cru-les-charrieres/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Amiot et Fils",
+        "url": "https://domaineamiotetfils.fr/morey-saint-denis-1er-cru-les-charrieres/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Les Faconnières",
+    "location": "[资料描述] Stéphane Magnien 的独立地块页将 Les Faconnières 置于 Clos de la Roche 东侧，强调多石、贫瘠的地质环境。本条不采用未经证实的猎鹰词源，也不将相邻一级园的完整土壤剖面移植过来。",
+    "style": "[资料描述] 酒庄官网保存的2011年份评论中，Hachette 对此酒描述蓝莓果香、讨喜果味以及不失坚实感的结构；RVF 同年评论则强调香料与细致口感。这些是当年样本的早期评价，不是今天这批老酒的瓶况报告。",
+    "explore": "[判断] 可与同庄 Aux Petites Noix 对照，但后者是多个园的混酿，不能当成另一个纯地块样本。单独装瓶的 Faconnières 更适合追踪同一地块的年份变化。",
+    "sources": [
+      [
+        "Stéphane Magnien：Les Faconnières",
+        "https://www.domainemagnien.com/appellations/FA.php"
+      ],
+      [
+        "Stéphane Magnien官网：2011年酒评汇编",
+        "https://www.domainemagnien.com/pdf/MILLESIME%202011.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Stéphane Magnien",
+        "url": "https://www.domainemagnien.com/appellations/FA.php",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Les Genavrières",
+    "location": "[资料描述] Joseph Drouhin 的2023页面将此园定位于 Clos de la Roche 附近，土壤为黏土石灰质泥灰岩和风化白色碎石；名称与杜松的关系是其词源说明。本条不据此推断酒中一定有杜松香。",
+    "style": "[资料描述] 该页描述果实、甘草、香料及较持久的余味，并说明葡萄或葡萄汁采购、随年份调整的整串比例，以及约25%新桶培养。不能因为页面属于2023就把所有通用酒款文字当作2023独立盲品结果。",
+    "explore": "[判断] 可以与同处高坡带的 Monts Luisants 比较，但要先分清红白颜色与葡萄品种。采购酒款的技术表也不能用作 Drouhin 拥有整园的证据。",
+    "sources": [
+      [
+        "Joseph Drouhin：Genavrières Rouge 2023",
+        "https://www.drouhin.com/fr_FR/products/morey-saint-denis-premier-cru-genavrieres-rouge-2023"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Joseph Drouhin",
+        "url": "https://www.drouhin.com/fr_FR/products/morey-saint-denis-premier-cru-genavrieres-rouge-2023",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Les Gruenchers",
+    "location": "[资料描述] Stéphane Magnien 的 Aux Petites Noix 页面明确包括 Morey 的 Gruenchers 与 Clos Baulet，描述村中较深黏土的持有部分；两园合计37.5公亩不是 Gruenchers 全园面积。这里不等于 Chambolle-Musigny 的同名 Les Gruenchers。",
+    "style": "[资料描述] 该庄将混酿 Aux Petites Noix 描述为复杂、丰润而有持续力量，并列示部分整串与约20%新桶。历史2011资料还列入 Monts Luisants，说明混酿组成须逐年核对；这类品鉴不能拆解成 Gruenchers 的纯园味道。",
+    "explore": "[判断] 保留它作为可追溯的混酿来源，而非假装已有独立地块品鉴。若要判断 Gruenchers 自身风格，仍需找到明确单独装瓶或分桶品鉴的生产商证据。",
+    "sources": [
+      [
+        "Stéphane Magnien：Aux Petites Noix及组成",
+        "https://www.domainemagnien.com/appellations/NX.php"
+      ],
+      [
+        "Stéphane Magnien：2011年历史混酿资料",
+        "https://www.domainemagnien.com/pdf/MILLESIME%202011.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Stéphane Magnien",
+        "url": "https://www.domainemagnien.com/appellations/NX.php",
+        "type": "混酿Aux Petites Noix的组成来源；非Gruenchers独立装瓶"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Les Millandes",
+    "location": "[资料描述] Amiot et Fils 记载约0.4486公顷持有地位于 Clos de la Roche 下方、La Riotte 与 Les Faconnières 之间，朝东至东南、约260米。其浅表土混有黏土、粉砂、砂和圆石，植株年代跨1936至1970年，不能给整园套一个树龄。",
+    "style": "[资料描述] 该庄描述鲜樱桃与覆盆子，口感有力量和体量，单宁结构明确，培养使用约三分之一新桶。这与其 Charrières 的柔和触感描述形成可检验的同庄对照，而非全村统一风格。",
+    "explore": "[判断] 适合在瓶龄相近时与同庄 Aux Charmes 或 Charrières 并列，检查结构、果实及醒酒后的变化。不要仅以靠近 Clos de la Roche 判定“准特级园”。",
+    "sources": [
+      [
+        "Amiot et Fils：Les Millandes",
+        "https://domaineamiotetfils.fr/morey-saint-denis-1er-cru-les-millandes/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Amiot et Fils",
+        "url": "https://domaineamiotetfils.fr/morey-saint-denis-1er-cru-les-millandes/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Les Ruchots",
+    "location": "[资料描述] Arlaud 记载其约0.70公顷部分位于 Clos de Tart 下方，葡萄种于1955年；官方进口商进一步把园地定位在靠 Chambolle 的边界、Clos de Tart 与 Bonnes-Mares 下方，描述红黏土与石灰岩。面积及藤龄只适用于该庄。",
+    "style": "[资料描述] North Berkeley 对 Arlaud 样本描述黑樱桃、秋叶、烘焙香料与黑巧克力，年轻时较含蓄，口感集中而保持平衡。其“最强劲一级园”措辞属于进口商评价，本条不将它提升为可证实的全村排名。",
+    "explore": "[判断] 可与 Arlaud 的 Aux Cheseaux 同年份比较南北位置和单宁密度；同庄对照仍需考虑藤龄与整串差异，不能把力量简单归因于红土。",
+    "sources": [
+      [
+        "Arlaud：Les Ruchots",
+        "https://www.arlaud.com/fr_FR/domaine-arlaud/morey-saint-denis-1er-cru-les-ruchots"
+      ],
+      [
+        "North Berkeley Imports：Arlaud Les Ruchots技术表",
+        "https://www.northberkeleyimports.com/wordpress/wp-content/uploads/2018/07/ARLAUD_msd_ruchots.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Arlaud",
+        "url": "https://www.arlaud.com/fr_FR/domaine-arlaud/morey-saint-denis-1er-cru-les-ruchots",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Morey-Saint-Denis premier cru Monts Luisants",
+    "location": "[资料描述] Ponsot 的 Clos des Monts Luisants 是 Monts Luisants 内约1公顷独占部分，不是整个 climat。其白酒用阿里高特，官网列示主要为1911年老藤及2006年补植，贫瘠黏土、石灰岩碎屑与鲕状石灰岩环境；不可据此断言整园只种阿里高特。",
+    "style": "[资料描述] Ponsot 记载整串压榨、天然酵母及约16个月旧桶培养，不使用新桶。作为另一种白酒样本，Dujac 在这里酿霞多丽；Hachette 对其2002年酒的早期品鉴描述奶油面包、橙皮与平衡口感，两者不能混为同一品种风格。",
+    "explore": "[判断] 这里最值得比较的是地块、品种和生产商三重差异，而不是仅凭同名排品质。研究白酒时先核对阿里高特或霞多丽，也不要将这两款白酒资料外推到园内红酒。",
+    "sources": [
+      [
+        "Domaine Ponsot：Clos des Monts Luisants",
+        "https://domaine-ponsot.com/produit/morey-saint-denis-monts-luisants/"
+      ],
+      [
+        "Hachette：Dujac Monts Luisants 2002白酒",
+        "https://www.hachette-vins.com/guide-vins/les-vins/domaine-dujac-monts-luisants-2002-2006/20066816/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Ponsot",
+        "url": "https://domaine-ponsot.com/produit/morey-saint-denis-monts-luisants/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Chambertin",
+    "location": "[资料描述] Rossignol-Trapet 将 Chambertin 置于 Gevrey 村南、朝东的坡面，经营部分从道路延伸到上方森林附近，部分葡萄种于1919年。其资料强调上下坡条件及邻近谷地带来的差异；这一纵贯坡面的持有地不能代表每个生产商的位置。",
+    "style": "[资料描述] 该庄对自身 Chambertin 的描述突出力量、明确结构与较长的展开时间。这个样本支持它有充实骨架，却不足以证明它在所有年份都比 Clos de Bèze 更强，或所有酒都需要同样长的窖藏。",
+    "explore": "[判断] 可用同庄 Latricières 进行相邻特级园对照，观察密度与长度是否以不同方式出现。比较时控制年份和瓶况，比反复引用“王者”称号更有帮助。",
+    "sources": [
+      [
+        "Rossignol-Trapet：Chambertin",
+        "https://rossignol-trapet.com/nos-vins/chambertin/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Rossignol-Trapet",
+        "url": "https://rossignol-trapet.com/nos-vins/chambertin/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Chambertin-Clos de Bèze",
+    "location": "[资料描述] Faiveley 记载自家约1.29公顷由 Grands Rangs、Haut 与 Vieilles Vignes 三部分组成，涉及石灰质坡积物，各部分分别处理后调配。这个内部拼合的例子说明 Clos de Bèze 也不是均质的一块土，面积不是整个特级园范围。",
+    "style": "[资料描述] Faiveley 对其常规装瓶描述烘烤感的成熟果实、力量、细致单宁和较长余味。其另列 Les Ouvrées Rodin 酒款，不应把精选子地块的藤龄、面积或风味自动移到全部 Clos de Bèze。",
+    "explore": "[判断] 优先比较同庄常规款不同年份，再考虑与特别装瓶比较。Bèze 的历史声望不能替代对生产商地块位置、采收和培养的核对。",
+    "sources": [
+      [
+        "Faiveley：Chambertin-Clos de Bèze",
+        "https://domaine-faiveley.com/en/wine-detail/chambertin-clos-de-beze-grand-cru/"
+      ],
+      [
+        "Faiveley：Les Ouvrées Rodin独立酒款",
+        "https://domaine-faiveley.com/en/wine-detail/chambertin-clos-de-beze-les-ouvrees-rodin-grand-cru/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Faiveley",
+        "url": "https://domaine-faiveley.com/en/wine-detail/chambertin-clos-de-beze-grand-cru/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Chapelle-Chambertin",
+    "location": "[资料描述] Rossignol-Trapet 的持有部分分布在 Chapelle 与 Gémeaux 两处，合计约0.54公顷，缓坡朝东，浅棕色石灰质土中有板状石灰岩。酒庄区分日照与土深，并指出 Gémeaux 部分土较深；不能把两处条件压缩为一张统一剖面。",
+    "style": "[资料描述] 该庄认为两部分共同带来丰润、浓度及柔和触感，也提到 Gémeaux 部分较明显的单宁。这是对其混合装瓶的说明，并不意味着每一家 Chapelle 都采用相同比例、拥有相同口感。",
+    "explore": "[判断] 适合研究特级园内部子地块与酒款组合关系。可与同庄邻近 Cherbaudes 比较，但不应把“教堂园”名称转译成未经证实的品质阶序。",
+    "sources": [
+      [
+        "Rossignol-Trapet：Chapelle-Chambertin",
+        "https://rossignol-trapet.com/chapelle-chambertin/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Rossignol-Trapet",
+        "url": "https://rossignol-trapet.com/chapelle-chambertin/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Charmes-Chambertin",
+    "location": "[资料描述] Joseph Drouhin 将其酒款来源描述在 Chambertin 下方、Griotte 邻近，石灰岩接近地表，覆盖较薄的泥灰质碎石土。页面说明葡萄或葡萄汁采购，因此这不是酒庄拥有整园、也不是所有 Charmes 地块完全一致的证明。",
+    "style": "[资料描述] Drouhin 的2022页面提供通用酒款画像：樱桃、香料、丝滑质地、细单宁与鲜明活力。该页的全产区年份概述不等于这瓶酒的独立检测或盲评，本条不把成熟度指标与香气逐项强行对应。",
+    "explore": "[判断] 与明确标示 Mazoyères 的酒比较时，先确认生产商实际来源与标签使用，而非仅凭两个名称在地图或商品目录中同时出现推定同园。柔和触感也不等于没有结构。",
+    "sources": [
+      [
+        "Joseph Drouhin：Charmes-Chambertin 2022",
+        "https://www.drouhin.com/en_US/wine/charmes-chambertin-grand-cru/2022"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Joseph Drouhin",
+        "url": "https://www.drouhin.com/en_US/wine/charmes-chambertin-grand-cru/2022",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Clos de Tart",
+    "location": "[资料描述] 庄园官方记载这座7.53公顷独占围园位于约269至302米，朝东至东南，围墙约1.2公里，内部划分12个采收单元，葡萄行主要为南北走向。其历史页追溯至1141年；这些资料揭示单一所有权之下仍有内部差异。",
+    "style": "[资料描述] 2019官方技术表描述野草莓、深色浆果、李子、花香和泥土香料气息，强调平衡与精准；列示60%整串、70%新桶、18个月培养。它是明确的年份样本，不是整个园永久采用的配方。",
+    "explore": "[判断] 同园不同年份及不同批次选择值得比较。La Forge de Tart 等其他等级装瓶需单独核对来源和选择标准，不能因同属庄园便直接当作相同酒。",
+    "sources": [
+      [
+        "Clos de Tart：园地与分区",
+        "https://clos-de-tart.com/fr/une-situation-unique"
+      ],
+      [
+        "Clos de Tart：2019官方年份表",
+        "https://www.clos-de-tart.com/pdf/vin/38/en/clos-de-tart-2019"
+      ],
+      [
+        "Clos de Tart：历史",
+        "https://clos-de-tart.com/fr/histoire"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Clos de Tart",
+        "url": "https://clos-de-tart.com/fr/une-situation-unique",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Clos des Lambrays",
+    "location": "[资料描述] 酒庄将园内分为 Les Larrets、Meix Rentier 与 Les Bouchots：前者较陡且贫瘠，Meix Rentier 较低、土更深，北侧 Bouchots 受谷地影响而采收较晚。官网记载1981年升为特级园；本条不使用未经另行核对的现时独占权说法。",
+    "style": "[资料描述] 庄园回顾1990年酒时描述成熟红黑果、香料、力量与优雅并存；其2003年回顾强调热年仍保持细致。这是庄园对指定年份的自评，不可据此保证任何瓶况，也不是独立盲品结论。",
+    "explore": "[判断] 把它看作多坡位、多土深共同构成的酒，比寻找一句固定“Lambrays 味道”更有用。横向比较时应同时记录年份、瓶龄和生产时期。",
+    "sources": [
+      [
+        "Domaine des Lambrays：园内分区、历史与年份回顾",
+        "https://www.lambrays.com/le-clos-des-lambrays/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine des Lambrays",
+        "url": "https://www.lambrays.com/le-clos-des-lambrays/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Griotte-Chambertin",
+    "location": "[资料描述] Joseph Drouhin 将 Griotte 描述为面积不足3公顷、由其他特级园包围的小片园地。小面积是其定位特征，却不能据名称中的 Griotte 就断定园名源自酸樱桃，或用香气倒推地名历史。",
+    "style": "[资料描述] Drouhin 的2021页面描述樱桃利口酒、果酱般果香以及细而不粗的单宁，熟成后可出现皮革、肉豆蔻和松露一类气息。这是酒款的跨熟成阶段画像，不是证明年轻2021已同时具备全部陈年香。",
+    "explore": "[判断] 可以观察年轻果香与成熟三级香气的转换，但应以实际瓶况判断，不给出统一到年份的巅峰期。与相邻 Charmes 对照时，控制生产商和成熟阶段尤其重要。",
+    "sources": [
+      [
+        "Joseph Drouhin：Griotte-Chambertin 2021",
+        "https://www.drouhin.com/en_US/wine/griotte-chambertin-grand-cru/2021"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Joseph Drouhin",
+        "url": "https://www.drouhin.com/en_US/wine/griotte-chambertin-grand-cru/2021",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Latricières-Chambertin",
+    "location": "[资料描述] Rossignol-Trapet 将 Latricières 放在 Chambertin 南侧、邻近 Combe Grisard，朝东缓坡，土层较薄且多石。其上部受到较冷空气影响、成熟较晚；该庄经营约0.73公顷，这不是全园面积。",
+    "style": "[资料描述] 该庄强调长度与酸度、单宁之间的平衡，形容相比自家 Chambertin 不那么丰腴，带野樱桃、灌木果与泥土气息。这个相对比较来自同一生产商，比笼统把所有 Latricières 写成瘦弱更有依据。",
+    "explore": "[判断] 适合与同庄 Chambertin 并列，观察余味长度是否一定需要更厚重的入口。较冷位置只是环境线索，不能替代具体年份成熟度的证据。",
+    "sources": [
+      [
+        "Rossignol-Trapet：Latricières-Chambertin",
+        "https://rossignol-trapet.com/nos-vins/latricieres-chambertin-grand-cru/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Rossignol-Trapet",
+        "url": "https://rossignol-trapet.com/nos-vins/latricieres-chambertin-grand-cru/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Mazis-Chambertin",
+    "location": "[资料描述] Faiveley 记载其约1.5598公顷持有地分布在高、低两部分，并描述浅表土、Prémeaux 石灰岩及较少黏土。上下部分在同一酒款中的组合，不应被写成每位生产商都拥有的配置。",
+    "style": "[资料描述] Faiveley 的酒款描述包括红果、香料与木桶气息，强调平衡和细致单宁。资料不支持把“野性、皮毛味”作为所有 Mazis 的必要条件，也没有证明不同年份的力量与细腻程度完全相同。",
+    "explore": "[判断] 可按持有位置和生产商整理样本，再比较年份。不要只凭 Mazis 的惯常形容词提前判读盲品，更不应把年轻桶香误认为已出现成熟野味。",
+    "sources": [
+      [
+        "Faiveley：Mazis-Chambertin",
+        "https://domaine-faiveley.com/en/wine-detail/mazis-chambertin-grand-cru/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Faiveley",
+        "url": "https://domaine-faiveley.com/en/wine-detail/mazis-chambertin-grand-cru/",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Mazoyères-Chambertin",
+    "location": "[资料描述] Perrot-Minot 的2023技术表记载其约0.84公顷地块种于1957年，表土浅，含棕色至浅色黏土、石灰岩与砾石。所有数字指该庄经营部分，不是 Mazoyères 法定园的总面积或统一藤龄。",
+    "style": "[资料描述] 2023年官方描述强调深色果实、香料、丰厚宽展的中段，以及清新而有起伏的长尾。这给出一个明确年份的实例，但不能推出所有 Mazoyères 必然比 Charmes 更浓或更耐放。",
+    "explore": "[判断] 选择明确标示 Mazoyères 的独立装瓶最便于建立样本。若拿 Charmes 标签酒作比较，须另外核实实际葡萄来源，名称相近或目录重叠本身不是同一地块的证据。",
+    "sources": [
+      [
+        "Perrot-Minot：Mazoyères-Chambertin 2023技术表",
+        "https://www.perrot-minot.com/wp-content/uploads/2024/06/Mazoyeres-Chambertin-2023_EN.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Perrot-Minot",
+        "url": "https://www.perrot-minot.com/wp-content/uploads/2024/06/Mazoyeres-Chambertin-2023_EN.pdf",
+        "type": "酒款与地块资料"
+      }
+    ]
+  },
+  {
+    "name": "Ruchottes-Chambertin",
+    "location": "[资料描述] Armand Rousseau 的资料区分 Clos des Ruchottes、Ruchottes Haut 与 Bas；其独占围园约1.06公顷，整片 Ruchottes 约3.30公顷，位于 Mazis 上方。浅薄、多石、贫瘠的鲕状石灰岩环境及 Lavaux 谷地影响，都是该庄对园地的说明。",
+    "style": "[资料描述] Rousseau 以较长成熟过程带来的清新、细腻和精巧表达描述其 Clos des Ruchottes。此处“独占”仅针对该庄围园，不代表整个 Ruchottes 只有一家生产商；也不能把这款酒的优雅定义为所有持有人共同风格。",
+    "explore": "[判断] 最好区分带 Clos 的 Rousseau 装瓶与其他 Ruchottes，再研究子地块及酿造差异。与 Mazis 对比时，位置高低提供问题线索，而非预设胜负或统一适饮年限。",
+    "sources": [
+      [
+        "Armand Rousseau：Ruchottes-Chambertin技术表",
+        "https://mobile.domaine-rousseau.com/pdf.php?locale=en&wine_id=ruchottes-chambertin"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine Armand Rousseau",
+        "url": "https://mobile.domaine-rousseau.com/pdf.php?locale=en&wine_id=ruchottes-chambertin",
+        "type": "酒款与地块资料"
+      }
+    ]
+  }
+]

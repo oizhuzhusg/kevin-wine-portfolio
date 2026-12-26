@@ -1,0 +1,338 @@
+[
+  {
+    "name": "Bonnes-Mares",
+    "location": "[资料描述] Roumier 将 Bonnes-Mares 定位在 Chambolle 北侧、靠近 Morey 的 Clos de Tart，并区分上坡的白色泥灰岩土与下坡的红色黏土石灰质土。酒庄在两类土壤上均有葡萄藤；页面列出的1.3919公顷是其经营面积，不是整个特级园。",
+    "style": "[资料描述] Roumier 分别酿造两部分后合并培养，描述红土部分带来丰厚果味，白土部分带来花香和辛香，成酒兼具丰润与紧实感。这是该庄混合两种地块的表达，不能把红土或白土单独当成全园唯一风格，也不能将品鉴中的矿物感等同于具体矿物成分。",
+    "explore": "[判断] 探索重点是生产商实际使用哪一侧地块、是否混合，而不只是把它当作更强壮的 Chambolle。以 Roumier 为样本，再找地块位置明确的生产商比较，较能理解园内差异。",
+    "sources": [["Roumier Bonnes-Mares 官方单园页", "https://www.roumier.com/fr_FR/vin/bonnes-mares"]],
+    "producers": [{"producer": "Georges Roumier", "url": "https://www.roumier.com/fr_FR/vin/bonnes-mares", "type": "官方单园及红白土混酿资料"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Aux Beaux Bruns",
+    "location": "[资料描述] Denis Mortet 的官方技术表将其地块放在村庄下部、朝东的位置，描述轻质石灰性土、白色泥灰岩与表层碎石。表列0.23公顷及约40年平均藤龄均属于酒庄样本，不应扩展为全园面积或统一藤龄。",
+    "style": "[资料描述] Mortet 描述其酒具有小红果风味、细致口感与成熟单宁，技术表记载18个月桶陈、60%新桶。资料未标明适用于所有年份，因此这些工艺不能直接套用于某一旧年份；细致也不意味着缺少结构。",
+    "explore": "[判断] 可以把它作为观察坡下 Chambolle 细致度的样本，尤其比较果味、单宁和木桶之间的比例。不要仅凭较低坡位就预判酒必然厚重，也不要与未注明一级园的相近酒标混用。",
+    "sources": [["Denis Mortet Les Beaux Bruns 官方技术表", "https://www.domaine-denis-mortet.com/wp-content/uploads/2019/06/mortet-ts-chambolle-musigny-beaux-bruns_en.pdf"]],
+    "producers": [{"producer": "Denis Mortet", "url": "https://www.domaine-denis-mortet.com/wp-content/uploads/2019/06/mortet-ts-chambolle-musigny-beaux-bruns_en.pdf", "type": "官方酒款技术表，未指定年份"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Aux Combottes",
+    "location": "[资料描述] Barthod 的进口商 Rosenthal 将 Aux Combottes 放在 Chambolle 产区中部，确认酒庄拥有很小的一块，产量是其传统独立装瓶地块中最少的。该页未给出可核实的专属土层剖面，不在此补写石灰岩种类或土壤深度。",
+    "style": "[资料描述] Rosenthal 对 Barthod 这款酒的评价强调秀丽，而不是最强烈的矿物感或最宏大的平衡感。这是生产商层面的风格定位，页面没有具体年份的完整品鉴，也不支持精确陈年年限。",
+    "explore": "[判断] 可将其与同庄 Les Charmes 比较细致度和中段体量。数据库另有 Les Combottes，应保留两个名称分别检索；更不能把 Gevrey-Chambertin 的 Aux Combottes 地理及风格搬到这里。",
+    "sources": [["Rosenthal：Barthod Aux Combottes", "https://www.rosenthalwinemerchant.com/growers/ghislaine-barthod-77/chambolle-musigny-er-cru-aux-combottes-84316/"]],
+    "producers": [{"producer": "Ghislaine Barthod", "url": "https://www.rosenthalwinemerchant.com/growers/ghislaine-barthod-77/chambolle-musigny-er-cru-aux-combottes-84316/", "type": "合作进口商单园说明"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Aux Echanges",
+    "location": "[资料描述] Jean-Claude Boisset 将这处小 climat 置于村庄北部入口附近。其合作进口商记载供该酒款使用的0.141公顷地块朝东南，石灰性土中多碎石；这些是酒款来源地块数据，不足以证明整园独占。园名与交换土地或道路交汇有关的说法仍是词源解释。",
+    "style": "[资料描述] Liberty Wines 的2021酒款页记载20%整串、18天浸渍，品鉴侧重红樱桃、烟熏和干紫罗兰，以及鲜活酸度、丝滑单宁和悠长收尾。这是 Boisset 2021 的实例，而非整个 Aux Echanges 跨年份的保证。",
+    "explore": "[判断] 这处园适合从有明确技术资料的2021样本认识，留意低体量感是否仍能保持香气长度。需核对一级园标示，避免把其他生产商的同名村级酒直接视为同一等级样本。",
+    "sources": [["Jean-Claude Boisset Aux Echanges 2021", "https://www.jeanclaudeboisset.com/en/our-wines.r-594/chambolle-musigny.v-20146.html?id_millesime=37"], ["Liberty Wines Boisset Aux Echanges 2021", "https://www.libertywines.co.uk/our-portfolio/BO300-chambolle-musigny-1er-cru-aux-echanges"]],
+    "producers": [{"producer": "Jean-Claude Boisset", "url": "https://www.libertywines.co.uk/our-portfolio/BO300-chambolle-musigny-1er-cru-aux-echanges", "type": "合作进口商2021年份技术及品鉴"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Derrière la Grange",
+    "location": "[资料描述] Amiot-Servelle 将地块定位在 Chambolle 与 Morey 之间、靠 Bonnes-Mares 一侧的特级园之路附近，称旧谷仓已消失。其约36公亩部分土中碎石较多、石灰含量中等，土层比该庄 Les Charmes 略深；面积和比较均限于酒庄所述。",
+    "style": "[资料描述] 酒庄把这款酒列为自身较有力量的酒，强调成熟果实、花香、密度和长度，培养约18个月、约一半新桶。官网转载的2017品鉴则提到初始还原、随后黑果与暂时严肃的口感，说明浓度与即饮开放度是两回事。",
+    "explore": "[判断] 可与同庄 Charmes 做有控制的比较，观察密度、香气打开速度与收尾。面对年轻酒的闭塞，应先考虑酒龄与还原状态，不把它简单归为缺乏 Chambolle 的细腻。",
+    "sources": [["Amiot-Servelle Derrière-la-Grange 官方单园页", "https://www.amiot-servelle.com/fr/vin/8/chambolle-musigny-premier-cru-derriere-la-grange"], ["酒庄转载 Bourgogne Aujourd’hui 2017品鉴", "https://www.amiot-servelle.com/files/actu/59_210_1.pdf"]],
+    "producers": [{"producer": "Amiot-Servelle", "url": "https://www.amiot-servelle.com/fr/vin/8/chambolle-musigny-premier-cru-derriere-la-grange", "type": "官方单园资料"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru La Combe d'Orveau",
+    "location": "[资料描述] Perrot-Minot 的2022技术表说明其一级园 Cuvée ULTRA 来自该 climat 较低、靠 Musigny 的部分，地块土质较细且富含粉砂，表列0.60公顷、1942年种植。这里描述的是特定老藤酒款，不能把同名村级地块或 Musigny 范围一并视为一级园。",
+    "style": "[资料描述] 该表对2022的品鉴写到血橙、红果与丰沛多汁但有密度的口感，由细致单宁支撑，结尾带轻微苦味。花香、密度和新鲜感属于这款酒的描述；不能仅由粉砂含量推导出必然香气。",
+    "explore": "[判断] 首先核实酒标等级以及是否标示 ULTRA，再与其他 Combe d’Orveau 比较。它适合观察成熟果味与细微苦味能否协调，而不宜用邻近 Musigny 直接推导品质或价格。",
+    "sources": [["Perrot-Minot Combe d’Orveau ULTRA 2022 官方技术表", "https://www.perrot-minot.com/wp-content/uploads/2024/10/Combe-dOrveau-2022_EN.pdf"]],
+    "producers": [{"producer": "Perrot-Minot", "url": "https://www.perrot-minot.com/wp-content/uploads/2024/10/Combe-dOrveau-2022_EN.pdf", "type": "2022年特定子地块酒款"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Amoureuses",
+    "location": "[资料描述] Roumier 记载其 Amoureuses 在 Musigny 附近的缓坡上，下缘断层使它高于 Vougeot 一级园地带；所述土壤为岩石上覆盖薄黏土。该庄表列0.3963公顷是经营部分，不能当作全园面积，也不能以地图重叠把此园与 Clos de la Perrière 合并。",
+    "style": "[资料描述] Roumier 2021页面对酒款的常规描述兼顾轻盈与力量，提到野覆盆子、紫罗兰及细致单宁，技术栏列70%去梗、16个月培养和25%新桶。页面相同风格文字可能沿用多年份，应视为酒庄表达而非独立的2021盲品结论。",
+    "explore": "[判断] 值得观察的不是香气是否足够华丽，而是轻盈口感能否保有力量和长度。同庄对比 Combottes 比只凭名气排序更有信息量；一级园身份并不因邻近特级园而改变。",
+    "sources": [["Roumier Les Amoureuses 2021 官方页面", "https://www.roumier.com/fr_FR/vin/chambolle-musigny-1er-cru-les-amoureuses/2021"]],
+    "producers": [{"producer": "Georges Roumier", "url": "https://www.roumier.com/fr_FR/vin/chambolle-musigny-1er-cru-les-amoureuses/2021", "type": "官方单园资料，页面选定2021"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Borniques",
+    "location": "[资料描述] Magnien 将 Borniques 放在 Amoureuses 上方、Musigny 旁，描述葡萄藤接近岩层生长。Hudelot-Baillet 另列其0.09公顷部分朝东、黏土石灰质土；这两家对自有或经营地块的说明，不等于全园土壤均一。",
+    "style": "[资料描述] Hudelot-Baillet 对单园酒的说明强调甘草、樱桃和胡椒，口感有酸度支撑且余味较长；该页列17个月培养、30%新桶。这里有比泛称花香细腻更具体的酒庄样本，但未标明年份，不能据此给某瓶酒判定成熟阶段。",
+    "explore": "[判断] 可从 Hudelot-Baillet 入手观察香料感、酸度与收尾，与同庄 Charmes 比较。邻接 Musigny 是位置线索，不是相同酒质、相同地层或应有价格的证明。",
+    "sources": [["Magnien Les Borniques 官方地块资料", "https://www.domaine-magnien.com/en/vin/58/chambolle-musigny-premier-cru-les-borniques"], ["Hudelot-Baillet 一级园官方酒款", "https://domainehudelotbaillet.com/en/our-wines/premiers-crus/"]],
+    "producers": [{"producer": "Hudelot-Baillet", "url": "https://domainehudelotbaillet.com/en/our-wines/premiers-crus/", "type": "官方单园技术及品鉴"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Carrières",
+    "location": "[资料描述] Felettig 的商业合作资料记载该酒来自0.40公顷经营范围，含石灰质和泥灰质两部分，薄黏土覆盖白色泥灰岩及致密石灰岩。页面正文写朝东南、汇总栏写朝东，因此不将精确坡向写成无争议结论。",
+    "style": "[资料描述] Gilbert Felettig 在 Bergman 的采访中把此园描述为成熟度好但酸度也高、平衡鲜明；这是酿酒师对自己酒款的经验总结。Cru Parcellaire 另记约80%整串发酵，但未指定年份，不能视为每年固定配方。",
+    "explore": "[判断] 适合关注成熟果味与酸度并存的张力，而不是按园名直接推断采石场历史。优先用 Felettig 的独立装瓶建立样本；全园产权、精确坡向及各年份整串比例仍应另行核对。",
+    "sources": [["Cru Parcellaire：Felettig Les Carrières", "https://www.cru-parcellaire.com/domaine-felettig-chambolle-musigny-1er-cru-les-carrires"], ["Bergman 对 Gilbert Felettig 的直接采访", "https://bourgogne-info.eu/html/domaine_gilbert_et_christine_felettig.html"]],
+    "producers": [{"producer": "Gilbert et Christine Felettig", "url": "https://www.cru-parcellaire.com/domaine-felettig-chambolle-musigny-1er-cru-les-carrires", "type": "商业合作单园资料，坡向栏有差异"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Charmes",
+    "location": "[资料描述] Hudelot-Baillet 列出的 Les Charmes 地块为0.63公顷，海拔270米、朝东，土中石灰岩和石块较多。这提供了一个明确经营部分的参照，而不是全园平均海拔或统一土层剖面。",
+    "style": "[资料描述] 同一官网描述樱桃、蓝莓、紫罗兰气息，强调浓郁、平衡与长收尾，培养17个月、30%新桶。资料未标年份；这些说明支持该庄的酒款轮廓，不支持将 Charmes 一概说成柔弱或早熟。",
+    "explore": "[判断] 可与该庄 Borniques 同年对照，比较果味广度与酸度线条，尽量减少生产商差异。不要把 Chambolle 的 Les Charmes 与其他村庄同名园，或 Charmes-Chambertin 特级园混淆。",
+    "sources": [["Hudelot-Baillet Les Charmes 官方酒款", "https://domainehudelotbaillet.com/en/our-wines/premiers-crus/"]],
+    "producers": [{"producer": "Hudelot-Baillet", "url": "https://domainehudelotbaillet.com/en/our-wines/premiers-crus/", "type": "官方经营地块及酒款资料"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Chatelots",
+    "location": "[资料描述] Arlaud 将 Les Chatelots 放在 Chambolle 山谷的冲积扇，描述有凹陷地形，并记载1385年土地捐予 Cîteaux。其0.07公顷是小块经营面积；园名与蓄水有关的解释在原文只是一个假说，不能写成确定历史。",
+    "style": "[资料描述] Louis Latour 对2009单园酒的品鉴提到成熟樱桃、榅桲，口感丰厚、略带可可及融合的单宁。Arlaud 的工艺资料则列15至18个月桶陈、新桶不超过20%；两家是不同样本，不能把 Latour 的风味归因于 Arlaud 的工艺。",
+    "explore": "[判断] 这处凹地适合用不同年份比较成熟度和清新感。若以2009较成熟的表现入门，应再找较凉年份校正印象，不要把丰厚程度直接当成全园永久特征。",
+    "sources": [["Arlaud Les Chatelots 官方资料", "https://www.arlaud.com/en_US/domaine-arlaud/chambolle-musigny-1er-cru-les-chatelots"], ["Louis Latour Les Chatelots 2009", "https://www.louislatour.com/fr/vins/184/chambolle-musigny-1er-cru-les-chatelots/2009"]],
+    "producers": [{"producer": "Arlaud", "url": "https://www.arlaud.com/en_US/domaine-arlaud/chambolle-musigny-1er-cru-les-chatelots", "type": "官方地块及酿造资料"}, {"producer": "Louis Latour", "url": "https://www.louislatour.com/fr/vins/184/chambolle-musigny-1er-cru-les-chatelots/2009", "type": "2009年份官方品鉴"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Combottes",
+    "location": "[资料描述] Roumier 说明 Les Combottes 位于过去沿 Chambolle 山谷而下的急流沉积处，土中混有大岩块、黏土和搬运而来的石子。2021页列其0.2747公顷朝东、缓坡、海拔260米，均是该庄资料尺度。",
+    "style": "[资料描述] Roumier 将此酒描述为柔和、丰润而集中，以醋栗、小红樱桃为主，部分年份转向黑樱桃或蓝莓；2021技术栏列80%去梗与14个月培养。果色随年份变化的说明，比固定宣称它永远只有红果更准确。",
+    "explore": "[判断] 可以用 Roumier 比较其 Amoureuses，观察丰润和轻盈之间的区别。此条严格保留 Les Combottes；不因 Aux Combottes 名字近似就交换酒庄、面积或风格信息。",
+    "sources": [["Roumier Les Combottes 2021 官方资料", "https://www.roumier.com/fr_FR/vin/chambolle-musigny-les-combottes/2021"]],
+    "producers": [{"producer": "Georges Roumier", "url": "https://www.roumier.com/fr_FR/vin/chambolle-musigny-les-combottes/2021", "type": "官方单园资料，页面选定2021"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Fuées",
+    "location": "[资料描述] Rosenthal 将 Les Fuées 置于 Bonnes-Mares 南侧、相近坡位，指出表土很薄。Barthod 的经营部分为0.26公顷，进口商描述其藤龄超过70年；藤龄仅反映该资料所述时期和地块。",
+    "style": "[资料描述] 进口商对 Barthod 的 Les Fuées 强调深度与向上扬起的香气并存，力量较充足而保持细致。这是酒款定位，不能由同坡位推出它与 Bonnes-Mares 等质，也没有据此核定某个年份适饮期。",
+    "explore": "[判断] 可与同庄 Les Véroilles 做对照，关注香气的开放度、单宁与力量如何展开。比较价值在于同一家对不同坡位的表达，不在于寻找特级园的廉价替身。",
+    "sources": [["Rosenthal：Barthod Les Fuées", "https://www.rosenthalwinemerchant.com/growers/ghislaine-barthod-77/chambolle-musigny-er-cru-les-fuees-84322/"]],
+    "producers": [{"producer": "Ghislaine Barthod", "url": "https://www.rosenthalwinemerchant.com/growers/ghislaine-barthod-77/chambolle-musigny-er-cru-les-fuees-84322/", "type": "合作进口商单园资料"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Groseilles",
+    "location": "[资料描述] Sigaut 把其 Groseilles 地块置于坡下缓坡、靠近自家 Chatelots，土中有胶结石子和鲑红色黏土质石灰岩。英文页的面积单位有疑点，本条不转录该面积；土壤描述也只用于酒庄样本。",
+    "style": "[资料描述] Sigaut 2019页的单园品鉴提到起初较含蓄，随后有果香和烤奶油面包气息，口感兼顾圆润单宁、体量及清新感。页面还叙述2019炎热干燥下的采收选择，不能把全部年份文字当成地块固有属性。",
+    "explore": "[判断] 可关注酸爽感是否被充足果味包裹，与同庄 Chatelots 比较。Groseilles 的字面果实联想不构成它必然闻到醋栗的证据，品鉴应以具体瓶中表现为准。",
+    "sources": [["Sigaut Les Groseilles 2019 官方页面", "https://www.domaine-sigaut.com/en/wines/4/chambolle-musigny-1er-cru-les-groseilles"]],
+    "producers": [{"producer": "Anne et Hervé Sigaut", "url": "https://www.domaine-sigaut.com/en/wines/4/chambolle-musigny-1er-cru-les-groseilles", "type": "官方单园及2019年份资料，面积单位未采用"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Gruenchers",
+    "location": "[资料描述] Rosenthal 将 Barthod 的 Gruenchers 放在 Les Fuées 下方坡面，其经营面积0.19公顷。该页没有提供专属地质测量，因此不从相邻园推填土层厚度或母岩年代。",
+    "style": "[资料描述] 进口商把它列为 Barthod 系列中较丰厚、结构较明显的酒，描述黑果与樱桃相交，收尾带接近咸感的矿物感。这里的咸感是品鉴词，不表示已经检测到土壤盐分进入酒液。",
+    "explore": "[判断] 可与同庄 Fuées 或 Aux Combottes 比较体量和支撑感，不必预设所有 Chambolle 都轻柔易饮。对年轻酒，重点观察结构是否与果味匹配，而不是只追求花香强度。",
+    "sources": [["Rosenthal：Barthod Les Gruenchers", "https://www.rosenthalwinemerchant.com/growers/ghislaine-barthod-77/chambolle-musigny-er-cru-les-gruenchers-84323/"]],
+    "producers": [{"producer": "Ghislaine Barthod", "url": "https://www.rosenthalwinemerchant.com/growers/ghislaine-barthod-77/chambolle-musigny-er-cru-les-gruenchers-84323/", "type": "合作进口商单园风格资料"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Hauts Doix",
+    "location": "[资料描述] Drouhin 将 Hauts-Doix 放在 Les Charmes 与 Les Amoureuses 之间，说明地下为复杂石灰岩层，并将 Doix 解释为坡脚涌泉。此处引用的是酒庄地理及词源说明，不据此推定所有地块湿润或有同样供水条件。",
+    "style": "[资料描述] Drouhin 2009页的酒款描述列紫罗兰、黑樱桃、黑加仑，口感有丝滑单宁、酸度与柔润感的平衡；2009年份评语另强调成熟度。技术栏为随年份调整的工艺，不宜将其所有百分比倒推为2009实际记录。",
+    "explore": "[判断] 适合以 Drouhin 同年 Amoureuses 或另一 Hauts-Doix 生产商对照，关注果味浓度与新鲜感。不要因名字有 Hauts 就自行推断它一定在 Amoureuses 上坡。",
+    "sources": [["Drouhin Hauts-Doix 2009 官方页面", "https://www.drouhin.com/fr_FR/vin/chambolle-musigny-premier-cru-hauts-doix/2009"]],
+    "producers": [{"producer": "Joseph Drouhin", "url": "https://www.drouhin.com/fr_FR/vin/chambolle-musigny-premier-cru-hauts-doix/2009", "type": "官方单园及2009年份页面"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Lavrottes",
+    "location": "[资料描述] Olivier Bernstein 将 Lavrottes 定位在 Bonnes-Mares 下方、Chambolle 入口一带。Felettig 的合作资料另描述其0.38公顷部分以石灰岩为主，含硅质结核的石灰岩层；这是具体经营部分，不能替代全园地质图。",
+    "style": "[资料描述] Felettig 的资料描述这款酒口感有活力，带新鲜白胡椒、覆盆子和玫瑰气息。资料没有特定年份，因此不把这些香气写成某年实测结果；也不采用其他页面误植 Nuits-Saint-Georges 内容的风土段落。",
+    "explore": "[判断] 可从 Felettig 入手，与该庄 Carrières 比较辛香和酸度。Lavrottes 的独立装瓶资料比村庄概述更有用，但其风格仍需通过多个年份确认。",
+    "sources": [["Olivier Bernstein Chambolle 地块页", "https://www.olivierbernstein.com/fr/vignobles/chambolle-musigny"], ["Cru Parcellaire Felettig 技术册：Lavrottes", "https://static1.squarespace.com/static/65214f2740a0c55a6b92c249/t/66228536ae873c66d9e6f434/1713538361152/Domaine%2BFelettig%2B-%2BEnglish.pdf"]],
+    "producers": [{"producer": "Gilbert et Christine Felettig", "url": "https://static1.squarespace.com/static/65214f2740a0c55a6b92c249/t/66228536ae873c66d9e6f434/1713538361152/Domaine%2BFelettig%2B-%2BEnglish.pdf", "type": "商业合作技术册中的单园资料"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Noirots",
+    "location": "[资料描述] Rosenthal 将 Noirots 放在 Chambolle 北部、Baudes 与 Gruenchers 所在地带之间。Barthod 的0.15公顷过去进入村级混酿，自2017年起独立装瓶；这一变化是酒庄分装历史，不是园地在2017年才取得一级园资格。",
+    "style": "[资料描述] 进口商形容 Barthod 的 Noirots 辛香、深沉、结构坚实，年轻时较不立即讨喜。该判断是相对该庄其他酒款而言，没有证据把它扩写为全园所有生产商必然严厉。",
+    "explore": "[判断] 选择2017及之后明确单独装瓶的年份较便于建立认识，再与同庄 Beaux Bruns 比较结构与香气打开速度。旧村级混酿不能用作 Noirots 的纯地块样本。",
+    "sources": [["Rosenthal：Barthod Les Noirots", "https://www.rosenthalwinemerchant.com/growers/ghislaine-barthod-77/chambolle-musigny-er-cru-les-noirots-89573/"]],
+    "producers": [{"producer": "Ghislaine Barthod", "url": "https://www.rosenthalwinemerchant.com/growers/ghislaine-barthod-77/chambolle-musigny-er-cru-les-noirots-89573/", "type": "合作进口商，含2017起独立装瓶说明"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Plantes",
+    "location": "[资料描述] Cru Parcellaire 将 Felettig 的0.10公顷 Plantes 部分放在 Charmes 上方，记载1950年代初种植，2018年开始独立装瓶，此前进入一级园混酿。该描述只定位酒庄这一小块，不涵盖法定名称下全部图形。",
+    "style": "[资料描述] 合作资料记录该酒款曾全整串、使用400升新桶。Woodland Hills 转引 Neal Martin 对2023的品鉴则明确写50%整串，描述白胡椒、血橙和颗粒感质地；工艺随年份变化，不能将早期配方固定套用到2023。",
+    "explore": "[判断] 这是观察独立装瓶及整串比例变化的好例子。比较2018以来不同年份时，先确认配方与桶型，再讨论香料感是否来自地块；混酿的表现不能全部归给 Plantes。",
+    "sources": [["Cru Parcellaire：Felettig Les Plantes", "https://www.cru-parcellaire.com/domaine-felettig-chambolle-musigny-1er-cru-les-plantes"], ["Woodland Hills 转引2023 Vinous 品鉴", "https://whwc.com/felettig-chambolle-musigny-1er-cru-les-plantes-2023/"]],
+    "producers": [{"producer": "Gilbert et Christine Felettig", "url": "https://www.cru-parcellaire.com/domaine-felettig-chambolle-musigny-1er-cru-les-plantes", "type": "商业合作单园资料，配方需按年份核对"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Sentiers",
+    "location": "[资料描述] René Bouvier 将 Sentiers 放在 Bonnes-Mares 坡脚，说明其酒款葡萄来自0.25公顷、约45年藤龄的地块。这是原料来源资料，不证明酒庄拥有全园，也不因地图与 Morey Les Ruchots 的共享图形而视两者为同一地块。",
+    "style": "[资料描述] Bouvier 的官方单园说明记录50%整串，描述有力量、缎面般质感，并需要时间展开。这里可确认一个生产商样本，但页面未标年份，不能据此断言每个年份或其他生产商都采用半整串。",
+    "explore": "[判断] 可用这款酒观察结构感与柔滑触感是否同时存在。邻近 Bonnes-Mares 能帮助定位，却不能支持把风味或等级直接继承给 Sentiers；比较时应保留这一界线。",
+    "sources": [["René Bouvier Les Sentiers 官方单园页", "https://renebouvier.com/pages/cuvees.php?code=CMLS&lg=fr"]],
+    "producers": [{"producer": "René Bouvier", "url": "https://renebouvier.com/pages/cuvees.php?code=CMLS&lg=fr", "type": "官方原料地块及酒款说明"}]
+  },
+  {
+    "name": "Chambolle-Musigny premier cru Les Véroilles",
+    "location": "[资料描述] Rosenthal 说明 Véroilles 在 Bonnes-Mares 上方，大片区域仍是村级；Barthod 位于 Bonnes-Mares 西南角附近的0.37公顷部分于1987年升为一级园。这个历史说明不能扩展为所有 Véroilles 均在当年升级。",
+    "style": "[资料描述] 进口商将 Barthod 一级园 Véroilles 与同庄 Fuées 对比，认为前者更深沉、严肃，矿物感更紧。这是同庄酒款比较而非全园定律，也不适用于来源不同的村级 Véroilles。",
+    "explore": "[判断] 先看清酒标是否有 Premier Cru，再进行年份或生产商比较。与 Fuées 同年并排品尝尤其有用，可关注较高位置的样本是否表现为更收敛的结构，而不是直接假定高坡必然酸。",
+    "sources": [["Rosenthal：Barthod Les Veroilles 一级园", "https://www.rosenthalwinemerchant.com/growers/ghislaine-barthod-77/chambolle-musigny-er-cru-les-veroilles-84330/"]],
+    "producers": [{"producer": "Ghislaine Barthod", "url": "https://www.rosenthalwinemerchant.com/growers/ghislaine-barthod-77/chambolle-musigny-er-cru-les-veroilles-84330/", "type": "合作进口商，区分村级与一级园"}]
+  },
+  {
+    "name": "Clos de Vougeot ou Clos Vougeot",
+    "location": "[资料描述] Château de la Tour 的官方资料提供了围墙内不同原料来源的具体例子：酒庄经营约5.5公顷，Classique 来自多块分别酿造、陈年的葡萄，Vieilles Vignes 则来自围园核心一块1910年种植的老藤。这个差别说明 Clos de Vougeot 不能用一个生产商的一块土壤概括。",
+    "style": "[资料描述] 酒庄将 Classique 描述为较早可亲近，将 Vieilles Vignes 描述为更集中、有力量且保留细致感。Hommage à Jean Morin 首次于2010年推出，选择老藤特定果串、仅在合适年份生产；它不是整个法定园地通用的等级。",
+    "explore": "[判断] 同年比较该庄 Classique 与 Vieilles Vignes，可先认识原料选择的影响，再跨生产商比较。酒庄在围墙内酿造的事实与地块位置、藤龄是不同维度，不能单凭建筑位置推断品质。",
+    "sources": [["Château de la Tour 官方酒庄与酒款说明", "https://chateaudelatour.com/"]],
+    "producers": [{"producer": "Château de la Tour", "url": "https://chateaudelatour.com/", "type": "官方，区分多地块混合与老藤单块酒款"}]
+  },
+  {
+    "name": "Echezeaux",
+    "location": "[资料描述] Anne Gros 的 Échezeaux 来自 Les Loachausses 内0.76公顷，官网记载1988年种植、2007年租约结束后回到酒庄经营。其地块位于坡下，深褐色土壤含石块与化石；这些资料只能代表 Loachausses 中这一部分，不能推广至整个 Échezeaux。",
+    "style": "[资料描述] Anne Gros 描述这款酒圆润、细致，单宁成熟，带紫罗兰和胡椒气息，同时具有陈年潜力；官网记载30%新桶，未指定年份。因此这里是生产商的酒款定位，而不是某个年份的独立品鉴。",
+    "explore": "[判断] 探索时优先询问副地块名称，再比较生产商。用 Anne Gros 的 Loachausses 样本建立起点，比将 Échezeaux 与 Grands-Echezeaux 简化为同园高低档更准确。",
+    "sources": [["Anne Gros Échezeaux Les Loachausses 官方页", "https://www.anne-gros.com/products-category/echezeaux/"]],
+    "producers": [{"producer": "Anne Gros", "url": "https://www.anne-gros.com/products-category/echezeaux/", "type": "官方，原料明确来自 Les Loachausses"}]
+  },
+  {
+    "name": "Grands-Echezeaux",
+    "location": "[资料描述] Drouhin 将园地定位于 Flagey-Échezeaux、Clos de Vougeot 上方，两者隔墙。Mongeard-Mugneret 的技术页区分约9.14公顷全园与其约1.44公顷持有部分，描述富黏土的石灰岩土壤及石质冲积堆积；不能把该庄持有面积当成法定园面积。",
+    "style": "[资料描述] Mongeard-Mugneret 对其酒款的概括是年轻时有紫罗兰与樱桃，陈年后可出现胡椒、皮革和林地气息，酒体丰厚而有力量。其页面列出全新桶，并说明去梗依年份调整；这是该庄做法，不是产区统一配方。",
+    "explore": "[判断] 可以同庄、同年 Échezeaux 为参照观察密度和成熟速度，但两者是不同法定园，不能把 Grands 理解为普通 Échezeaux 的精选桶名称。",
+    "sources": [["Drouhin Grands-Echezeaux 2022 官方页：位置", "https://www.drouhin.com/en_US/wine/grands-echezeaux-grand-cru/2022"], ["Mongeard-Mugneret Grands-Echezeaux 技术页", "https://mongeard.com/fr/vin/grands-echezeaux-grand-cru/"]],
+    "producers": [{"producer": "Mongeard-Mugneret", "url": "https://mongeard.com/fr/vin/grands-echezeaux-grand-cru/", "type": "官方技术页，区分全园与自有地块"}, {"producer": "Joseph Drouhin", "url": "https://www.drouhin.com/en_US/wine/grands-echezeaux-grand-cru/2022", "type": "官方单园页面"}]
+  },
+  {
+    "name": "La Grande Rue",
+    "location": "[资料描述] Sotheby's 将 La Grande Rue 描述为约1.65公顷的狭长独占园，夹在 La Romanée、Romanée-Conti 与 La Tâche 所在地带之间。进口商 FMV 记载 Lamarche 家族1933年取得园地、1992年成为特级园；不能把升级年份误作葡萄园首次存在的年份。",
+    "style": "[资料描述] Hachette 对 Lamarche 2003年的评价强调酒体强劲、温暖，口感圆润、单宁柔滑，并记载8月30日采收。这是炎热年份的具体样本，不应把它改写成 La Grande Rue 每年都温暖饱满的固定性格。",
+    "explore": "[判断] 可从 Nicole Lamarche 明确年份的酒款入手，比较较热与较凉年份的质地。狭长位置及独占经营有助于理解园地，却不能证明其风味是两侧名园的算术平均。",
+    "sources": [["FMV：Domaine Lamarche 官方进口商资料", "https://www.fmv.co.uk/producer/domaine-lamarche"], ["Sotheby's：La Grande Rue 园地介绍", "https://wine.sothebys.com/collections/a-stunning-site-la-grande-rue"], ["Hachette：La Grande Rue，含2003品鉴", "https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/38/grande-rue-la"]],
+    "producers": [{"producer": "Nicole Lamarche / Domaine Lamarche", "url": "https://www.fmv.co.uk/producer/domaine-lamarche", "type": "合作进口商，历史年份须按原酒标识别"}]
+  },
+  {
+    "name": "La Romanée",
+    "location": "[资料描述] Comte Liger-Belair 官网列出 La Romanée 为0.8452公顷独占园，土壤红褐，西部为带硅质结核的 Prémeaux 石灰岩。官网对东部基岩保留推测措辞，因此不把整个园写成已经统一确认的一种岩层。",
+    "style": "[资料描述] Fine Wine Cellar 转引 Burghound 对2022年的品鉴：红醋栗、玫瑰、紫罗兰与茶香，酒体中等、质感精细，余味持久但年轻时偏收敛。这是商家转载的评论家样本，并非酒庄对所有年份的承诺。",
+    "explore": "[判断] 可以同庄 Aux Reignots 作位置相邻的对照，留意香气开放速度与单宁细度。La Romanée 与 Romanée-Conti 是不同名称，名称相似不构成同一地块或同一生产商的证据。",
+    "sources": [["Comte Liger-Belair 官方各园资料：La Romanée", "https://www.liger-belair.fr/nos-climats/"], ["Fine Wine Cellar：2022 La Romanée，转引 Burghound", "https://www.finewinecellar.co.uk/products/la-romanee-domaine-du-comte-liger-belair-2022"]],
+    "producers": [{"producer": "Domaine du Comte Liger-Belair", "url": "https://www.liger-belair.fr/nos-climats/", "type": "官方独占园资料；年份品鉴另引商家转载"}]
+  },
+  {
+    "name": "La Tâche",
+    "location": "[事实] La Tâche 的官方产区规范将其限定在 Vosne-Romanée，原产地名称获承认于1936年9月11日。[资料描述] Domaine de la Romanée-Conti 官网列出其面积为6.0620公顷。这里未取得足够具体的全园分区地质证据，因此不借用邻园土壤填充。",
+    "style": "[资料描述] DRC 用优雅与活力并存、单宁坚定来描述 La Tâche，页面也采用历史人物作文学比喻。这里只保留可理解的感官描述，不把比喻翻译为矿物、香气或陈年年限的事实；该段也不是特定年份的品鉴。",
+    "explore": "[判断] 理解这款酒可先关注强结构与细致感能否同时呈现，再用多个年份检验。名望、园地面积和独占经营都不能替代具体瓶况与成熟阶段的判断。",
+    "sources": [["DRC：La Tâche 官方介绍", "https://www.romanee-conti.fr/fr/9-grand-crus/5/la-tache"], ["Bourgogne Wines 收录 La Tâche 官方产区规范", "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/gallery_files/site/321/19990/20233.pdf"]],
+    "producers": [{"producer": "Domaine de la Romanée-Conti", "url": "https://www.romanee-conti.fr/fr/9-grand-crus/5/la-tache", "type": "官方单园说明，无指定年份的感官概括"}]
+  },
+  {
+    "name": "Vosne-Romanée premier cru Au-dessus des Malconsorts",
+    "location": "[资料描述] Remoriquet 官网将其定位在 Aux Malconsorts 上方、La Tâche 旁，描述细薄褐色钙质土、红黏土、白色鲕状石灰岩碎屑及粉红色 Prémeaux 基岩。这里依据酒庄地块说明，不能把这一组合当作整条山坡均一的土壤剖面。",
+    "style": "[资料描述] Hachette 对 Remoriquet 2022的评述记载约60公亩、40年藤龄的来源，描述成熟红果、力量感及柔滑单宁，余味细致而长。藤龄与面积对应该酒庄当时样本，不是法定园的永久参数。",
+    "explore": "[判断] 这是值得单独辨认的完整园名，不应省略 Au-dessus 后直接归入 Aux Malconsorts。可与同年 Aux Malconsorts 比较，但生产商与酿法不同会影响任何高低坡结论。",
+    "sources": [["Remoriquet Au-dessus des Malconsorts 官方页", "https://domaine-remoriquet.com/vosne-romanee-premier-cru-au-dessus-des-malconsorts/"], ["Hachette：Remoriquet 2022", "https://www.hachette-vins.com/guide-vins/les-vins/dom-remoriquet-au-dessus-des-malconsorts-2022-2025/202585485/2022"]],
+    "producers": [{"producer": "Domaine Remoriquet", "url": "https://domaine-remoriquet.com/vosne-romanee-premier-cru-au-dessus-des-malconsorts/", "type": "官方地块资料，年份风格另引 Hachette"}]
+  },
+  {
+    "name": "Vosne-Romanée premier cru Aux Malconsorts",
+    "location": "[资料描述] Dujac 的1.5678公顷位于村庄西南、朝东坡面，技术单列出254至278米海拔。其东部见含牡蛎化石的泥灰岩与圆形石灰石，中部有 Prémeaux 棱角石块，上部碎屑较多；这是酒庄所研究部分的坡内变化，不是全园每一处都一样。",
+    "style": "[资料描述] 合作进口商转载 Neal Martin 的2019 Dujac 品鉴，提到深色果实、鼠尾草与黑胡椒，口感柔韧、带颗粒感，梗带来的咸鲜气息当时尚需融合。这比笼统称为浓厚型 Vosne 更能说明一个具体年份的状态。",
+    "explore": "[判断] 同年 Dujac Beaux Monts 是较有控制条件的参照，可比较香气与整串融合程度。坡内地质差异值得注意，但不能直接把某种香气归因于牡蛎化石。",
+    "sources": [["Dujac Aux Malconsorts 官方技术单", "https://www.dujac.com/en/pdf/33-vosne-romanee-premier-cru-aux-malconsorts.pdf"], ["The Sorting Table 转载 Vinous：Dujac 2019", "https://www.thesortingtable.com/wp-content/uploads/2015/06/2019-Vintage-Review-Domaine-Dujac-Vinous-Neal-Martin-20-1222.pdf"]],
+    "producers": [{"producer": "Domaine Dujac", "url": "https://www.dujac.com/en/pdf/33-vosne-romanee-premier-cru-aux-malconsorts.pdf", "type": "官方地块技术单，2019品鉴由进口商转载"}]
+  },
+  {
+    "name": "Vosne-Romanée premier cru Aux Raignots",
+    "location": "[资料描述] Liger-Belair 官网同时说明 Reignots 与 Raignots 的名称写法，并将其地块放在 La Romanée 上方。所述0.7319公顷横跨坡面，土层约20至25厘米，含棱角状石灰石；这些厚度与面积只适用于官网介绍的经营部分。",
+    "style": "[资料描述] Liger-Belair 形容这款酒年轻时有还原性的燧石、火药气息，随陈年退去后更显深度与力量。这是该庄非指定年份的描述，不能当成所有生产商或所有瓶子必然出现的香气。",
+    "explore": "[判断] 开瓶后的通气变化比只记录第一鼻更有参考价值。燧石气味不证明石头成分直接进入酒中；与同庄 La Romanée 对照时，也应分别记录酒龄和醒酒条件。",
+    "sources": [["Comte Liger-Belair：Aux Reignots / Raignots 官方资料", "https://www.liger-belair.fr/nos-climats/"]],
+    "producers": [{"producer": "Domaine du Comte Liger-Belair", "url": "https://www.liger-belair.fr/nos-climats/", "type": "官方地块及酒款说明，名称保留数据库写法"}]
+  },
+  {
+    "name": "Vosne-Romanée premier cru Clos des Réas",
+    "location": "[资料描述] Michel Gros 的2016技术单记载 Clos des Réas 为2.12公顷独占园，家族1860年购入。园地呈三角形、邻村庄，位于 Réas 小谷上方微隆起处；酒庄描述其渐新世粉红色砾岩由石灰石块与泥灰质材料构成，而不是所有 Vosne 园地共有的剖面。",
+    "style": "[资料描述] 同一官方技术单转载 Sarah Marsh 对2016的品鉴，强调夏季水果、顺滑酒体、纤细单宁与新鲜感，余味延展。该年份样本呈现力量之外的流畅度，不能据此保证所有年份都适合即饮。",
+    "explore": "[判断] 独占园有利于追踪同一经营主体下的年份变化。应区分 Clos des Réas 一级园与名称近似的 Aux Réas 村级酒，避免在价格或风格比较时混为一项。",
+    "sources": [["Michel Gros Clos des Réas 2016 官方技术及品鉴单", "https://www.domaine-michel-gros.com/wp-content/uploads/2021/04/CR16r.pdf"]],
+    "producers": [{"producer": "Domaine Michel Gros", "url": "https://www.domaine-michel-gros.com/wp-content/uploads/2021/04/CR16r.pdf", "type": "官方独占园技术单，含2016评论家品鉴"}]
+  },
+  {
+    "name": "Vosne-Romanée premier cru En Orveaux",
+    "location": "[资料描述] Hachette 将 En Orveaux 放在 Flagey 一侧的山谷出口地带。Château de Marsannay 技术单描述其0.28公顷在中坡、朝东至东北，石灰质坡积碎石排水良好；不能将小块原料来源的朝向、面积套给全园。",
+    "style": "[资料描述] Château de Marsannay 的酒款说明提及成熟果香、香料与皮革，口感丰厚、单宁丝滑；技术单记录全去梗、先在新桶中12个月再合并陈放5个月。这是具体生产商的未注明年份配方，木桶影响需要与地块判断分开。",
+    "explore": "[判断] 对照其他生产商时先确认新桶比例，避免把桶带来的香料全部归给风土。酒标的 Vosne-Romanée Premier Cru 必须保留，不能因 Échezeaux 也出现 Orveaux 名称就判定来源相同。",
+    "sources": [["Château de Marsannay En Orveaux 官方技术单", "https://www.chateau-marsannay.com/wp-content/uploads/2022/06/Fiche-technique_Vosne-Romanee-Premier-Cru-en-Orveaux.pdf"], ["Hachette：Mongeard-Mugneret En Orveaux 2020", "https://www.hachette-vins.com/guide-vins/les-vins/dom-mongeard-mugneret-en-orveaux-2020-2024/202474902/"]],
+    "producers": [{"producer": "Château de Marsannay", "url": "https://www.chateau-marsannay.com/wp-content/uploads/2022/06/Fiche-technique_Vosne-Romanee-Premier-Cru-en-Orveaux.pdf", "type": "官方单园技术资料"}, {"producer": "Mongeard-Mugneret", "url": "https://www.hachette-vins.com/guide-vins/les-vins/dom-mongeard-mugneret-en-orveaux-2020-2024/202474902/", "type": "独立指南确认2020酒款"}]
+  },
+  {
+    "name": "Vosne-Romanée premier cru La Croix Rameau",
+    "location": "[资料描述] Banville 的 Jacques Cacheux 合作资料将 La Croix Rameau 描述为约0.60公顷的小园，靠近 Romanée-Saint-Vivant，并列 Cacheux 为当时三位经营者之一。这是资料发布时的格局，不证明今日所有权未变；本次没有核实足够细的官方土壤剖面。",
+    "style": "[资料描述] Bertrand Vuillemin 对 Nicole Lamarche 2017的酒款描述包括红果、摩卡、木质香料和均衡感。这是商家对特定酒款的介绍，证据强度低于酒庄技术单或可追溯的独立盲品，尤其不能将摩卡直接解释成园地矿物特征。",
+    "explore": "[判断] 小园适合追踪少数生产商样本，但应先确认年份及实际酿造主体。Lamarche 2017在这里是历史样本，不用来推断之后租约、所有权或新年份的经营者。",
+    "sources": [["Banville：Jacques Cacheux 合作资料", "https://www.banvillewine.com/pdf/en/producer/35-domaine-jacques-cacheux-fils.pdf"], ["Bertrand Vuillemin：Nicole Lamarche La Croix Rameau 2017", "https://www.bertrand-vuillemin.com/fr/bourgogne/444-nicole-lamarche-vosne-romanee-1er-cru-la-croix-rameau-2017.html"]],
+    "producers": [{"producer": "Domaine Jacques Cacheux et Fils", "url": "https://www.banvillewine.com/pdf/en/producer/35-domaine-jacques-cacheux-fils.pdf", "type": "合作进口商资料，持有信息有时点限制"}, {"producer": "Nicole Lamarche", "url": "https://www.bertrand-vuillemin.com/fr/bourgogne/444-nicole-lamarche-vosne-romanee-1er-cru-la-croix-rameau-2017.html", "type": "商家确认2017历史酒款，不代表当前经营权"}]
+  },
+  {
+    "name": "Vosne-Romanée premier cru Les Beaux Monts",
+    "location": "[资料描述] Dujac 技术单定位其0.7325公顷在村庄西北、Combe Brûlée 谷口附近，朝东至东南，海拔277至289米、坡度约10%。红褐色土壤中有带硅质结核的 Prémeaux 石灰岩；这些参数只描述该庄部分，而非法定园统一数值。",
+    "style": "[资料描述] 进口商转载 Neal Martin 对2019 Dujac 的品鉴：黑果、松露与伯爵茶，单宁细密，带白胡椒、丁香及清新张力。这是具体年份的感官样本，并不证明茶香或松露是所有 Beaux Monts 的标志。",
+    "explore": "[判断] 与同庄同年的 Aux Malconsorts 比较，可优先观察单宁颗粒与香气展开，而不是先按名气判优劣。谷口位置只能帮助提出通风、成熟度的问题，不能替代当年的气象与采收记录。",
+    "sources": [["Dujac Les Beaux Monts 官方技术单", "https://www.dujac.com/en/pdf/32-vosne-romanee-premier-cru-les-beaux-monts.pdf"], ["The Sorting Table 转载 Vinous：Dujac 2019", "https://www.thesortingtable.com/wp-content/uploads/2015/06/2019-Vintage-Review-Domaine-Dujac-Vinous-Neal-Martin-20-1222.pdf"]],
+    "producers": [{"producer": "Domaine Dujac", "url": "https://www.dujac.com/en/pdf/32-vosne-romanee-premier-cru-les-beaux-monts.pdf", "type": "官方地块技术单，年份品鉴由进口商转载"}]
+  },
+  {
+    "name": "Vosne-Romanée premier cru Les Gaudichots",
+    "location": "[资料描述] Rosenthal 介绍 Forey 的 Gaudichots 地块由家族经营数代，过去进入村级混酿，1983年开始独立装瓶；进口商也提及其与 La Tâche 的历史联系。这里不能将历史联系转换为今日相同法定边界，本次未取得足够细的官方土壤资料。",
+    "style": "[资料描述] K&L 转引 Burghound 对 Forey 2022的评价，指出花香、香料和适度木香，中等酒体有绒面质感，收尾坚定、略严肃而持久，年轻时不属于完全敞开的类型。该描述是评论家经商家转载的年份样本。",
+    "explore": "[判断] Forey 的独立装瓶历史让1983以后明确标园名的酒更适合研究。不要将一杯 Gaudichots 当作低价 La Tâche 的等价替身；先看其自身成熟过程与生产商处理。",
+    "sources": [["Rosenthal：Forey Les Gaudichots", "https://www.rosenthalwinemerchant.com/growers/domaine-forey-pere-fils-524/vosne-romanee-er-cru-les-gaudichots-24162/"], ["K&L：Forey Les Gaudichots 2022，转引 Burghound", "https://shop.klwines.com/products/details/1877244"]],
+    "producers": [{"producer": "Domaine Forey Père et Fils", "url": "https://www.rosenthalwinemerchant.com/growers/domaine-forey-pere-fils-524/vosne-romanee-er-cru-les-gaudichots-24162/", "type": "合作进口商，含独立装瓶历史"}]
+  },
+  {
+    "name": "Vosne-Romanée premier cru Les Petis Monts",
+    "location": "[资料描述] Drouhin 使用 Petits Monts 拼写，定位为 Vosne 较高处的坡地，土壤为含碎石的黏土与石灰质材料。[事实] 本条保留底图的 Les Petis Monts 拼写作为匹配键，不据此另造一个葡萄园；底图命名差异也不应被静默改写。",
+    "style": "[资料描述] Drouhin 2023页面上的通用酒款说明提及酸樱桃、细致香料与轻微麝香气息，口感丝滑、新鲜且延续较长。该段没有明确标作2023单园实测，因此不把网页年份自动附会到这段风格描述。",
+    "explore": "[判断] 查询酒标或生产商资料时使用 Petits Monts，回连地图时保留现有键。探索可侧重细致度与新鲜感，但不能由高坡位置直接推出每个年份都低酒精或高酸。",
+    "sources": [["Drouhin Vosne-Romanée Petits Monts 2023 官方页", "https://www.drouhin.com/fr_FR/vin/vosne-romanee-premier-cru-petits-monts/2023"]],
+    "producers": [{"producer": "Joseph Drouhin", "url": "https://www.drouhin.com/fr_FR/vin/vosne-romanee-premier-cru-petits-monts/2023", "type": "官方单园资料，通用风格与年份信息分开"}]
+  },
+  {
+    "name": "Vosne-Romanée premier cru Les Rouges",
+    "location": "[资料描述] Goedhuis 在 Jean Grivot 2021酒款页记录2022年12月访庄内容，转述 Mathilde Grivot 将这一来源描述为 Échezeaux 上方贫瘠、多石且耕作困难的地块。这里采用直接访谈的具体定位，没有借用 Échezeaux 内 Les Rouges du Bas 的资料补充土壤。",
+    "style": "[资料描述] 同页对2021 Jean Grivot 的品鉴描述覆盆子、泰莓，口感圆润柔和、质地似天鹅绒，单宁柔韧。这是商家现场品鉴与生产商访谈结合的年份样本，不是官网技术单。",
+    "explore": "[判断] 购买或检索时应确认 Vosne-Romanée Premier Cru、生产商和完整酒标，避免仅凭 Rouges 一词合并其他产区来源。可与同庄 Suchots 比较，但不要由贫瘠、多石直接推断其一定更瘦削。",
+    "sources": [["Goedhuis：Jean Grivot Les Rouges 2021，含2022访庄记录", "https://goedhuiswaddesdon.com/products/2021-vosne-romanee-1er-cru-les-rouges-jean-grivot-6x75cl"]],
+    "producers": [{"producer": "Domaine Jean Grivot", "url": "https://goedhuiswaddesdon.com/products/2021-vosne-romanee-1er-cru-les-rouges-jean-grivot-6x75cl", "type": "商家直接访庄及2021品鉴，非酒庄官网"}]
+  },
+  {
+    "name": "Vosne-Romanée premier cru Les Suchots",
+    "location": "[资料描述] Bourgogne-Info 对 Arnoux-Lachaux 的直接访谈将该庄 Suchots 定位在园地较高部分，并讨论 Hautes / Grands Suchots 的习惯称呼。较高位置与这些称呼描述的是其具体来源，不能将整个 Suchots 都写成同一高坡小块。",
+    "style": "[资料描述] Hachette 对 Robert Arnoux 2005的品鉴描述成熟红果、紫罗兰和巧克力，口感圆厚、单宁细致。现今 Arnoux-Lachaux 官网说明自2022年起全部以炻器替代橡木陈年，因此2005样本不能无条件代表现行酿造风格。",
+    "explore": "[判断] 适合同时追踪地块位置和酒庄酿造变迁。若比较旧 Robert Arnoux 与新 Arnoux-Lachaux，必须承认瓶龄、年份与容器同时变化，不能把所有差异都归给 Suchots 本身。",
+    "sources": [["Bourgogne-Info：Arnoux-Lachaux 直接访谈", "https://bourgogne-info.eu/html/domaine_arnoux-lachaux.html"], ["Arnoux-Lachaux 官网：2022起陈年容器变化", "https://www.arnoux-lachaux.com/"], ["Hachette：Robert Arnoux Les Suchots 2005", "https://www.hachette-vins.com/guide-vins/les-vins/domaine-robert-arnoux-les-suchots-2005-2009/20094024/"]],
+    "producers": [{"producer": "Domaine Arnoux-Lachaux / Robert Arnoux", "url": "https://www.arnoux-lachaux.com/", "type": "官方现行工艺；历史2005样本由 Hachette 确认"}]
+  },
+  {
+    "name": "Vougeot premier cru Clos de la Perrière",
+    "location": "[资料描述] Bertagna 官网列出 Clos de la Perrière 为其2公顷15公亩80平方米独占园，位于 Clos de Vougeot 与 Musigny 之间，土壤多石、排水良好。这个有明确经营主体的一级园不应因地图图形重叠或邻接而并入附近特级园。",
+    "style": "[资料描述] Bertagna 说明其为黑皮诺红酒，通常30%至50%整串，陈年16至18个月、约半数新桶；酒款描述有深色果实、松露、香料与烤杏仁，单宁丝滑。页面未指定年份，比例与香气都不能固定套用到每一瓶。",
+    "explore": "[判断] 从同庄连续年份入手，有利于认识独占经营下的变化。留意整串与新桶带来的香料、烘烤成分，再与 Vougeot 其他一级园比较，而不是把所有表现归结为邻近 Musigny。",
+    "sources": [["Bertagna Vougeot Clos de la Perrière 官方页", "https://www.domainebertagna.com/en/vougeot-clos-de-la-perriere-pc"]],
+    "producers": [{"producer": "Domaine Bertagna", "url": "https://www.domainebertagna.com/en/vougeot-clos-de-la-perriere-pc", "type": "官方独占园及酒款技术说明"}]
+  },
+  {
+    "name": "Vougeot premier cru Le Clos Blanc",
+    "location": "[资料描述] Vougeraie 将 Clos Blanc de Vougeot 定位在 Clos de Vougeot 北墙外、靠近城堡的朝东中坡，技术页列出3.0495公顷。酒庄称它也叫 La Vigne Blanche，土壤白且富石灰质；页面对深层黏土壤的解释含推测，不在这里改写为已证实剖面。",
+    "style": "[资料描述] Vougeraie 所列种植构成为约95%霞多丽、4%灰皮诺和1%白皮诺，因此不能简单写成纯霞多丽。其官方酒款描述强调丰厚、协调与长余味，不同批次最终合为一款；这属于未指定年份的生产商描述。",
+    "explore": "[判断] 这是本组认识白葡萄酒的独特入口，应与红色 Vougeot 一级园分开比较。探索时记录酒龄和桶香融合程度，也应区分法定地图键 Le Clos Blanc 与商品常用的 Clos Blanc de Vougeot 名称。",
+    "sources": [["Vougeraie：Vougeot Premier Cru 技术页", "https://www.domainedelavougeraie.com/fr/les-vins.r-693/vougeot-premier-cru.v-17084.html?id_millesime=35"], ["Vougeraie：Le Clos Blanc de Vougeot 官方园地页", "https://www.domainedelavougeraie.com/fr/le-domaine.r-691/notre-vignoble.r-717/le-clos-blanc-de-vougeot.f-1126.html"]],
+    "producers": [{"producer": "Domaine de la Vougeraie", "url": "https://www.domainedelavougeraie.com/fr/le-domaine.r-691/notre-vignoble.r-717/le-clos-blanc-de-vougeot.f-1126.html", "type": "官方独占园介绍，技术页另列混合品种构成"}]
+  },
+  {
+    "name": "Vougeot premier cru Les Crâs",
+    "location": "[资料描述] Mongeard-Mugneret 的技术页区分 Les Crâs 全园约3.7471公顷与自有31公亩67平方米，描述其来源约240米海拔、硬质石灰岩且黏土不多。面积与土壤信息应按其注明范围理解，不能把0.3167公顷误写为整个一级园。",
+    "style": "[资料描述] Mongeard-Mugneret 的酒款说明提及紫罗兰、红黑果，陈年后可有林地与松露气息，结构宽厚而单宁细致；技术页列出30%至40%新桶、去梗按年份调整。这里是生产商非指定年份的风格样本。",
+    "explore": "[判断] 与 Vougeot Les Petits Vougeots 同年并排品尝，可观察结构与圆润度，但要控制生产商差异。Crâs 在别村也出现，不应把 Chambolle 或其他村庄同名园的地质、评分接到这里。",
+    "sources": [["Mongeard-Mugneret Vougeot Les Crâs 官方技术页", "https://mongeard.com/fr/vin/vougeot-premier-cru-les-cras/"]],
+    "producers": [{"producer": "Mongeard-Mugneret", "url": "https://mongeard.com/fr/vin/vougeot-premier-cru-les-cras/", "type": "官方，区分全园面积与自有部分"}]
+  },
+  {
+    "name": "Vougeot premier cru Les Petits Vougeots",
+    "location": "[资料描述] Drouhin 将 Les Petits Vougeots 定位在 Clos de Vougeot 与 Chambolle 的 Les Amoureuses 之间，描述土层较深、多石而排水良好，并将名称与 Petite Vouge 水源联系起来。这是单园资料，不能仅凭邻接关系认定它属于 Chambolle 或特级园。",
+    "style": "[资料描述] Drouhin 的2021页面所载通用酒款说明提及红黑果与紫罗兰，口感圆润、丰厚而保留细致感，余味持久。页面另有年份概述，但不能把产区层面的2021新鲜度说明冒充这一园的独立品鉴记录。",
+    "explore": "[判断] 可以同庄 Chambolle Hauts-Doix 或其他 Vougeot 一级园作对照，关注触感与香气的差别。较深土层并不自动意味着稀释，也不能从邻近 Amoureuses 推导相同香气或价值。",
+    "sources": [["Drouhin Vougeot Les Petits Vougeots 2021 官方页", "https://www.drouhin.com/fr_FR/vin/vougeot-premier-cru-les-petits-vougeots/2021"]],
+    "producers": [{"producer": "Joseph Drouhin", "url": "https://www.drouhin.com/fr_FR/vin/vougeot-premier-cru-les-petits-vougeots/2021", "type": "官方单园页面，通用描述与年份概述分开"}]
+  }
+]

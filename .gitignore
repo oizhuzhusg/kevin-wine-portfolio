@@ -1,4 +1,22 @@
 data/kevin-wine.sqlite
 __pycache__/
 .DS_Store
-
+.env.carto.local
+.wrangler/
+.wine-backups/
+.dev.vars*
+node_modules/
+data/*.sqlite-*
+# Local tasting articles and personal price reports
+/tasting-posts/
+/data/price-reviews/
+# Numbered iCloud copies of project files
+* [2-9].js
+* [2-9].cjs
+* [2-9].py
+* [2-9].md
+* [2-9].json
+* [2-9].jsonc
+* [2-9].css
+* [2-9].html
+* [2-9].sql

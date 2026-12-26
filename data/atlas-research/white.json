@@ -1,0 +1,266 @@
+[
+  {
+    "name": "Bienvenues-Bâtard-Montrachet",
+    "location": "[资料描述] Vincent Girardin 将其葡萄来源置于 Puligny 境内、约240至250米的缓坡，朝东，棕色石灰质土较厚且黏土较多。这是该酒款来源的说明，尤其其中黏土比例不能当作全园每一点的化验结果。[事实] Bienvenues 是独立特级园名称，不是 Bâtard 的附加风格等级。",
+    "style": "[资料描述] Girardin 的官方酒款说明强调力量与持续性，随陈年出现黄油、烘焙面点、干果、香料和蜂蜜等气息；所列培养为细酒泥上18个月、新桶15%至20%。酒庄转载的 Jasper Morris 2024年份评论则强调丝滑质感、轻微还原与很长的收尾，是具体年份样本而非全园定律。",
+    "explore": "[判断] 可把它与同生产商、同年份的 Bâtard 对照，重点看质地与余味，不宜预先规定 Bienvenues 必然更轻。风土说明中的黏土含量，也不直接等于杯中必然油厚。",
+    "sources": [["Vincent Girardin 官方酒款", "https://www.vincentgirardin.com/fr_FR/vin/bienvenue-batard-montrachet-blanc"], ["酒庄转载 Jasper Morris 2024年份评论", "https://www.vincentgirardin.com/fr_FR/news/JasperMorris-2024"], ["BIVB 五个白葡萄酒特级园资料", "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/79294/79753.pdf"]],
+    "producers": [{"producer": "Vincent Girardin", "url": "https://www.vincentgirardin.com/fr_FR/vin/bienvenue-batard-montrachet-blanc", "type": "官方酒款及酒庄转载年份评论"}]
+  },
+  {
+    "name": "Bâtard-Montrachet",
+    "location": "[事实] Bâtard 横跨 Puligny 与 Chassagne，位于 Montrachet 下坡。[资料描述] Drouhin 描述这里坡度较缓，赭色土中混有石灰岩碎石；BIVB 指出靠坡脚部分土更厚、黏土更多。关于领主分地给子女的命名故事，酒庄明确以传说叙述，不能当作产权史。",
+    "style": "[资料描述] Drouhin 的2021酒款页面将一般酒款风格描述为结构宏大，带烤面包、杏仁、蜂蜜及较长余味；同时其2021白酒年份说明强调较前几年不那么丰腴。页面列示30%新桶、18至21个月培养，葡萄来自自有地块并结合合作种植者供应，不代表全园统一酿法。",
+    "explore": "[判断] 适合用来比较结构、浓度与清新感如何共存。优先做同酒庄跨年份比较，避免把较凉年份的收敛误认为不符合 Bâtard 身份，也不把历史传说用于推断酒质。",
+    "sources": [["Joseph Drouhin Bâtard 2021", "https://www.drouhin.com/fr_FR/vin/batard-montrachet-grand-cru/2021"], ["BIVB 地形与土壤", "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/79294/79753.pdf"]],
+    "producers": [{"producer": "Joseph Drouhin", "url": "https://www.drouhin.com/fr_FR/vin/batard-montrachet-grand-cru/2021", "type": "官方酒款，自有及合作供应葡萄"}]
+  },
+  {
+    "name": "Chevalier-Montrachet",
+    "location": "[事实] Chevalier 属于 Puligny。[资料描述] 产区规范把采收地块置于约260至300米的东至东南向坡面，主体为破碎石灰岩、浅薄而多石的土，上端有较富泥灰岩的部分；历代清石与挡土墙塑造了今天的坡面。不能把某个阶地的土深推广到整个特级园。",
+    "style": "[资料描述] Bouchard 的 La Cabotte 是其单独酿造的0.21公顷子地块，位于 Montrachet 延伸方向。酒庄描述花香、柑橘、杏与烘烤气息，口感兼具浓度、柔润和清新收尾；这里的碎裂底土与其他 Chevalier 部分不同，这款酒不是全园平均样本。",
+    "explore": "[判断] 可用普通 Chevalier 装瓶与明确标示 La Cabotte 的装瓶做对照，先分清子地块再谈风格。浅土、石多可以帮助理解种植环境，但不能据此保证每瓶都尖瘦或高酸。",
+    "sources": [["Chevalier 产区规范", "https://www.bourgogne-wines.com/our-wines-our-terroir/all-bourgogne-wines/gallery_files/site/321/19990/20209.pdf"], ["Bouchard La Cabotte 官方地块与品鉴", "https://bouchard-pereetfils.com/emblematique/chevalier-montrachet-la-cabotte"]],
+    "producers": [{"producer": "Bouchard Père & Fils", "url": "https://bouchard-pereetfils.com/emblematique/chevalier-montrachet-la-cabotte", "type": "La Cabotte 子地块单独装瓶，不代表全园"}]
+  },
+  {
+    "name": "Criots-Bâtard-Montrachet",
+    "location": "[事实] Criots 完全位于 Chassagne，并不跨越 Puligny。[资料描述] Drouhin 将它置于 Bâtard 下坡，缓坡上赭色土夹石灰岩碎石，并把 criot 的词源解释为多石地。词源解释不等于对所有地块土壤含石量的测定。",
+    "style": "[资料描述] Drouhin 2015页面描述白果、香草、杏仁、烤面包与悠长的蜜饯果味收尾，列示30%新桶及18至21个月培养。另一独立样本是 Hachette 对 Roger Belland 2022的评价：体量丰厚、果肉感充足，同时保有细致质地与清新的结尾；这只说明两款酒的表达。",
+    "explore": "[判断] 可从 Belland 的明确年份样本入手，观察浓厚与细腻是否同时成立；对照 Drouhin 时注意葡萄供应和培养差异。不要因为名字带 Bâtard 就把它当作后者的某个独占子园。",
+    "sources": [["Joseph Drouhin Criots 2015", "https://www.drouhin.com/fr_FR/vin/criots-batard-montrachet-grand-cru/2015"], ["Hachette：Roger Belland 2022", "https://www.hachette-vins.com/guide-vins/les-vins/dom-roger-belland-criots-2022-2025/202585638/"]],
+    "producers": [{"producer": "Joseph Drouhin", "url": "https://www.drouhin.com/fr_FR/vin/criots-batard-montrachet-grand-cru/2015", "type": "官方酒款，合作供应葡萄"}, {"producer": "Roger Belland", "url": "https://www.hachette-vins.com/guide-vins/les-vins/dom-roger-belland-criots-2022-2025/202585638/", "type": "独立酒评的2022年份样本"}]
+  },
+  {
+    "name": "Meursault premier cru Blagny",
+    "location": "[事实] 法规中的 Meursault 一级园 Blagny 可以涵盖多个列明地名，并非所有标 Blagny 的酒都来自同一小园。[资料描述] Vincent Girardin 明确指出其装瓶来自高处、接近 Puligny 边界的 La Pièce sous le Bois，土壤为泥灰岩与石灰岩；这个来源不可套到所有 Meursault-Blagny 装瓶。",
+    "style": "[资料描述] Girardin 的霞多丽样本在细酒泥上培养18个月，列示15%新桶、不搅桶；酒庄描述果香较强，伴香料及燧石般的品鉴印象。此处的燧石是感官描述，不是已经证明的岩石味直接进入酒中。",
+    "explore": "[判断] 这是适合练习辨识酒标层级的条目：先问清究竟来自哪个 Blagny 地块，再做生产商比较。不要把 Blagny 红酒的香气和单宁搬来解释这款白酒。",
+    "sources": [["Vincent Girardin Meursault Blagny", "https://www.vincentgirardin.com/fr_FR/vin/meursault-blagny-blanc"], ["历史法规的 climat 与 lieu-dit 对照表", "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000024927493/2024-08-24"]],
+    "producers": [{"producer": "Vincent Girardin", "url": "https://www.vincentgirardin.com/fr_FR/vin/meursault-blagny-blanc", "type": "官方确认来源为 La Pièce sous le Bois 的 Blagny 装瓶"}]
+  },
+  {
+    "name": "Meursault premier cru Charmes",
+    "location": "[资料描述] Château de Meursault 的技术表把其 Charmes 葡萄置于朝东的坡面起始位置，底土说明包括侏罗纪硬石灰岩与泥灰质石灰岩，经营面积3.5公顷。[事实] 该面积是酒庄经营部分，不是整个 Charmes；法规对照表还区分 Charmes Dessus 与 Dessous 两个来源地名。",
+    "style": "[资料描述] Château de Meursault 将其白酒描述为口感宽广而保有清新感，带黄油、白果与白花气息，并强调细腻与长度。这份未指定年份的技术表能说明酒庄目标风格，不能证明每一年的酒都一样丰厚。",
+    "explore": "[判断] 先用该酒庄样本认识体量与清新感的平衡，再与明确标示 Charmes-Dessus 的酒比较。不要在未查原料来源时，把两款酒的差异全部归因于上下坡。",
+    "sources": [["Château de Meursault Charmes 技术表", "https://www.chateau-meursault.com/wp-content/uploads/2022/05/Fiche-technique_Meursault-Premier-Cru-Charmes-1.pdf"], ["历史法规地名对照", "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000024927493/2024-08-24"]],
+    "producers": [{"producer": "Château de Meursault", "url": "https://www.chateau-meursault.com/wp-content/uploads/2022/05/Fiche-technique_Meursault-Premier-Cru-Charmes-1.pdf", "type": "官方单园白酒技术表"}]
+  },
+  {
+    "name": "Meursault premier cru Clos des Perrières",
+    "location": "[事实] Albert Grivault 官方技术表确认这是其独占围墙园，面积94.52公亩，位于 Perrières 内部。[资料描述] 技术表区分基岩露头与坡积物，并强调多石、黏土与粉砂及沙共同构成的土层；这些数据只适用于 Clos，不能推广到整个 Perrières。",
+    "style": "[资料描述] 酒庄技术表转载 Bettane 对1988年份的评价，核心是浓缩度与芳香品质，属于历史年份样本。酒庄一般采用约五分之一新桶，并强调长时间瓶陈发展能力；这不表示今天任何保存条件下的老瓶都仍处于最佳状态。",
+    "explore": "[判断] 最有针对性的比较是同庄同年的 Perrières 与 Clos des Perrières，观察香气展开、口感集中度和余味的差别。其正式等级仍是一级园，品质赞誉不能改写为法定特级园。",
+    "sources": [["Albert Grivault Clos des Perrières 官方技术表", "https://albert-grivault.fr/wp-content/uploads/2022/01/Meursault-1C-Clos-Perrieres-GB.pdf"]],
+    "producers": [{"producer": "Albert Grivault", "url": "https://albert-grivault.fr/wp-content/uploads/2022/01/Meursault-1C-Clos-Perrieres-GB.pdf", "type": "官方独占园资料及转载历史年份评论"}]
+  },
+  {
+    "name": "Meursault premier cru La Jeunellotte",
+    "location": "[事实] 法定名称保留 La Jeunellotte；BIVB 的 Chérisey 酒庄目录列出 Meursault 一级园 La Jeunelotte 白酒，Decanter 的 Charles Curtis MW 则明确写 La Jeunellotte 又称 Genelotte，名称联系并非由拼写相似推断。[资料描述] Chérisey 把 La Genelotte 放在 La Pièce sous le Bois 南缘，描述其种植部分黏土较多、土壤凉爽，藤龄不一；这些是酒庄资料，不是全法定边界的地籍测绘。",
+    "style": "[资料描述] Chérisey 官方将 La Genelotte 白酒描述为同时具有丰厚度和清晰、纯净的表达，并借 Charmes 与 Perrières 作比喻。这是生产商未指定年份的感官概括，不是与两园盲品后的客观排名；同名 Blagny 红酒另有红果和香料描述，不混入白酒介绍。",
+    "explore": "[判断] 现在可从明确标 Meursault-Blagny La Genelotte 的 Chérisey 白酒入手，观察丰润中段与收尾清晰度，再与同年其他高坡白酒比较。名称对应已有行业目录及明确别名报道支持，但酒庄所称 monopole 的逐地籍覆盖范围仍需产权材料，暂不把商业独占表述扩大为完整法定边界结论。",
+    "sources": [["2026 Meursault 规范名称与酒色", "https://info.agriculture.gouv.fr/boagri/document_administratif-f14f68d0-cb2a-49ca-9fa5-edd6b2828624/telechargement"], ["BIVB Chérisey 目录：La Jeunelotte 红白酒", "https://www.vins-bourgogne.fr/vignerons-savoir-faire/femmes-et-hommes-passionnes/comtesse-de-cherisey-martelet-laurette-puligny-montrachet-21190%2C2397%2C9211.html?args=Y29tcF9pZD0xNDA2JmFjdGlvbj12aWV3RmljaGUmaWQ9VklOQk9VMDAwMDIwMDc5MiZ8"], ["Decanter：明确记载 Jeunellotte 又称 Genelotte", "https://www.decanter.com/premium/meursault-regional-profile-33-wines-tasted-510989/"], ["Chérisey La Genelotte 官方地块与白酒说明", "https://www.domainecomtessedecherisey.com/fr/revelation.html"]],
+    "producers": [{"producer": "Comtesse de Chérisey", "url": "https://www.domainecomtessedecherisey.com/fr/revelation.html", "type": "La Genelotte 白酒；BIVB酒庄目录与Decanter明确别名交叉支持"}]
+  },
+  {
+    "name": "Meursault premier cru La Pièce sous le Bois",
+    "location": "[资料描述] Drouhin 将这处朝东南的地块置于 Blagny 林地下方、俯瞰 Perrières 与 Charmes 的位置，土中有露出的浅色石灰岩片。它与仅标 Meursault-Blagny 的酒可能有来源联系，但具体装瓶仍需逐家确认。",
+    "style": "[资料描述] Drouhin 2020酒款页的一般品鉴描述包括柑橘与白花，随发展出现烤杏仁和蜂蜜。Prosper Maufoux 的同园样本则强调黄果、热带果与香料、杏仁膏，口感兼有活力和柔润；两者是生产商表达，不构成全园固定香气清单。",
+    "explore": "[判断] 这处高坡园适合检验高处白酒是否仍能有充足果肉感，而不是预设它一定清瘦。购买老年份时还应确认酒色、生产商和保存经历，不将 Blagny 红酒与 Meursault 白酒混为一款。",
+    "sources": [["Drouhin 2020官方酒款", "https://www.drouhin.com/en_US/wine/meursault-premier-cru-la-piece-sous-le-bois/2020"], ["Prosper Maufoux 官方地块与品鉴", "https://prosper-maufoux.com/fr/nos-vins/meursault-1er-cru-la-piece-sous-le-bois.html"]],
+    "producers": [{"producer": "Joseph Drouhin", "url": "https://www.drouhin.com/en_US/wine/meursault-premier-cru-la-piece-sous-le-bois/2020", "type": "官方年份酒款页面"}, {"producer": "Prosper Maufoux", "url": "https://prosper-maufoux.com/fr/nos-vins/meursault-1er-cru-la-piece-sous-le-bois.html", "type": "官方单园资料"}]
+  },
+  {
+    "name": "Meursault premier cru Le Porusot",
+    "location": "[事实] 历史法规对照表把 Le Porusot 与 Porusot 分列，前者对应 Le Porusot 的部分地籍范围，不能仅靠近似名字合并。[资料描述] Olivier Leflaive 的 Le Porusot 2020页面讨论多石的 Poruzots 区域及上下部差异，但没有提供足以把所有描述精确分配到本法定范围的地籍坐标。",
+    "style": "[资料描述] Olivier Leflaive 的2020自有采收装瓶被描述为有结构，带榛子、白果和黄李，入口浓密，后段由张力支撑。技术页列15个月培养、25%新桶；这是该装瓶证据，不能用来证明它包含整个 Le Porusot，或将页面面积数字当作酒庄持有面积。",
+    "explore": "[判断] 以这个明确标 Le Porusot 的酒款为入口，追问具体来源再比较 Porusot 或 Poruzots 标签。品鉴时看中段密度与尾段清新是否平衡，地图上保留两个法定名称的区别。",
+    "sources": [["Olivier Leflaive Le Porusot Domaine 2020", "https://olivier-leflaive.com/vin/meursault-1er-cru-le-porusot-domaine-2020/"], ["历史法规两名称的分列", "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000024927493/2024-08-24"]],
+    "producers": [{"producer": "Olivier Leflaive", "url": "https://olivier-leflaive.com/vin/meursault-1er-cru-le-porusot-domaine-2020/", "type": "Le Porusot 酒标样本，细部地籍归属仍需核实"}]
+  },
+  {
+    "name": "Meursault premier cru Les Bouchères",
+    "location": "[资料描述] Morey Blanc 把 Bouchères 置于中坡的一处坡折，环境较受庇护，成熟相对较早。这里的坡形是比笼统村庄风格更有用的线索；其网页未给出全园逐层土壤剖面，故不补造土深或石灰比例。",
+    "style": "[资料描述] Morey Blanc 的官方品鉴强调香气充足、圆润，带香草、肉桂与热带水果方向，同时有矿物感的品鉴印象。网页列示自1996年起的酒款背景；它属于 Maison Morey Blanc，不能据此写成 Domaine Pierre Morey 对全园的所有权。",
+    "explore": "[判断] 可把它作为观察较早成熟地块如何保持收尾清晰的样本，并与同生产商的 Gouttes d'Or 比较。比起用最小或最优之类排名，明确酒庄来源与年份更能帮助形成判断。",
+    "sources": [["Morey Blanc Bouchères 官方资料", "https://www.morey-meursault.fr/vin/meursault-boucheres/"]],
+    "producers": [{"producer": "Morey Blanc", "url": "https://www.morey-meursault.fr/vin/meursault-boucheres/", "type": "Maison Morey Blanc 官方酒款，不作土地所有权证明"}]
+  },
+  {
+    "name": "Meursault premier cru Les Caillerets",
+    "location": "[资料描述] François Mikulski 的家族来源地块位于 Volnay Santenots 上方，地下为石灰岩碎石及开裂的片状基岩。这是其经营地块的地质说明，不代表同名园所有部分。[事实] 酒庄明确写100%黑皮诺，因此不能因 Meursault 名称自动把它写为霞多丽。",
+    "style": "[资料描述] Mikulski 官方网页转载的酒商品鉴以樱桃、花香、果核和活泼的尾段为线索，也记载柔软单宁与逐渐延伸的余味。酒庄列示约12个月桶陈后再入罐4至6个月；这些是红酒样本，不是本园白酒风格证明。",
+    "explore": "[判断] 先核对瓶中是红还是白，再谈与 Volnay 的比较。对红酒可关注花香、单宁细度与余味，不把地理相邻直接理解为同园、同等级风格或同一酒。",
+    "sources": [["François Mikulski Caillerets 官方地块及转载品鉴", "https://www.domainemikulski.fr/vins/meursault-1er-cru-caillerets/"]],
+    "producers": [{"producer": "François Mikulski", "url": "https://www.domainemikulski.fr/vins/meursault-1er-cru-caillerets/", "type": "官方黑皮诺红酒样本，品鉴为酒商署名"}]
+  },
+  {
+    "name": "Meursault premier cru Les Cras",
+    "location": "[事实] Les Cras 在 Meursault 的规范中可酿红或白，不能把村庄以白酒闻名当作地块酒色证据。[资料描述] Vincent Latour 的官方红酒技术表记录0.19公顷、黏土石灰质土及1967年种植；这些数字属于其经营地块，不是全园面积与统一藤龄。",
+    "style": "[资料描述] Vincent Latour 的黑皮诺样本被描述为新鲜红果和黑樱桃，口感丰润、天鹅绒般；所列培养为12个月橡木桶、20%新桶，之后入罐3至4个月。这是已核实的具体酒色与生产商样本，不能用其单宁或果香描述本园霞多丽。",
+    "explore": "[判断] 适合加入少量 Meursault 红酒的比较，观察较柔润的质地与果味。若目标是白酒，应另找明确白酒技术表，不把这条资料视为白酒已完成品鉴研究。",
+    "sources": [["Vincent Latour Les Cras 红酒技术表", "https://domaine-vincentlatour.com/media/images/appellation/rouges/meusault-les-cras-1er-cru/fiche-technique.pdf"], ["2026 Meursault 规范酒色表", "https://info.agriculture.gouv.fr/boagri/document_administratif-f14f68d0-cb2a-49ca-9fa5-edd6b2828624/telechargement"]],
+    "producers": [{"producer": "Vincent Latour", "url": "https://domaine-vincentlatour.com/media/images/appellation/rouges/meusault-les-cras-1er-cru/fiche-technique.pdf", "type": "官方黑皮诺红酒技术表"}]
+  },
+  {
+    "name": "Meursault premier cru Les Gouttes d'Or",
+    "location": "[资料描述] Vincent Bouzereau 将其 Goutte d'Or 葡萄置于朝南至东南的坡地，土壤为黏土石灰质，并说明最初来自家族地块。酒庄页面使用单数酒款拼写，本条仍保留地图法定名称 Les Gouttes d'Or；不从金滴字面推断土壤矿物或酒液颜色成因。",
+    "style": "[资料描述] 该酒庄形容香气细致，花香中伴木桶气息，口感宽广且果味充足，收尾细腻并有烘烤调性。其技术说明为原生酵母、酒泥上15至18个月培养及30%新桶；这些做法不代表全园统一风格。",
+    "explore": "[判断] 以 Vincent Bouzereau 样本为起点，观察花香与烘烤香是否融合，以及宽广中段之后能否保持细腻。不要由酒名或桶比例直接预测甜感和饮用高峰。",
+    "sources": [["Vincent Bouzereau Goutte d'Or 官方资料", "https://vincentbouzereau.com/vins/meursault-1er-cru-goutte-dor/"]],
+    "producers": [{"producer": "Vincent Bouzereau", "url": "https://vincentbouzereau.com/vins/meursault-1er-cru-goutte-dor/", "type": "官方地块与单园品鉴"}]
+  },
+  {
+    "name": "Meursault premier cru Les Plures",
+    "location": "[资料描述] Jacques Prieur 的2016 Meursault Les Santenots Blancs 技术表明确把原料地置于 Les Plures，位于 Meursault 北部靠 Volnay 一侧，朝东、低坡，土层较深，含易碎石灰岩、浅色泥灰岩与粉砂。这里只说明该酒庄的葡萄来源，不据酒名把 Plures 与 Santenots Blancs 的法定范围合并。",
+    "style": "[资料描述] 该2016霞多丽样本在桶中培养20个月，品鉴包括茴香、花香、烘烤与糖渍橙皮，口感柔润，带细致柠檬和香料，尾段有力量。它是有明确 Les Plures 来源说明的酒款例子，虽然瓶标采用 Santenots Blancs。",
+    "explore": "[判断] 此园的关键是核实原料地名，而不只搜索酒标标题。可从 Prieur 这份技术表建立样本，进一步询问不同年份是否持续取自同一地块，不能把该酒的口感推广至整个 Santenots 群。",
+    "sources": [["Jacques Prieur 2016技术表：明确注明 Les Plures 来源", "https://www.bourgogne-wines.com/theme_front/theme_front_16/javascript/vendor/vin-co/pdf/NEJCMF.pdf"]],
+    "producers": [{"producer": "Jacques Prieur", "url": "https://www.bourgogne-wines.com/theme_front/theme_front_16/javascript/vendor/vin-co/pdf/NEJCMF.pdf", "type": "Les Plures 原料，酒标 Santenots Blancs 的2016白酒"}]
+  },
+  {
+    "name": "Meursault premier cru Les Ravelles",
+    "location": "[资料描述] Chapelle de Blagny 把其 Ravelles 置于 Blagny 高处、接近 Puligny 的边界，泥灰质黏土石灰岩环境中黏土较多，地下紧邻泉水，土层保持凉爽。这是酒庄对其地块的观察，不据此推导全园永久不受干旱影响。",
+    "style": "[资料描述] 酒庄技术表确认霞多丽，在桶中完成两次发酵，培养12个月后再入不锈钢罐4至6个月，新桶不超过30%；其描述强调细腻、优雅与长度。官网另提果香和金合欢花方向，属于本庄样本。",
+    "explore": "[判断] 可与同庄 La Pièce sous le Bois 对照，关注口感精细度和清新收尾。这里最值得探究的是水分条件与种植年份如何共同影响成熟，而不是把高海拔直接等同于高酸。",
+    "sources": [["Chapelle de Blagny Ravelles 官方技术表", "https://www.chapelledeblagny.vin/pdf/meursault-1er-cru-les-ravelles-fr.pdf"], ["酒庄官方品鉴", "https://www.chapelledeblagny.vin/en/our-wines.html"]],
+    "producers": [{"producer": "Chapelle de Blagny", "url": "https://www.chapelledeblagny.vin/pdf/meursault-1er-cru-les-ravelles-fr.pdf", "type": "官方单园白酒技术表"}]
+  },
+  {
+    "name": "Meursault premier cru Les Santenots Blancs",
+    "location": "[事实] 规范单列 Les Santenots Blancs 白酒名称，历史法规对照的是同名 lieu-dit 的部分范围。[资料描述] Rosenthal 的 Bitouzet-Prieur 2023页面明确将葡萄来源指向坡度较陡的 Santenots-Blanc：约0.2公顷霞多丽，1970年代初种植，巴通阶石灰岩伴棕色碎石坡积物。面积、藤龄与土壤描述属于该庄地块，不是全园统一数值。",
+    "style": "[资料描述] Rosenthal 的2023酒款页面描述 Bitouzet-Prieur Santenots 宽广、有力量，丰润酒体中保有鲜明的矿物感与活力，列示16个月培养、约四分之一新桶。这里的感官与培养说明来自进口商酒款资料，不宜把矿物感直接解释成某种石灰岩成分的味道。",
+    "explore": "[判断] 可用来源明确的 Bitouzet-Prieur 样本观察体量与活力的结合，再比较其他 Santenots 白酒。尤其别把 Jacques Prieur 2016标签直接等同本园来源：其技术表实际写 Les Plures，因此两款应按葡萄来源分别记录。",
+    "sources": [["2026 Meursault 规范酒色与名称", "https://info.agriculture.gouv.fr/boagri/document_administratif-f14f68d0-cb2a-49ca-9fa5-edd6b2828624/telechargement"], ["历史法规地籍对照", "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000024927493/2024-08-24"], ["Rosenthal：Bitouzet-Prieur 2023，明确 Santenots-Blanc 来源", "https://rwmselections.com/products/domaine-bitouzet-prieur-meursault-1er-cru-santenots-2023"], ["Jacques Prieur 2016：实际来源为 Les Plures", "https://www.bourgogne-wines.com/theme_front/theme_front_16/javascript/vendor/vin-co/pdf/NEJCMF.pdf"]],
+    "producers": [{"producer": "Bitouzet-Prieur", "url": "https://rwmselections.com/products/domaine-bitouzet-prieur-meursault-1er-cru-santenots-2023", "type": "进口商2023酒款资料，明确来源 Santenots-Blanc"}]
+  },
+  {
+    "name": "Meursault premier cru Les Santenots du Milieu",
+    "location": "[事实] INAO 明确列有 Meursault premier cru Les Santenots du Milieu blanc，不能因为市场上更常见 Volnay 红酒而删掉这个白酒名称。[资料描述] 种植者 Patrick Essa 对 Santenots du Milieu 的地理说明为朝东、较浅红黏土覆在硬石灰岩上；这是一位种植者对该地块的描述，不是逐地籍土壤检验。",
+    "style": "[资料描述] 可核实的同地名样本是 Mikulski 的 Volnay 红酒：官方确认100%黑皮诺，描述樱桃、淡烟熏、黑莓和胡椒，口中保持清新；其家族两块葡萄地分别种于1947及1976年。这能展示本地块实际种植与装瓶的一面，但不能转换成霞多丽白酒风格。[事实] 本轮仍未查到明确来自 Milieu 的独立白酒年份品鉴，INAO 的全村白酒描述不作替代。",
+    "explore": "[判断] 将地理名称、葡萄品种和申报产区分开理解，是探索本园的关键。可从 Mikulski 的红酒实物认识 Milieu，再向生产商核实是否另有霞多丽地块及白酒装瓶；不能把邻近 Santenots Blancs 或 Les Plures 的白酒归到这里。",
+    "sources": [["INAO Les Santenots du Milieu blanc", "https://www.inao.gouv.fr/en/node/39437"], ["种植者 Patrick Essa 对 Milieu 的地理观察", "https://www.degustateurs.pro/article-climat-santenots-du-milieu-a-meursault-appellation-volnay-santenots-116418339.html"], ["Mikulski 同地名 Volnay 红酒，仅作酒色区分", "https://www.domainemikulski.fr/en/wines/volnay-1er-cru-santenots-milieu/"]],
+    "producers": [{"producer": "François Mikulski", "url": "https://www.domainemikulski.fr/en/wines/volnay-1er-cru-santenots-milieu/", "type": "Volnay 红酒参照，不是本名称白酒已核实样本"}]
+  },
+  {
+    "name": "Meursault premier cru Porusot",
+    "location": "[事实] 历史法规中 Porusot 对应 Le Porusot Dessus 的部分范围及 Les Porusots Dessous，与单列 Le Porusot 有别。[资料描述] Drouhin 将其 Porusot 来源置于村庄西南、产区南部，朝东南，黏土石灰质土覆于岩带上；这并未提供足以确认每条葡萄行的地籍坐标。",
+    "style": "[资料描述] Drouhin 2017酒款页描述杏仁、细香料、柑橘及烤榛子，入口饱满、余味持续；该页列20%至25%新桶、16至18个月培养，原料购自合作种植者。年份段落关于圆润与花香的说明属于2017白酒背景，不是整个 Porusot 的永久标准。",
+    "explore": "[判断] 可将该明确标 Porusot 的装瓶与标 Le Porusot 的酒并列记录，但先追溯具体来源。不要因拼写有 Poruzot、Porusot、Porusots 多种形式，就自动把所有持有人面积相加。",
+    "sources": [["Drouhin Porusot 2017", "https://www.drouhin.com/fr_FR/vin/meursault-premier-cru-porusot/2017"], ["历史法规对照", "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000024927493/2024-08-24"]],
+    "producers": [{"producer": "Joseph Drouhin", "url": "https://www.drouhin.com/fr_FR/vin/meursault-premier-cru-porusot/2017", "type": "官方 Porusot 酒标样本，合作供应葡萄"}]
+  },
+  {
+    "name": "Meursault premier cru Sous Blagny",
+    "location": "[事实] Sous Blagny 是 Meursault 的白酒一级园名称，历史法规也允许在 Blagny 汇总名称下使用。[资料描述] Chapelle de Blagny 在合作商刊登的庄主介绍中列出经营本地块；Maison Fang 则在 Vinosophy 目录中有独立 Sous Blagny 装瓶，瑞士 Carte des Vins 目录进一步确认2022年份。两种经营及装瓶证据不能互相替代，尚未取得 Maison Fang 来源部分的地籍坐标与土层资料。",
+    "style": "[资料描述] Maison Fang 2022有一则可追溯的社区品鉴：Vivino 署名 ThomasW 于2024年12月3日记录青苹果、柠檬、芝麻般香气，中等酒体，油润质感与较高酸感并存，尾段带咸感和柚类苦味。这是一位饮者的单瓶印象，不是酒庄技术表或专业共识，也不采用其未经核实的产量和陈年预测。",
+    "explore": "[判断] 可从 Maison Fang 明确标园名的白酒开始，观察通气后果香、油润感和尾段苦味怎样变化，后续再补专业或酒庄品鉴。若选 Chapelle 的 Meursault-Blagny，应先确认年份组成；不借旁边 Ravelles 的泉水或 La Pièce sous le Bois 的藤龄来填本园空白。",
+    "sources": [["历史法规 Sous Blagny 对照", "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000024927493/2024-08-24"], ["合作商刊登 Chapelle 庄主经营地块说明", "https://www.interroirsveritas.com/domaines-partenaires/bourgogne/domaine-chapelle-de-blagny.html"], ["Vinosophy：Maison Fang 酒款目录", "https://www.vinosophy.hk/wines-maisonfang"], ["Carte des Vins 2025目录：Maison Fang Sous Blagny 2022", "https://cartedesvins.ch/upload/contenu/catalogue-public-juillet-2025.pdf"], ["Vivino ThomasW：2022年份个人品鉴，非专业共识", "https://www.vivino.com/FR/en/maison-fang-meursault-premier-cru-sous-blagny/w/13009088"]],
+    "producers": [{"producer": "Maison Fang", "url": "https://www.vinosophy.hk/wines-maisonfang", "type": "酒商目录确认独立 Sous Blagny 装瓶；感官证据为署名社区记录"}, {"producer": "Chapelle de Blagny", "url": "https://www.interroirsveritas.com/domaines-partenaires/bourgogne/domaine-chapelle-de-blagny.html", "type": "合作商刊登经营地块说明，不证明其独立 Sous Blagny 装瓶"}]
+  },
+  {
+    "name": "Meursault premier cru Sous le Dos d'Ane",
+    "location": "[资料描述] Domaine Leflaive 将此园置于 Puligny 与 Meursault 之间道路附近的较高坡面。其2022技术表记载经营1.18公顷、黏土石灰质土、1995及2004年种植。这些面积和种植年属于 Leflaive 部分，不能用作整个地块的统一藤龄。",
+    "style": "[资料描述] Olivier Leflaive 的2022自有采收样本有干果、榛子与橙子方向，官方强调活力与长度；培养18个月，其中6个月在不锈钢罐，新桶25%。作为另一生产商样本，Domaine Leflaive 2022技术表列12个月酒泥桶陈、再入罐10个月。两家的培养方式应分别记录，不因共享 Leflaive 姓氏而混用。",
+    "explore": "[判断] 可用两家2022白酒对照香气展开、质地和收尾，检验不同来源及培养带来的差别，而不是只用高坡等于清瘦的模板。购买时辨别 Meursault 白酒与 Blagny 红酒，后者的黑皮诺品鉴不能替代本条白酒。",
+    "sources": [["Domaine Leflaive 2022官方技术表", "https://www.leflaive.fr/en_US/winepdf/meursault-sous-le-dos-d-039-ane/2022"], ["Leflaive 官方位置说明", "https://www.leflaive.fr/fr_FR/l-empreinte-des-grands-crus"], ["Olivier Leflaive 2022官方地块、培养与品鉴", "https://olivier-leflaive.com/en//pdf/?lang=en&post=4332"], ["Chapelle de Blagny 红白酒区分", "https://www.chapelledeblagny.vin/en/our-wines.html"]],
+    "producers": [{"producer": "Domaine Leflaive", "url": "https://www.leflaive.fr/en_US/winepdf/meursault-sous-le-dos-d-039-ane/2022", "type": "2022白酒地块与酿造技术表"}, {"producer": "Olivier Leflaive", "url": "https://olivier-leflaive.com/en//pdf/?lang=en&post=4332", "type": "2022自有采收白酒官方品鉴及技术表"}]
+  },
+  {
+    "name": "Montrachet",
+    "location": "[事实] Montrachet 横跨 Puligny 和 Chassagne。[资料描述] Bouchard 记载1838年购入89公亩，所述地块较其 Chevalier 土更深、黏土更多、颜色更暗；这是一组酒庄地块的相对比较，不是整个 Montrachet 每一处都有相同土深。BIVB 的区域说明则指出硬石灰岩中穿过带红色的泥灰岩。",
+    "style": "[资料描述] Bouchard 的官方样本强调力量、柔润与细腻的结合，复杂香气伴烘烤调性；所列培养按年份16至20个月、新桶25%至30%，最后阶段使用大木桶。这些是酒庄酒款资料，不能以特级园声望保证任何年份、任何瓶况都完美。",
+    "explore": "[判断] 探索重点应是口感浓度能否与细节、长度同时存在，而不只是寻找最浓或最贵。可对照同庄 Chevalier，但应记录具体装瓶、年份和瓶况，避免把生产商地块差异归纳成绝对的等级排序。",
+    "sources": [["Bouchard Montrachet 官方资料", "https://bouchard-pereetfils.com/fr/iconic/montrachet"], ["BIVB Montrachet 系列地理资料", "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/79294/79753.pdf"]],
+    "producers": [{"producer": "Bouchard Père & Fils", "url": "https://bouchard-pereetfils.com/fr/iconic/montrachet", "type": "官方自有地块与酒款资料"}]
+  },
+  {
+    "name": "Puligny-Montrachet premier cru Champ Canet",
+    "location": "[资料描述] Drouhin 将 Champ Canet 置于 Puligny 北端、与 Meursault 相邻，位于 Chalumaux 下方，石灰质土中混有赭色土和大量碎石。酒庄把名称关联到旧时名为 Canet 的持有人，这是其历史解释，不等于今天的产权清单。",
+    "style": "[资料描述] Drouhin 2014页面描述白花、新鲜杏仁与桃，随发展出现榛子和蜜饯果方向，口感有适度丰润感；年份说明强调张力。技术段落列示20%至25%新桶、16至18个月培养，葡萄和葡萄汁由合作种植者供应。",
+    "explore": "[判断] 与同庄 Chalumaux 比较可观察上下坡样本，但应选同一年，不能把2014与2022的差异都解释成坡位。先看果味与酸度平衡，再讨论所谓村界风格。",
+    "sources": [["Drouhin Champ Canet 2014 官方资料", "https://www.drouhin.com/fr_FR/vin/puligny-montrachet-premier-cru-champ-canet/2014"]],
+    "producers": [{"producer": "Joseph Drouhin", "url": "https://www.drouhin.com/fr_FR/vin/puligny-montrachet-premier-cru-champ-canet/2014", "type": "官方年份酒款及地块说明"}]
+  },
+  {
+    "name": "Puligny-Montrachet premier cru Clos de la Mouchère",
+    "location": "[事实] Henri Boillot 的2021技术表确认 Clos de la Mouchère 是其独占园，位于 Les Perrières 内，土壤为黏土石灰质。资料把面积约写为4公顷。[资料描述] 这里的独占关系只适用于 Clos，不应延伸成整个 Puligny Perrières 均属 Boillot。",
+    "style": "[资料描述] Boillot 的2021样本有轻微还原、白花、金合欢、忍冬与梨，酒庄强调活力、纯净和略带咸感的收尾。技术表列25%新桶、使用350升桶，其余为用过一年的桶；这些是该年份装瓶的培养与品鉴，不是所有年份固定方案。",
+    "explore": "[判断] 可与另一生产商的 Puligny Perrières 同年比较，但需把独占地块与酒庄酿法同时纳入解释。注意轻微还原在开瓶后的变化，不把最初香气封闭直接判为地块品质不足。",
+    "sources": [["Henri Boillot Clos de la Mouchère 2021技术表", "https://www.henri-boillot.com/pdf.php?locale=en&vintage=2021&wine_id=puligny-montrachet-clos-de-la-mouchere"]],
+    "producers": [{"producer": "Henri Boillot", "url": "https://www.henri-boillot.com/pdf.php?locale=en&vintage=2021&wine_id=puligny-montrachet-clos-de-la-mouchere", "type": "独占园2021官方技术表"}]
+  },
+  {
+    "name": "Puligny-Montrachet premier cru Hameau de Blagny",
+    "location": "[资料描述] Chapelle de Blagny 的技术表说明其三块葡萄地位于酒窖下方，土为黏土石灰质泥灰岩。Chérisey 则描述其经营部分朝南、位于 La Truffière 上方，土浅且基岩露出。[事实] 两家的土层描述不能强行统一成整个 Hameau 均深土或均浅土。",
+    "style": "[资料描述] Chapelle de Blagny 的白酒技术表强调入口有力量与宽度、发展为柔滑质地、余味持续，培养12个月桶陈再入罐4至6个月，新桶不超过30%。这提示高处地块并不排斥丰润的生产商表达，但不能直接推断其酸度数值。",
+    "explore": "[判断] 可比较两家明确的 Hameau 装瓶，记录不同地块位置与酿造方法；不把酒庄所在地在 Blagny 当成所有酒都来自本 climat 的证明。红色 Blagny 与此 Puligny 白酒仍须区分。",
+    "sources": [["Chapelle de Blagny Hameau 技术表", "https://www.chapelledeblagny.vin/pdf/puligny-montrachet-1er-cru-hameau-de-blagny-fr.pdf"], ["Chérisey 各自有地块说明", "https://www.domainecomtessedecherisey.com/fr/revelation.html"]],
+    "producers": [{"producer": "Chapelle de Blagny", "url": "https://www.chapelledeblagny.vin/pdf/puligny-montrachet-1er-cru-hameau-de-blagny-fr.pdf", "type": "官方白酒单园技术表"}, {"producer": "Comtesse de Chérisey", "url": "https://www.domainecomtessedecherisey.com/fr/revelation.html", "type": "官方自有地块描述"}]
+  },
+  {
+    "name": "Puligny-Montrachet premier cru La Garenne",
+    "location": "[资料描述] Albert Bichot 将 La Garenne 置于 Champ Gain 上方的高坡，土为多石的黏土石灰质。其关于旧时围起的狩猎林地的词源说明，是名称背景，不应用于推断今天仍有围墙或独占关系；本园也不能与 Clos de la Garenne 混同。",
+    "style": "[资料描述] Bichot 的样本有山楂花、杏仁及杏方向，随发展出现蜜饯果，口感宽广、圆润而有结构，余味保留清新感；酒庄列细酒泥桶陈14至16个月、30%至35%新桶。这不是简单的高坡等于轻薄。",
+    "explore": "[判断] 可与同年 Hameau de Blagny 或 Champ Gain 比较高坡白酒的体量、香气开放程度与尾段。先确认标签没有 Clos，再讨论园名，避免把相似地名的历史和所有权混写。",
+    "sources": [["Albert Bichot La Garenne 官方酒款", "https://www.albert-bichot.com/fr/puligny-montrachet-1er-cru-la-garenne_189"]],
+    "producers": [{"producer": "Albert Bichot", "url": "https://www.albert-bichot.com/fr/puligny-montrachet-1er-cru-la-garenne_189", "type": "官方地块、培养及品鉴"}]
+  },
+  {
+    "name": "Puligny-Montrachet premier cru La Truffière",
+    "location": "[资料描述] Bruno Colin 在 RVF 的2019酒款报道中说明，其葡萄地接近山坡高处、位于 Blagny 小村下方；酒庄把名称关联到过去适合勃艮第松露生长的环境。这是酒庄对地名历史的解释，不代表今天每块地仍产松露或酒中必然有松露香。",
+    "style": "[资料描述] RVF 对 Bruno Colin 2019的独立品鉴指出初期有还原感，果味成熟而带酸爽感，余味集中、线条清楚；报道同时刊登酒庄认为该年份丰厚、有力量而优雅的描述。两类评价分别保留出处，不把评论变成土壤化学结论。",
+    "explore": "[判断] 可从2019这个明确年份样本入手，关注通气后还原感与果味的变化。不要依据 La Truffière 的名称就期待松露味，也不把名称含 Truffière 的酒庄等同于拥有本园。",
+    "sources": [["RVF：Bruno Colin La Truffière 2019，含庄主地块说明", "https://www.larvf.com/puligny-montrachet-premier-cru-la-truffiere-du-domaine-bruno-colin,4773849.asp"]],
+    "producers": [{"producer": "Bruno Colin", "url": "https://www.larvf.com/puligny-montrachet-premier-cru-la-truffiere-du-domaine-bruno-colin,4773849.asp", "type": "独立2019酒评及引述酒庄地块说明"}]
+  },
+  {
+    "name": "Puligny-Montrachet premier cru Le Cailleret",
+    "location": "[资料描述] Boyer-Martenot 的官方资料把其葡萄地置于 Puligny 特级园旁，土为红色黏土与细碎石灰岩。名称与碎石的关联是酒庄解释；不能把 Puligny 的 Le Cailleret 与 Meursault 或 Chassagne 的同根园名当作同一地块。",
+    "style": "[资料描述] Boyer-Martenot 描述白果、摩卡般烘烤香、丝滑而清新的口感。de Montille 官网转载 Neal Martin 对2023年份的品鉴则提轻微还原、细酸度、香料和尾段热带果味；两者提供不同生产商样本，而不是紧邻特级园就必有某种口感的证明。",
+    "explore": "[判断] 适合与邻近特级园进行盲品式结构比较，重点在中段内容、细节与余味，不预设它必须输或赢。对还原、木桶与成熟果香应分别记录，避免全部称作矿物感。",
+    "sources": [["Boyer-Martenot Le Cailleret 官方资料", "https://www.boyer-martenot.com/content/puligny-montrachet-1er-cru-le-cailleret"], ["de Montille 官方页面转载2023品鉴", "https://www.demontille.com/fr_FR/wine/puligny-montrachet-1er-cru-les-caillerets"]],
+    "producers": [{"producer": "Yves Boyer-Martenot", "url": "https://www.boyer-martenot.com/content/puligny-montrachet-1er-cru-le-cailleret", "type": "官方单园资料"}, {"producer": "de Montille", "url": "https://www.demontille.com/fr_FR/wine/puligny-montrachet-1er-cru-les-caillerets", "type": "官网转载2023年份酒评"}]
+  },
+  {
+    "name": "Puligny-Montrachet premier cru Les Chalumaux",
+    "location": "[资料描述] Drouhin 将 Chalumaux 置于 Champ Canet 上坡、Puligny 北端的 Meursault 边界附近，土中有赭色土与石灰岩碎石。Chérisey 对其自有部分另说明含铁的黏土石灰质土与较早成熟；后一描述只属于该庄来源，不能推广为全园必早熟。",
+    "style": "[资料描述] Drouhin 2022酒款页的一般品鉴写白花、杏仁与桃，口感结构清楚而不过分油厚；该年份背景偏成熟圆润。Chérisey 自家样本则强调较丰厚、热带果、榛子与蜂蜜方向，显示不应把这个高坡园统一写成纤瘦冷峻。",
+    "explore": "[判断] 用同年 Champ Canet 与 Chalumaux 对照时，先确认生产商葡萄来源和培养方式。可观察果味重量与尾段张力，但不要凭上下坡位置就预先宣布后者酸度更高。",
+    "sources": [["Drouhin Chalumaux 2022", "https://www.drouhin.com/fr_FR/vin/puligny-montrachet-premier-cru-chalumaux/2022"], ["Chérisey 自有 Chalumaux 描述", "https://www.domainecomtessedecherisey.com/fr/revelation.html"]],
+    "producers": [{"producer": "Joseph Drouhin", "url": "https://www.drouhin.com/fr_FR/vin/puligny-montrachet-premier-cru-chalumaux/2022", "type": "官方年份页面"}, {"producer": "Comtesse de Chérisey", "url": "https://www.domainecomtessedecherisey.com/fr/revelation.html", "type": "自有地块与酒款描述"}]
+  },
+  {
+    "name": "Puligny-Montrachet premier cru Les Demoiselles",
+    "location": "[资料描述] Guy Amiot 官方把其0.31公顷地块描述为朝东、黏土石灰质土，位于也称 Caillerets 的南部小片，并把 Demoiselles 名称联系到旧持有人 Adèle 与 Julie Voillot。[事实] 官方同时提醒，Chevalier 特级园也有附加 Demoiselles 名称的酒；本条是 Puligny 一级园，不能混同。",
+    "style": "[资料描述] Amiot 的进口商 Corso 技术表描述这款霞多丽年轻时也较开放，花香与细致果味之外，带烘烤坚果及湿石般印象，口感优雅而有结构；培养为桶内12个月后入罐6个月。这些信息属于 Amiot 样本，不代表整个小园各持有人的统一酿法。",
+    "explore": "[判断] 首先读清一级园或 Chevalier 特级园，再比较同年 Cailleret。别因都写 Demoiselles 就套用相同价格、所有权或土层说明；年轻时开放也不等于缺乏结构。",
+    "sources": [["Guy Amiot 官方地块与命名说明", "https://www.domaine-amiotguyetfils.com/en/our-wines/puligny-montrachet-1er-cru-les-demoiselles/"], ["Corso 进口商 Amiot 技术表", "https://www.corsowines.com/files/portfolio/Amiot%20Puligny-Montrachet%201er%20Cru%20Les%20Demoiselles%20Tech%20Sheet.pdf"]],
+    "producers": [{"producer": "Guy Amiot & Fils", "url": "https://www.domaine-amiotguyetfils.com/en/our-wines/puligny-montrachet-1er-cru-les-demoiselles/", "type": "官方单园资料，品鉴参考进口商技术表"}]
+  },
+  {
+    "name": "Puligny-Montrachet premier cru Les Perrières",
+    "location": "[事实] 这是 Puligny 的 Les Perrières，不是 Meursault 的 Perrières。Henri Boillot 官方技术表说明 Clos de la Mouchère 包含在 Les Perrières 内部；这种地理关系不表示两者所有权相同。[资料描述] François Carillon 官方列出本园装瓶，但本轮可读页面不足以支持其经营部分的详细土层比例，故不照抄其他村庄同名园资料。",
+    "style": "[资料描述] François Carillon 官网转载的 Burghound 2016品鉴写金合欢、青苹果、柑橘皮和香料，香气初期较收敛，酒体中等、轮廓清楚、余味复杂而持续。这里的矿物感是评论者品鉴用语，不代表已证实某种矿物被葡萄吸收后原味进入酒中。",
+    "explore": "[判断] 可从 Carillon 2016这个明确样本认识轮廓与余味，再同年对照 Combettes 或 Clos de la Mouchère。若研究藤龄和面积，应从酒庄地籍资料补齐；避免使用把 François 与 Jacques 简介混写的二手技术表。",
+    "sources": [["François Carillon 官方本园酒款", "https://www.francoiscarillon.com/informations/puligny-montrachet-1er-cru-les-perrieres.17"], ["Carillon 官网转载 Burghound 2016年份品鉴", "https://www.francoiscarillon.com/_images_site/37.pdf"], ["Henri Boillot 对 Clos de la Mouchère 地理关系的说明", "https://www.henri-boillot.com/pdf.php?locale=en&vintage=2021&wine_id=puligny-montrachet-clos-de-la-mouchere"]],
+    "producers": [{"producer": "François Carillon", "url": "https://www.francoiscarillon.com/_images_site/37.pdf", "type": "官网转载独立2016年份品鉴"}]
+  },
+  {
+    "name": "Puligny-Montrachet premier cru Les Referts",
+    "location": "[资料描述] Vincent Girardin 将其 Referts 来源置于 Les Combettes 下方，与 Meursault 的 Charmes Dessous 接界，土为黏土石灰质。其资料的平均藤龄40年仅属于该酒款原料，不代表整个 Referts 的葡萄树同时栽种。",
+    "style": "[资料描述] Girardin 的官方说明强调咸感、轻微粉笔般印象、白花、细腻与活力，酒在细酒泥上培养18个月、新桶15%。酒庄另转载的2010品鉴却强调黄桃、油润坚果和较圆满的质地，提示年份与酒庄阶段会改变表达，不能只有一种固定模板。",
+    "explore": "[判断] 与 Charmes Dessous 同年比较时，可观察边界两侧的果味重量与收尾，但不把邻接直接当作风格相同的证据。先记录实际瓶中表现，再检验所谓 Meursault 式或 Puligny 式标签是否有帮助。",
+    "sources": [["Vincent Girardin Referts 官方酒款", "https://www.vincentgirardin.com/en_US/wine/pul-refert-blanc"], ["Girardin 官网转载 Stephen Tanzer 2010年份品鉴", "https://www.vincentgirardin.com/files/actu/51_14_0.pdf"]],
+    "producers": [{"producer": "Vincent Girardin", "url": "https://www.vincentgirardin.com/en_US/wine/pul-refert-blanc", "type": "官方地块与酒款说明，另有2010年份评论"}]
+  },
+  {
+    "name": "Puligny-Montrachet premier cru Sous le Puits",
+    "location": "[资料描述] Balland-Curtet 将其两块 Sous le Puits 葡萄地置于 Blagny 附近、靠 Meursault 边界的高坡，朝东、约360米、较深的黏土石灰质土；Château de Chamilly 的来源则记约370米。两家经营部分的高度和土深不能当作整个法定地块唯一数值。",
+    "style": "[资料描述] Balland-Curtet 描述黄油和香料气息、圆润丰厚的口感，并说明栽培与酿造由 Domaine Larue 负责。Chamilly 的样本则强调精准、较锐利的轮廓，采用用过一至三年的桶培养16至18个月；Louis Latour 2024又呈花香、杏仁及圆润入口后有张力的结尾。",
+    "explore": "[判断] 这个条目适合用多生产商比较打破高坡必瘦的预设。区分酒标所有者与实际栽培酿造者，并在相同年份中观察酒泥、用桶和采收选择如何影响口感。",
+    "sources": [["Balland-Curtet 官方 Sous le Puits", "https://domaine-balland-curtet.fr/portfolio/domaine-balland-curtet-puligny-montrachet-premier-cru-sous-le-puits/"], ["Château de Chamilly 官方酒款", "https://www.chateaudechamilly.com/les-vins/puligny-montrachet-1er-cru-sous-le-puits/"], ["Louis Latour Sous le Puits 2024", "https://www.louislatour.com/fr/vins/142/puligny-montrachet-1er-cru-sous-le-puits/2024"]],
+    "producers": [{"producer": "Balland-Curtet", "url": "https://domaine-balland-curtet.fr/portfolio/domaine-balland-curtet-puligny-montrachet-premier-cru-sous-le-puits/", "type": "官方资料，栽培酿造由 Domaine Larue 负责"}, {"producer": "Château de Chamilly", "url": "https://www.chateaudechamilly.com/les-vins/puligny-montrachet-1er-cru-sous-le-puits/", "type": "官方单园技术资料"}, {"producer": "Louis Latour", "url": "https://www.louislatour.com/fr/vins/142/puligny-montrachet-1er-cru-sous-le-puits/2024", "type": "官方2024年份品鉴"}]
+  }
+]

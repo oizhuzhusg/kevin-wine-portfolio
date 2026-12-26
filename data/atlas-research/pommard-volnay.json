@@ -1,0 +1,1087 @@
+[
+  {
+    "name": "Pommard premier cru Clos Blanc",
+    "location": "[资料描述] Les Parcellaires de Saulx 将此园置于 Pommard 入口、Grands Crus 公路旁，接续 Grands Epenots 一带；其资料描述较深、含铁的黏土石灰质土，并将园名与古冲积扇中的白色碎石联系起来。这是酒商的地块解释，不宜据名称推断这里酿白酒。",
+    "style": "[资料描述] Saulx 的黑皮诺酒款介绍强调黑色水果、烟熏与香料，口感丰润、丝滑，收尾较长；技术说明为使用已有一个年份酒龄的桶培养12至15个月。它提供的是一家生产商的表达，不能把烟熏气息直接归因于土壤。",
+    "explore": "[判断] 适合从果实丰厚度与单宁细度的组合认识 Pommard。与 Grands Epenots 比较时，先控制年份和生产商，不要因地理相邻就预设两者完全相同。",
+    "sources": [
+      [
+        "Les Parcellaires de Saulx：Clos Blanc",
+        "https://www.de-saulx.com/fr/les-vins/10/pommard-1er-cru-quot-clos-blanc-quot"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Les Parcellaires de Saulx",
+        "url": "https://www.de-saulx.com/fr/les-vins/10/pommard-1er-cru-quot-clos-blanc-quot",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Clos de Verger",
+    "location": "[资料描述] Vineyard Brands 的同名一级园技术表将其描述为村边朝南、坡度温和的地块。该表的可提取文字未清楚标出生产商，因此这里仅援引位置描述，不将其中面积或近乎独占的说法归属于 Pillot，也不据此认定整园产权。",
+    "style": "[资料描述] Lea & Sandeman 的 Fernand & Laurent Pillot 2021 Clos du Verger 页面援引品评：红莓、樱桃及烟熏泥土气息，中等至饱满酒体，果肉感和浓度较好，单宁逐渐融入。这是2021年的具体样本，不是所有年份固定的柔软程度。",
+    "explore": "[判断] 核对酒标时留意 Clos de Verger 与该款 Clos du Verger 的写法，并保留法定地图名称。可以用 Pillot 2021 作风格入口；整园面积、产权及分区土壤仍需更清楚的一手档案。",
+    "sources": [
+      [
+        "Vineyard Brands：Pommard Clos de Verger 技术表",
+        "https://www.vineyardbrands.com/content/Tech%20Sheets/0114/0114-25-02-13-10-12-58-207.pdf"
+      ],
+      [
+        "Lea & Sandeman：Fernand & Laurent Pillot 2021",
+        "https://www.leaandsandeman.co.uk/wine/2021-POMMARD-1er-Cru-Clos-du-Verger-Domaine-Fernand-Laurent-Pillot-54413-00.html"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Fernand & Laurent Pillot",
+        "url": "https://www.leaandsandeman.co.uk/wine/2021-POMMARD-1er-Cru-Clos-du-Verger-Domaine-Fernand-Laurent-Pillot-54413-00.html",
+        "type": "进口商年份酒款及转引品评"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Clos de la Commaraine",
+    "location": "[资料描述] 酒庄记载这座3.63公顷独占园位于 Pommard 靠 Beaune 一侧，历史可追溯至12世纪。现代土壤研究以20个剖面将园内划分成8个单元，分别采收和酿造；因此独占园并不等于内部风土均一。",
+    "style": "[资料描述] 官方酒款说明提到含铁红黏土与石灰质土，描述柔顺、丝滑的单宁、清新感及较长余味，培养12至15个月、约一半新桶。该配方与品鉴属于所引酒庄资料，不能当作园内每个分区或历年的固定表现。",
+    "explore": "[判断] 值得观察重新划分小区后最终混合的完整性：浓度、酸度与桶味是否融合。研究历史时也应区分围墙园的古老身世与现今团队的种植酿造制度。",
+    "sources": [
+      [
+        "La Commaraine：庄园及分区",
+        "https://www.lacommaraine.com/fr/le-domaine"
+      ],
+      [
+        "La Commaraine：Clos de la Commaraine 酒款",
+        "https://www.lacommaraine.com/en/wines/12/clos-de-la-commaraine"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine de la Commaraine",
+        "url": "https://www.lacommaraine.com/en/wines/12/clos-de-la-commaraine",
+        "type": "酒庄独占园资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Clos des Epeneaux",
+    "location": "[资料描述] Comte Armand 的合作进口商记载，这座约5.2公顷围墙园约八成处于 Petits Epenots、两成处于 Grands Epenots，土壤为棕色黏土覆盖坚硬石灰岩。它横跨两处 Epenots 的关系来自明确地块资料，而非名称相似的推断。",
+    "style": "[资料描述] 进口商记载按藤龄分批、全部去梗，旧桶培养18至24个月后混合。Lay & Wheeler 转载 Jasper Morris 对2022的品评：最终混合比单独批次完整，红黑果交织，酸度融合、单宁细颗粒。年份品鉴不是技术表适用于所有年份的证明。",
+    "explore": "[判断] 适合把园内不同藤龄分酿与最终整合当作研究重点。与单独 Grands 或 Petits Epenots 比较时，不应将它视为任何一方的纯粹代表。",
+    "sources": [
+      [
+        "Becky Wasserman：Comte Armand Clos des Epeneaux",
+        "https://www.beckywasserman.com/domaines/comte-armand/pommard-1er-cru-clos-des-epeneaux/"
+      ],
+      [
+        "Lay & Wheeler：Comte Armand 2022，转载 Jasper Morris 品评",
+        "https://www.laywheeler.com/product-detail?id=0322090A"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Comte Armand",
+        "url": "https://www.beckywasserman.com/domaines/comte-armand/pommard-1er-cru-clos-des-epeneaux/",
+        "type": "合作进口商地块与酿造资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Derrière Saint-Jean",
+    "location": "[资料描述] Violot-Guillemard 将其标为独占园，所述小地块在酒庄房屋前，面积9.61公亩，年产仅约400至500瓶。面积与产量是酒庄资料中的规模说明，不能推演成固定年份产量或稀缺溢价。",
+    "style": "[资料描述] 酒庄描述其结构结实，但并非过度强力的 Pommard；所引技术说明为14至18个月培养、约50%新桶。小产量与较高新桶比例都不是品质结论，入口强弱仍取决于年份及瓶中阶段。",
+    "explore": "[判断] 适合与同庄 La Platière 对照，观察结实骨架和细致程度如何并存。认购时优先确认完整园名，避免把带 Saint-Jean 的其他地名混入。",
+    "sources": [
+      [
+        "Violot-Guillemard：Derrière Saint-Jean Monopole",
+        "https://www.violot-guillemard.fr/les-vins/rouges/pommard-1er-cru-derriere-saint-jean-monopole/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Violot-Guillemard",
+        "url": "https://www.violot-guillemard.fr/les-vins/rouges/pommard-1er-cru-derriere-saint-jean-monopole/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru En Largillière",
+    "location": "[资料描述] Jean Monnier 的 Argillières 酒款页明确把对应 climat 写为 En Largillière，位于 Pommard 东北部、Grands Epenots 上方，描述红黏土、碎石与坚硬石灰岩。其0.59公顷和2018年种植记录只对应自家地块。",
+    "style": "[资料描述] Monnier 将该款描述为年轻时稍显内敛，展开后细致、精准而有线条感。这是酒庄对其样本的描述，不足以证明年轻藤龄必然缺少浓度，也不能把商品名 Argillières 任意套用到其他近似名称。",
+    "explore": "[判断] 可沿 Grands Epenots 上方的坡位关系理解它，同时注意所尝年份是否来自重植后的葡萄藤。比较时把藤龄、年份和酿造纳入，而不是只按含黏土的名字预判厚重。",
+    "sources": [
+      [
+        "Jean Monnier：Argillières，明确对应 En Largillière",
+        "https://www.domaine-jeanmonnier.com/nos-vins/arg"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Jean Monnier",
+        "url": "https://www.domaine-jeanmonnier.com/nos-vins/arg",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru La Chanière",
+    "location": "[资料描述] 这里研究的是明确带 premier cru 标示的 La Chanière。Maison Goichot 有同名一级园酒款；与此同时，Maillard 的 La Chanière 技术表属于村庄级酒，不能借用其面积、土壤和坡位来填补本一级园条目。当前所引一级园资料不足以独立确定详细土壤剖面。",
+    "style": "[资料描述] Goichot 的一级园说明记载黑皮诺、约四周浸渍及15个月橡木桶培养，品鉴侧重黑莓、蓝莓、红加仑与成熟李子，口感圆润而有骨架，经过等待更显细腻。这个样本不代表名称相同的村庄级酒。",
+    "explore": "[判断] 最重要的购买和品鉴步骤是先核对一级园标示。可从 Goichot 建立样本，但不要把村庄级资料中的具体坡位或土层数字当成这里已经证实的事实。",
+    "sources": [
+      [
+        "Maison Goichot：La Chanière Premier Cru",
+        "https://www.maisongoichot.com/fr/content/pommard-1er-cru-la-chaniere"
+      ],
+      [
+        "Maillard：同名村庄级技术表，仅作等级区别",
+        "https://domainemaillard.com/fiche_pommard_chani%C3%A8re.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Maison Goichot",
+        "url": "https://www.maisongoichot.com/fr/content/pommard-1er-cru-la-chaniere",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru La Platière",
+    "location": "[资料描述] Violot-Guillemard 描述其约0.70公顷地块位于朝南的陡峭中坡，黏土石灰质表土浅、碎石多，约40厘米便遇到岩层。这些是该庄持有部分的剖面信息，并非对整个法定 climat 逐点测量的结论。",
+    "style": "[资料描述] 酒庄将它描述为细致而仍有结构的 Pommard，所列培养为14至18个月、约50%新桶。浅土和朝南可以作为理解栽培条件的线索，但不能直接推导出特定矿物味或每年的酒精度。",
+    "explore": "[判断] 可与同庄 Derrière Saint-Jean 比较单宁颗粒和中段密度，控制酿造差异后再讨论坡位。其价值在于细度与骨架的结合，不必套用所有 Pommard 都粗犷的印象。",
+    "sources": [
+      [
+        "Violot-Guillemard：La Platière",
+        "https://www.violot-guillemard.fr/les-vins/rouges/pommard-1er-cru-la-platiere/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Violot-Guillemard",
+        "url": "https://www.violot-guillemard.fr/les-vins/rouges/pommard-1er-cru-la-platiere/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru La Refène",
+    "location": "[资料描述] Bourgogne Vigne Verre 的 Benoît Sordet 酒款页将地块置于村中心附近，朝东南，具有泥灰岩、黏土与石灰质成分。资料列示24.5公亩，但这里不将这一酒款关联面积当作完整法定地块面积。",
+    "style": "[资料描述] 该款描述为轻盈、细致，带樱桃及黑色水果，口感丝滑而清新；酿造说明为全部去梗、12个月桶陈、新桶约10%至15%。这是一个有具体酿造背景的柔和样本，不说明 La Refène 在所有生产者手中都轻淡。",
+    "explore": "[判断] 适合寻找 Pommard 较轻巧的一面，同时检查果味是否支撑住清新感。与重提取或新桶更多的酒比较时，应避免把所有差别都归结为地块。",
+    "sources": [
+      [
+        "Bourgogne Vigne Verre：Benoît Sordet La Refène",
+        "https://www.bourgogne-vigne-verre.com/fr/1530-pommard-1er-cru-la-refene"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Benoît Sordet",
+        "url": "https://www.bourgogne-vigne-verre.com/fr/1530-pommard-1er-cru-la-refene",
+        "type": "生产者合作销售组织酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Le Clos Micot",
+    "location": "[资料描述] François Buffet 的 Clos Micot 专页将园名联系到 Micault 家族传承。这是一条酒庄提供的历史线索；该页没有给出足够完整的坡向、土层深度和法定边界信息，因此不以家族故事替代地质证据。",
+    "style": "[资料描述] Buffet 描述自家酒款细致、柔和，带红色水果及牡丹气息，并建议在约6至8年的瓶龄阶段观察发展。这个时间是酒庄的一般建议，并非每个年份的成熟期限，也不意味着需要等待到该年份才可饮用。",
+    "explore": "[判断] 可把它作为检验 Pommard 并非只能强壮紧涩的样本。若要进一步讨论位置或土壤，应补充地籍或酒庄地块图，不从 Micot／Micault 的词源推导风味。",
+    "sources": [
+      [
+        "François Buffet：Clos Micot",
+        "https://domainebuffet.com/fr/appellation/pommard-1er-cru-clos-micot/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "François Buffet",
+        "url": "https://domainebuffet.com/fr/appellation/pommard-1er-cru-clos-micot/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Le Village",
+    "location": "[事实] 2009年版 Pommard 法规已将一级园 Le Village 对应为同名 lieu-dit 的一部分，并引用1982年9月16日核定的分界；这不能解释成1982年才首次获一级园资格。现行 INAO 产品页仍保留此名称。[资料描述] 项目所载 INAO/IGN 矢量图形约1545平方米（0.1545公顷），标签位置约北纬47.00836、东经4.79368，靠 Derrière Saint-Jean 西北侧、Poutures 北端附近。这是本地地图的几何记录，不是法定测量证书、当前种植面积或产权证据。",
+    "style": "[事实] 找到了具体混酿线索：Bourgogne Vigne Verre 的 Benoît Sordet Pommard 技术表明确标为 Village，将 Rue au Port 与庄园内名为 Le Village 的地块混合。但资料没有把后者对应到本条一级园分界，故不能认定它是一级园果实降级，也不能把混酿风味归给这块约0.15公顷范围。当前仍不知道可核实的本一级园独立装瓶或明确使用其果实的酒款，生产者栏因此留空。",
+    "explore": "[判断] 先区分同名 lieu-dit、其中的一级园范围及市场上写 Le Village 的村酒。此次定向检查了 INAO 产品与分界说明、2009法规对应表、BIVB地图、项目矢量数据、生产者和合作商混酿资料，并检索地方档案、历史及济贫院来源线索。确切缺口是：地籍宗地号与现经营者的对应、实际葡萄去向、可靠土壤剖面及具名年份品鉴。INAO 正式图件入口本次未能加载，尚未取得签章分界图；不能仅因少见独立装瓶，就断言它通常用于混酿。",
+    "sources": [
+      [
+        "INAO：Pommard premier cru Le Village",
+        "https://www.inao.gouv.fr/produit/pommard-premier-cru-le-village-8610"
+      ],
+      [
+        "Légifrance：2009年版，Le Village 仅对应同名 lieu-dit 的一部分",
+        "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021185892/2009-10-23"
+      ],
+      [
+        "INAO：公开矢量分界数据；面积与位置据项目 burgundy-inao.json，非法定测量",
+        "https://www.data.gouv.fr/datasets/delimitation-parcellaire-des-aoc-viticoles-de-linao"
+      ],
+      [
+        "INAO：正式分界图与矢量数据法律效力说明",
+        "https://www.inao.gouv.fr/portail-plans-delimitation"
+      ],
+      [
+        "Bourgogne Vigne Verre：Sordet 村庄级混酿，未证明来自本一级园",
+        "https://www.bourgogne-vigne-verre.com/index.php?id_entity=198&pdf=1"
+      ],
+      [
+        "BIVB：Pommard 地图及一级园名称表",
+        "https://www.vins-bourgogne.fr/nos-vins-nos-terroirs/la-bourgogne-et-ses-appellations/gallery_files/site/321/402/57486/57561.pdf"
+      ]
+    ],
+    "producers": []
+  },
+  {
+    "name": "Pommard premier cru Les Arvelets",
+    "location": "[资料描述] Jean-Claude Boisset 将其置于村庄谷口北侧、朝南的坡面，描述含铁氧化物、冲积与粉土成分的黏土石灰质土。这里的南向来自地块资料，不应误读为它位于 Pommard 村南。",
+    "style": "[资料描述] Boisset 的酒款介绍强调红色水果、李子、甜香料和林下气息，口感清新、丰足而丝滑；技术资料列14个月培养、35%低烘烤新桶。风味属于这一生产者的样本，不是土壤成分直接转化的味道。",
+    "explore": "[判断] 可与同一谷口坡面其他一级园并尝，重点观察成熟果味与清新感的平衡。讨论朝向时应同时看坡位与年份，不能只凭南向预言高酒精。",
+    "sources": [
+      [
+        "Boisset Collection：Jean-Claude Boisset Les Arvelets",
+        "https://www.boissetcollection.com/brands/jean-claude-boisset/portfolio/pommard-1er-cru-les-arvelets"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Jean-Claude Boisset",
+        "url": "https://www.boissetcollection.com/brands/jean-claude-boisset/portfolio/pommard-1er-cru-les-arvelets",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Bertins",
+    "location": "[资料描述] Henri Delagrange 记载自家持有0.4529公顷，黏土石灰质土关联巴通期地层。面积明确是酒庄部分，不是整个 Les Bertins 的规模；该技术页不足以支持把一个样本的地质剖面扩展到全园。",
+    "style": "[资料描述] 该庄描述黑莓、蓝莓，强调力量与圆润并存；所列流程为12个月桶陈后约4个月罐中整合，新桶10%至20%，通常去梗、条件适合时保留部分整串。这是酒庄可调整的做法，不是每年固定比例。",
+    "explore": "[判断] 适合观察黑果深度是否伴随柔顺触感。比较不同年份时可同时核对整串比例，避免把香料或单宁变化全部解释成土壤效应。",
+    "sources": [
+      [
+        "Henri Delagrange：Les Bertins",
+        "https://www.domaine-henri-delagrange.com/vin/pommard-1er-cru-les-bertins/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Henri Delagrange",
+        "url": "https://www.domaine-henri-delagrange.com/vin/pommard-1er-cru-les-bertins/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Boucherottes",
+    "location": "[资料描述] Coste-Caumartin 的资料描述其 Boucherottes 围墙园朝东南、约海拔250米，位于 Clos des Mouches 上方一带，与 Petits Epenots 相邻；列示面积1.83公顷。这里的围墙园历史和持有范围不能未经地籍核对就当成整个 Les Boucherottes 法定范围。",
+    "style": "[资料描述] 该庄酒款先呈圆润、丝滑，随后显出较密实的力量与长收尾；技术表记载全部去梗、约12个月培养、新桶10%至15%。这些描述对应 Coste-Caumartin 的具体围墙园样本，不代表所有 Boucherottes 酒都同样柔顺。",
+    "explore": "[判断] 可以沿 Beaune—Pommard 边界比较结构变化，但必须区分 Beaune 的 Boucherottes 和本条 Pommard 名称。地图、村名与完整酒标应一起核对。",
+    "sources": [
+      [
+        "Coste-Caumartin：Pommard Boucherottes 官方技术表",
+        "https://costecaumartin.fr/wp-content/uploads/2016/05/POMMARD-1er-CRU-Boucherottes.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Coste-Caumartin",
+        "url": "https://costecaumartin.fr/wp-content/uploads/2016/05/POMMARD-1er-CRU-Boucherottes.pdf",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Chaponnières",
+    "location": "[资料描述] Prosper Maufoux 的单园介绍强调较深、较肥厚的黏土土壤。它提供的是酒商所用地块的条件说明，未给出完整法定边界或全园土壤调查，不能把整园简单划成一种均匀的重黏土。",
+    "style": "[资料描述] 该款的生产者描述为黑加仑、黑莓，果汁感充足，具有活力及实质感。这里保留其原有感官层次，而不把深土自动解释成高产、低酸或粗单宁。",
+    "explore": "[判断] 适合寻找黑色果味、口感内容与活力共存的 Pommard。进一步比较可选择同年份较浅土坡地酒，但需同时考虑来源地块和酿造，不能把土深当成唯一解释。",
+    "sources": [
+      [
+        "Prosper Maufoux：Les Chaponnières",
+        "https://prosper-maufoux.com/fr/nos-vins/pommard-1er-cru-les-chaponnieres.html"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Prosper Maufoux",
+        "url": "https://prosper-maufoux.com/fr/nos-vins/pommard-1er-cru-les-chaponnieres.html",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Charmots",
+    "location": "[资料描述] Denis Carré 的资料描述其地块处于朝南中坡，约海拔285米、坡度20%，1982年种植；红色含铁石灰质土覆盖 Ladoix 石灰岩。种植年份与数值只对应该庄持有部分。",
+    "style": "[资料描述] 该庄对酒款的描述将密度与细致、轻盈感放在一起，培养约16至20个月。这是生产者的风格说明，并不支持因红色土壤而断言酒有铁味，也不意味着所有年份都需要相同等待时间。",
+    "explore": "[判断] 值得在同一生产商框架中观察密度是否压过香气和口感的灵活度。可将坡度作为理解耕作及排水的背景，而非评分或品质等级的替代。",
+    "sources": [
+      [
+        "Denis Carré：Les Charmots",
+        "https://domaine-denis-carre.com/vins/pommard-1er-cru-les-charmots/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Denis Carré",
+        "url": "https://domaine-denis-carre.com/vins/pommard-1er-cru-les-charmots/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Combes Dessus",
+    "location": "[资料描述] Rossignol-Cornu 将自家0.1698公顷地块置于通向 Volnay 的一侧，朝南，黏土石灰质土中有石英痕迹。这里的面积、朝向和土壤细节是其小块葡萄园记录，不代表法定园每处完全一样。",
+    "style": "[资料描述] 该庄描述红果、黑樱桃与香料，兼有结构和细度；技术表为全去梗，12个月桶陈、约三分之一新桶，再在罐中整合6个月。这套流程是具体酒庄样本，不能由石英存在推导所谓石英味。",
+    "explore": "[判断] 可与相邻村庄的酒比较骨架与口感舒展度，但地理过渡不意味着它必然介于两个村庄刻板风格之间。优先寻找同年份、相似培养方式的样本。",
+    "sources": [
+      [
+        "Rossignol-Cornu：Les Combes Dessus",
+        "https://www.domaine-rossignolcornu.fr/fr/vin-pommard-1er-cru-les-combes-dessus.html"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Rossignol-Cornu",
+        "url": "https://www.domaine-rossignolcornu.fr/fr/vin-pommard-1er-cru-les-combes-dessus.html",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Croix Noires",
+    "location": "[资料描述] De Courcel 将其0.58公顷地块置于 Rugiens 下方、Fremiers 北侧，并指出此处土层较深、黏土更多。这个相邻关系有酒庄资料支持，但具体面积仍属于该庄而非整个 climat。",
+    "style": "[资料描述] De Courcel 描述该款具有成熟黑樱桃气息和清晰的单宁存在感。不能把这份描述自动推广为全园都需要长时间陈年，尤其在不同成熟度和提取方式下，触感可能明显变化。",
+    "explore": "[判断] 适合与同庄或同年份的坡位较高酒比较单宁与果实包裹感。判断应聚焦入口之后的平衡，不仅凭深土或名气决定是否更强壮。",
+    "sources": [
+      [
+        "De Courcel：酒款及 Croix Noires 地块说明",
+        "https://www.domainedecourcel-pommard.fr/les-vins/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "De Courcel",
+        "url": "https://www.domainedecourcel-pommard.fr/les-vins/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Fremiers",
+    "location": "[资料描述] Coste-Caumartin 将其地块置于 Pommard 南部、接近 Volnay 的较低坡段，约海拔250至280米；1.65公顷是该庄记录的面积，土壤为含碎石的黏土石灰质土。Pommard 的 Fremiers 与 Volnay 的 Frémiets 必须按村名分开识别。",
+    "style": "[资料描述] 生产者描述该款有力量而单宁细致。这提供了比单纯强壮或柔软更具体的观察角度，但边界位置本身不能证明它一定具有所谓 Volnay 风格。",
+    "explore": "[判断] 可与 Volnay Frémiets 作跨村比较，前提是明确这是两处不同地块，尽量控制年份和酿造差异。关注单宁颗粒、果味厚度和收尾，而非相似拼写。",
+    "sources": [
+      [
+        "Coste-Caumartin：Les Fremiers",
+        "https://costecaumartin.fr/nos-vins/pommard-1er-cru-les-fremiers/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Coste-Caumartin",
+        "url": "https://costecaumartin.fr/nos-vins/pommard-1er-cru-les-fremiers/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Grands Epenots",
+    "location": "[资料描述] Loubet-Dewailly 的2023技术资料将其 Epenots 酒款关联 Grands Epenots 的中坡黏土石灰质地块。介绍时应区分具体 Grands Epenots、Petits Epenots 与跨两者的 Clos des Epeneaux，不能只见 Epenots 总称便合并。",
+    "style": "[资料描述] 该庄2023资料记载约12个月桶陈、10%新桶，品鉴强调结构、丰厚感以及清新而讨喜的果味。这是有年份限定的样本，不应把2023的成熟度当成整个地块永恒的浓郁程度。",
+    "explore": "[判断] 可与济贫院 Dom Goblet 所对应的 Petits Epenots 作地图与酒款双重对照。跨生产商比较只宜作为探索线索，不足以独立证明大小 Epenots 的风格高下。",
+    "sources": [
+      [
+        "Loubet-Dewailly：Pommard Epenots 2023 技术表",
+        "https://domaineloubetdewailly.com/media/fiches%20techniques/Pommard%20Epenots%202023.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Loubet-Dewailly",
+        "url": "https://domaineloubetdewailly.com/media/fiches%20techniques/Pommard%20Epenots%202023.pdf",
+        "type": "酒庄2023年份技术表"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Jarolières",
+    "location": "[资料描述] La Pousse d'Or 的合作进口商描述其地块朝东，坡上有石墙，石灰质土中黏土比例较高；不同部分分别在1925年及1960至1990年代种植。技术表的约3英亩是酒庄持有部分，不是整个法定园。",
+    "style": "[资料描述] 该庄样本被描述为黑樱桃、覆盆子、巧克力及泥土气息，质地有内容而单宁较精细；资料记载去梗、18个月培养、30%新桶。巧克力或泥土气息属于品鉴词，不能视为土壤化学成分的直接证明。",
+    "explore": "[判断] 可与该庄 Volnay 系列并尝，在较接近的酿造框架中观察酒体和单宁差别。Jarolières／Jarollières 的酒标拼法仍需与完整村名和生产商一起核对。",
+    "sources": [
+      [
+        "North Berkeley Imports：La Pousse d'Or Jarollières 技术表",
+        "https://www.northberkeleyimports.com/wordpress/wp-content/uploads/2019/08/POUSSE_pommard_jarollieres17.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "La Pousse d'Or",
+        "url": "https://www.northberkeleyimports.com/wordpress/wp-content/uploads/2019/08/POUSSE_pommard_jarollieres17.pdf",
+        "type": "合作进口商单园技术表"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Petits Epenots",
+    "location": "[资料描述] Hospices de Beaune 的 Dom Goblet 专页明确把葡萄来源写为 Les Petits Epenots，处于较低坡段，表土较浅、石灰质明显。这里采用的是济贫院明确给出的来源，而不是仅因酒名写 Les Epenots 就推定属于 Petits。",
+    "style": "[资料描述] 页面所载2021年份品评提到初始还原气息随后散去，果味成熟，单宁细致，伴随玫瑰气息和较长收尾，密度并非特别厚重。这是2021及当时品鉴状态的记录，还原表现不宜当作地块特征。",
+    "explore": "[判断] Dom Goblet 是辨认 Petits Epenots 来源的实用入口，但济贫院拍卖后的培养者也应核对。比较瓶装酒时不能忽略不同买家后续养酒带来的差异。",
+    "sources": [
+      [
+        "Hospices de Beaune：Dom Goblet，明确 Les Petits Epenots 来源",
+        "https://domaine.hospices-de-beaune.com/node/212"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Hospices de Beaune",
+        "url": "https://domaine.hospices-de-beaune.com/node/212",
+        "type": "济贫院来源及2021年份品评"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Poutures",
+    "location": "[资料描述] François Buffet 有独立的 Pommard Les Poutures 一级园介绍。其对名称与牧地的联系采用推测语气，因此不能将该词源写成确定历史；该页也不足以建立全园详细土壤剖面。",
+    "style": "[资料描述] Buffet 描述该款丰厚、有力量和结构，随着瓶龄增长口感更圆，并可能出现林下气息；与自家 Rugiens 相比，单宁较少。这里的相对比较只在该庄样本框架内成立，并非所有 Poutures 都比任何 Rugiens 更软。",
+    "explore": "[判断] 值得用同庄同年份的 Rugiens 作参照，观察单宁量和质感的区别。探索重点是成熟过程，不是从可能的牧地词源推断味道或地力。",
+    "sources": [
+      [
+        "François Buffet：Les Poutures",
+        "https://domainebuffet.com/fr/appellation/pommard-1er-cru-les-poutures/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "François Buffet",
+        "url": "https://domainebuffet.com/fr/appellation/pommard-1er-cru-les-poutures/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Rugiens Bas",
+    "location": "[资料描述] De Montille 的2021技术表明确记载，其1.02公顷来自 Rugiens Bas 的两块葡萄园，具有含铁红色黏土。即使酒标或页面标题仅写 Rugiens，这份地块资料仍给出了 Bas 的直接来源证据；不能反过来把所有 Rugiens 都归于 Bas。",
+    "style": "[资料描述] 2021技术表列50%整串、40%新桶，描述力量、深度与细腻丝滑的结合。酒精度及配方属于2021样本，不代表每年的固定水平，也不是全园法定酿造要求。",
+    "explore": "[判断] 可以用该款与明确来自 Rugiens Hauts 的 Bouley 比较，但生产者和酿造差异应同时说明。寻找所谓上下之别时，不宜仅凭土色给出品质排序。",
+    "sources": [
+      [
+        "De Montille：Pommard Rugiens 2021，明确 Rugiens Bas 来源",
+        "https://www.demontille.com/fr_FR/winepdf/pommard-1er-cru-les-rugiens/2021"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "De Montille",
+        "url": "https://www.demontille.com/fr_FR/winepdf/pommard-1er-cru-les-rugiens/2021",
+        "type": "酒庄2021年份地块技术表"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Rugiens Hauts",
+    "location": "[资料描述] Jean-Marc et Thomas Bouley 的合作进口商将该酒来源明确置于 Rugiens Hauts：0.28公顷，红色表土约30厘米，下为坚硬石灰岩，种植记录包括1943及1985年。这些数值仅描述其持有部分。",
+    "style": "[资料描述] 进口商技术表列全部去梗、约18个月培养、新桶20%至25%。Woodland Hills 转载 William Kelley 对 Bouley 2022 Rugiens Hauts 的品评：野莓、牡丹、玫瑰、血橙与香料，果味鲜活而有深度，单宁细如粉末，收尾较长。2022品评不能反证技术表的配方历年相同。",
+    "explore": "[判断] 这是将 Hauts 与酒标上 Rugiens 总称对应起来的可靠入口。与 Bas 样本比较时，建议分别记录果实成熟度、单宁和培养信息，而不是先规定上坡一定更轻。",
+    "sources": [
+      [
+        "Becky Wasserman：Jean-Marc et Thomas Bouley Rugiens，Hauts 来源",
+        "https://www.beckywasserman.com/domaines/jean-marc-et-thomas-bouley/pommard-1er-cru-les-rugiens/"
+      ],
+      [
+        "Woodland Hills：Bouley Rugiens Hauts 2022，转载 William Kelley 品评",
+        "https://whwc.com/bouley-jean-marc-pommard-1er-cru-rugiens-hauts-2022/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Jean-Marc et Thomas Bouley",
+        "url": "https://www.beckywasserman.com/domaines/jean-marc-et-thomas-bouley/pommard-1er-cru-les-rugiens/",
+        "type": "合作进口商地块与酿造资料"
+      }
+    ]
+  },
+  {
+    "name": "Pommard premier cru Les Saussilles",
+    "location": "[资料描述] Aegerter 将其 Les Saussilles 置于靠近 Beaune 的一侧，土壤为黏土石灰质。资料同时提供名称故事，但这里不从柳树相关词源推定今天的排水或湿度；当前信息不足以建立全园统一的土层厚度。",
+    "style": "[资料描述] Aegerter 描述酒款有黑樱桃及果酱化水果气息，结构较强；所列新桶比例约30%。成熟水果的描述属于生产者样本，不意味着每一年的葡萄都过熟，也不能据此推算糖分或酒精度。",
+    "explore": "[判断] 可用于探索 Pommard 靠 Beaune 一侧的表达，重点观察成熟果味与结构是否平衡。与其他园比较时，避免把一款酒的果酱感固化为地块标签。",
+    "sources": [
+      [
+        "Aegerter：Les Saussilles",
+        "https://www.aegerter.fr/fr/nos-vins/les-grands-classiques/pommard-1er-cru-les-saussilles"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Aegerter",
+        "url": "https://www.aegerter.fr/fr/nos-vins/les-grands-classiques/pommard-1er-cru-les-saussilles",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Carelle sous la Chapelle",
+    "location": "[资料描述] De Montille 将自家约0.20公顷地块置于村庄下方、通往 Monthélie 的道路和小教堂附近。这里讨论的是明确标示一级园的 Carelle sous la Chapelle，不能把其他 Carelle 名称或非一级园部分自动并入。",
+    "style": "[资料描述] De Montille 的2022技术表列25%整串、25%新桶，描述轻盈、细致、柔和如轻抚的口感，骨架并不厚重。这一2022样本比泛称 Volnay 柔美更具体，但仍不是对所有年份和生产者的结论。",
+    "explore": "[判断] 适合研究较轻巧的体量如何保持内容与余味。与同庄更有结构的一级园比较时，优先观察单宁和酸度如何承托果实，不把轻盈误判成简单。",
+    "sources": [
+      [
+        "De Montille：Carelle sous Chapelle 2022 技术表",
+        "https://www.demontille.com/fr_FR/winepdf/volnay-1er-cru-la-carelle-sous-chapelle/2022"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "De Montille",
+        "url": "https://www.demontille.com/fr_FR/winepdf/volnay-1er-cru-la-carelle-sous-chapelle/2022",
+        "type": "酒庄2022年份技术表"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Champans",
+    "location": "[资料描述] Joseph Voillot 描述自家 Champans 位于坡段较低处，浅表土下有牛津期岩层，并列出1934、1971和1985年的种植部分。上述地层和藤龄记录针对该庄持有葡萄园，不宜覆盖整个面积较大的 Champans。",
+    "style": "[资料描述] Voillot 将自家 Champans 的果味力量与其 Frémiets 的细致表现作对照。这个同庄比较提供了有用参照，但不能据此断言所有 Champans 都浓重，或者 Frémiets 必定更高级。",
+    "explore": "[判断] 可优先安排同庄、同年份的 Champans 与 Frémiets 并尝，观察口感宽度、单宁和香气。对照比单独记住一个力量型标签更能建立具体印象。",
+    "sources": [
+      [
+        "Joseph Voillot：Volnay 单园与 Champans 资料",
+        "https://www.joseph-voillot.com/en/appellation-volnay/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Joseph Voillot",
+        "url": "https://www.joseph-voillot.com/en/appellation-volnay/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Clos de l'Audignac",
+    "location": "[资料描述] La Pousse d'Or 的进口商技术表将其独占围墙园置于通向酒庄的坡面，土壤包含泥灰岩、黏土石灰质成分和坡积碎石。这里的独占身份来自明确的酒庄及酒款资料，不是看到 Clos 一词后的推断。",
+    "style": "[资料描述] 该庄样本被描述为黑李子、黑覆盆子和熏香，口感柔厚、天鹅绒般，收尾较长；技术说明为去梗、18个月培养、约30%新桶。这些做法属于所引版本，并非每个年份都固定不变。",
+    "explore": "[判断] 与同庄 Bousse-d'Or 或 Clos des 60 ouvrées 并尝，可在较接近的酿造框架下观察果味形态和单宁。不要因同属一个庄园就将不同围墙园的土壤与历史合并。",
+    "sources": [
+      [
+        "North Berkeley Imports：La Pousse d'Or Clos de l'Audignac",
+        "https://www.northberkeleyimports.com/wordpress/wp-content/uploads/2019/08/POUSSE_volnay_audignac17.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "La Pousse d'Or",
+        "url": "https://www.northberkeleyimports.com/wordpress/wp-content/uploads/2019/08/POUSSE_volnay_audignac17.pdf",
+        "type": "合作进口商单园技术表"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Clos de la Barre",
+    "location": "[资料描述] Louis Jadot 官方将其介绍为村中心的独占酒款。Burgundy Report 的2016年现场访谈记录约1.316公顷、较深的土壤，并说明当时为 Jadot 向一户家族租赁经营；因此独占装瓶不能直接等同于 Jadot 拥有土地。",
+    "style": "[资料描述] Jadot 的2018酒款页面描述果香、香草、优雅感及清晰单宁，口中有存在感。不能因为地处村中心或较早成熟，就把这一年份的质地推广成每年都柔和易饮。",
+    "explore": "[判断] 这是理解所有权、租赁经营和独占酒款三者区别的好例子。探索时优先核对年份与经营时期，再将其与同村其他围墙园比较，而不是只按 monopole 一词判断。",
+    "sources": [
+      [
+        "Louis Jadot：Volnay Clos de la Barre 2018",
+        "https://shop.louisjadot.com/produit/terroir-volnay/"
+      ],
+      [
+        "Burgundy Report：2016年 Jadot Clos de la Barre 访谈",
+        "https://www.burgundy-report.com/burgundy-report-extra/03-2016/volnay-clos-de-la-barre-louis-jadot/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Louis Jadot",
+        "url": "https://shop.louisjadot.com/produit/terroir-volnay/",
+        "type": "酒庄年份酒款；历史经营信息辅以现场访谈"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Clos de la Bousse-d'Or",
+    "location": "[资料描述] La Pousse d'Or 的进口商将其独占园置于 Volnay 市政厅旁，围墙内土壤含泥灰岩、黏土石灰质成分及坡积碎石。Bousse-d'Or 是园名，Pousse d'Or 是生产商名称，不能因拼写接近便当成同一概念。",
+    "style": "[资料描述] 所引技术表描述黑樱桃、黑巧克力和皮革，口中单宁细，带鲜活红果及花香；培养为18个月、30%新桶。这是该酒款版本的描述，不意味着皮革气息在年轻与成熟瓶中都相同。",
+    "explore": "[判断] 可与 Audignac 并尝，观察果味鲜活度和单宁颗粒。比较时先核对具体年份与培养版本，不能把同庄三个围墙园简化成同一风格。",
+    "sources": [
+      [
+        "North Berkeley Imports：La Pousse d'Or Bousse-d'Or 技术表",
+        "https://www.northberkeleyimports.com/wordpress/wp-content/uploads/2016/06/POUSSE_volnay_boussedor17.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "La Pousse d'Or",
+        "url": "https://www.northberkeleyimports.com/wordpress/wp-content/uploads/2016/06/POUSSE_volnay_boussedor17.pdf",
+        "type": "合作进口商单园技术表"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Clos de la Cave des Ducs",
+    "location": "[资料描述] Benjamin Leroux 的合作进口商描述约0.60公顷地块在村上方中坡，朝东南，黏土石灰质土夹碎石，三侧由建筑或墙体遮蔽。资料说明土地属于其助手 Jean-Charles 的家族，不能将独占酒款写成 Leroux 自己购入了土地。",
+    "style": "[资料描述] 进口商技术表列部分去梗、约12个月桶与罐结合培养。Tastingbook 所载 Christer Byklum 对 Leroux 2022 的具名笔记描述明亮、层次分明的香气，红莓和甘草，酸度清新、单宁成熟、质地细致。这里只采用具名笔记，不使用平台算法评分推断品质。",
+    "explore": "[判断] 应与 Clos des Ducs、Clos du Château des Ducs 分开识别。三者都带 Ducs，却有不同位置与生产者；可以并列研究，但不能共享产权、面积或品鉴记录。",
+    "sources": [
+      [
+        "Becky Wasserman：Benjamin Leroux Clos de la Cave des Ducs",
+        "https://www.beckywasserman.com/domaines/benjamin-leroux/volnay-1er-cru-clos-de-la-cave-des-ducs-monopole/"
+      ],
+      [
+        "Tastingbook：Leroux 2022，Christer Byklum 具名品鉴",
+        "https://tastingbook.com/wine/benjamin_leroux/volnay_1er_cru_clos_de_la_cave_des_ducs_2022"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Benjamin Leroux",
+        "url": "https://www.beckywasserman.com/domaines/benjamin-leroux/volnay-1er-cru-clos-de-la-cave-des-ducs-monopole/",
+        "type": "合作进口商地块、产权关系与酿造资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Clos de la Chapelle",
+    "location": "[资料描述] 酒庄将这座0.56公顷独占园置于 Le Village 范围内，记载白色泥灰质黏土石灰土，围墙提供遮蔽、成熟较早。官方还区分它与北邻 Bousse-d'Or 的偏红土壤，因此不能只因围墙相接就认为两者风土一样。",
+    "style": "[资料描述] Domaine de la Chapelle 将酒款描述为优雅而有结构。这里没有把页面上概述整个酒庄年份表现的段落当作本园专属品鉴，也不从围墙的温暖效应直接推出高酒精或低酸。",
+    "explore": "[判断] 适合与邻近 Bousse-d'Or 作有地理依据的对照，观察结构、成熟度与细度。明确0.56公顷围墙园这一对象，比把整个 Le Village 的信息移植过来更重要。",
+    "sources": [
+      [
+        "Domaine de la Chapelle：Clos de la Chapelle Monopole",
+        "https://www.closchapelle.com/fr_FR/wine/volnay-1er-cru-clos-de-la-chapelle-monopole"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Domaine de la Chapelle",
+        "url": "https://www.closchapelle.com/fr_FR/wine/volnay-1er-cru-clos-de-la-chapelle-monopole",
+        "type": "酒庄独占园说明"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Clos de la Rougeotte",
+    "location": "[资料描述] François Buffet 的官方专页描述其独占园在村内，被高墙围护，具有较肥厚的黏土和泥灰质土，并是庄内较早采收的地块。此处不是 Bouchard 位于 Frémiets 的同名 Rougeotte，不能用后者的面积或坡位替换。",
+    "style": "[资料描述] Buffet 描述黑加仑与酸樱桃，口感丰润、讨喜，同时有力量和丝滑质地。这是该庄独占园的酒款表达；高墙与早采收是背景，不足以单独解释所有香气或年份差异。",
+    "explore": "[判断] 最有价值的第一步是分清两处 Rougeotte。比较 Buffet 与 Bouchard 时，应明确是不同地块加不同生产者的比较，不能误写成同园两家酿造。",
+    "sources": [
+      [
+        "François Buffet：Clos de la Rougeotte Monopole",
+        "https://domainebuffet.com/fr/appellation/volnay-1er-cru-clos-de-la-rougeotte-monopole/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "François Buffet",
+        "url": "https://domainebuffet.com/fr/appellation/volnay-1er-cru-clos-de-la-rougeotte-monopole/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Clos des 60 ouvrées",
+    "location": "[资料描述] La Pousse d'Or 的进口商将其置于 Caillerets 内，村东南、靠 Meursault 边界的朝东围墙坡地，含泥灰岩与坡积碎石。60 ouvrées 使用的是传统劳动面积单位；实际认识应依地块资料，而非凭数字推算现代面积。",
+    "style": "[资料描述] 单园技术表的桶陈版本描述黑樱桃、甘草、香料和深而丝滑的质感，培养18个月、30%新桶。进口商另列陶罐培养版本，因此购买时不能将所有同园酒都按这一木桶配方解释。",
+    "explore": "[判断] 很适合研究同一地块的不同培养容器，但需要同年份、明确版本的样本。它与 Caillerets 的关系有资料支持，不能据此将整个 Caillerets 都称为该庄独占。",
+    "sources": [
+      [
+        "North Berkeley Imports：Clos des 60 ouvrées 技术表",
+        "https://www.northberkeleyimports.com/wordpress/wp-content/uploads/2019/08/POUSSE_volnay_60ouvrees17.pdf"
+      ],
+      [
+        "North Berkeley Imports：La Pousse d'Or，Caillerets 内位置与不同版本",
+        "https://www.northberkeleyimports.com/project/domaine-de-la-pousse-dor/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "La Pousse d'Or",
+        "url": "https://www.northberkeleyimports.com/wordpress/wp-content/uploads/2019/08/POUSSE_volnay_60ouvrees17.pdf",
+        "type": "合作进口商单园与培养版本资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Clos des Ducs",
+    "location": "[资料描述] Marquis d'Angerville 将其2.15公顷独占园描述为朝东南的陡坡，白色泥灰质、碎石与石灰岩并存，贫瘠表象下仍有较深黏土。酒庄并提及16世纪的52 ouvrées 记录，历史面积单位不应与现代测绘精确等同。",
+    "style": "[资料描述] 酒庄描述这一酒款兼具坚实结构、优雅、复杂度及宽广感，并强调瓶中发展较慢。其较长等待建议是生产者经验，不是每一瓶必须满某个年限才能饮用，也不构成特级园地位的法律事实。",
+    "explore": "[判断] 适合连续观察同一年份的展开，而非一次年轻品鉴就判断全部潜力。尤其要与 Lafarge 的 Clos du Château des Ducs 及 Leroux 的 Clos de la Cave des Ducs 分开。",
+    "sources": [
+      [
+        "Marquis d'Angerville：Clos des Ducs",
+        "https://www.domainedangerville.fr/volnay-1er-cru-clos-des-ducs-2/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Marquis d'Angerville",
+        "url": "https://www.domainedangerville.fr/volnay-1er-cru-clos-des-ducs-2/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Clos du Château des Ducs",
+    "location": "[资料描述] Michel Lafarge 的进口商记载，这座0.57公顷独占园位于酒庄花园旁，海拔约290米，朝东南缓坡；其剖面有棕色黏土石灰质土与下层砾石。墙体遮蔽是这座小园的特征，不应与 d'Angerville 的 Clos des Ducs 混为一谈。",
+    "style": "[资料描述] 进口商转述 Frédéric Lafarge 对其较轻柔表现的看法，并列全部去梗、约18个月培养、新桶0%至15%。这体现具体酒庄与培养选择，不能仅凭墙体或土深证明全园某种必然风格。",
+    "explore": "[判断] 可在 Lafarge 同庄框架内与 Mitans 比较轻柔感、鲜活度与余味。名称中 Château des Ducs 的完整写法必须保留，才能避免购买和地图搜索错配。",
+    "sources": [
+      [
+        "Becky Wasserman：Michel Lafarge Clos du Château des Ducs",
+        "https://www.beckywasserman.com/domaines/michel-lafarge/volnay-1er-cru-clos-du-chateau-des-ducs-monopole/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Michel Lafarge",
+        "url": "https://www.beckywasserman.com/domaines/michel-lafarge/volnay-1er-cru-clos-du-chateau-des-ducs-monopole/",
+        "type": "合作进口商独占园与酿造资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Clos du Verseuil",
+    "location": "[资料描述] Skurnik 的 Yvon Clerget 专访将其约0.6公顷独占园置于 Taillepieds 与 Bousse-d'Or 之间，土壤为黏土石灰质并有较多石块。关于微坡朝向，不同资料口径并不完全一致，此处不选择一个未经地籍复核的精确方位。",
+    "style": "[资料描述] Skurnik 的2023酒款页列30%新桶，并转载品评：香气细致、逐渐出现熏香，中等酒体，单宁纤细，收尾纯净而长。转载文字同时出现全部去梗和梗贡献胡椒味的矛盾，因此这里只保留感官记录，不采用该因果解释或将它当成整串比例证据。",
+    "explore": "[判断] 适合先从 Clerget 的单独装瓶建立经验，再与相邻围墙园比较。小园的微地形值得现场或地籍图核实，不能把附近名园的评价直接复制过来。",
+    "sources": [
+      [
+        "Skurnik：Thibaud Clerget 访谈与 Clos du Verseuil",
+        "https://www.skurnik.com/terroir-talk-thibaud-clerget-of-domaine-yvon-clerget/"
+      ],
+      [
+        "Winehog：Clos du Verseuil 地形研究，朝向口径供交叉核对",
+        "https://winehog.org/terroir-insight-volnay-1er-cru-clos-du-verseuil-55443/"
+      ],
+      [
+        "Skurnik：Yvon Clerget Clos du Verseuil 2023 与转载品评",
+        "https://www.skurnik.com/sku/volnay-1er-clos-du-verseuil-monopole-domaine-yvon-clerget-2-2-2-2-2-3/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Yvon Clerget",
+        "url": "https://www.skurnik.com/terroir-talk-thibaud-clerget-of-domaine-yvon-clerget/",
+        "type": "合作进口商访谈与酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru En Chevret",
+    "location": "[资料描述] Louis Latour 将其 En Chevret 地块置于主路下方、Caillerets 下侧，接近 Meursault 边界，土壤为黏土石灰质。这里的相邻关系来自酒庄专页，不应把 Caillerets 的名声或剖面直接转给 En Chevret。",
+    "style": "[资料描述] Latour 的2021描述包括黑加仑、黑莓、酸樱桃、烤杏仁与甘草，口感圆润、宽广，单宁愉悦；技术表列10至12个月培养、35%新桶。烤杏仁是酒款品鉴词，不是地块必然带来的味道。",
+    "explore": "[判断] 可把2021作为具体年份样本，观察宽度与单宁是否协调。若与坡上酒比较，最好同时记录培养方式，避免把桶陈痕迹误认为坡位差异。",
+    "sources": [
+      [
+        "Louis Latour：En Chevret 2021",
+        "https://m.louislatour.com/fr/vins/151/volnay-1er-cru-en-chevret/2021"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Louis Latour",
+        "url": "https://m.louislatour.com/fr/vins/151/volnay-1er-cru-en-chevret/2021",
+        "type": "酒庄2021年份技术及品鉴"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Frémiets",
+    "location": "[资料描述] Marquis d'Angerville 的1.57公顷地块在村北、靠 Pommard，位于 Clos des Ducs 与 Pitures 下方、Clos des Angles 上方。酒庄描述坡上受侵蚀部分表土仅约30厘米，含分解泥灰岩；该剖面不能扩展为全园统一厚度。",
+    "style": "[资料描述] 该庄强调红果、细致柔滑及仍然清晰的结构，尾段常有咸感，并认为适当瓶龄可使香气展开。这是生产者感官描述，所谓咸感不等同于土壤盐分直接进入葡萄酒。",
+    "explore": "[判断] 可与同庄 Champans、Clos des Ducs 比较果味和骨架，同时区分 Frémiets 与其中另名的 Frémiets - Clos de la Rougeotte。Pommard 的 Les Fremiers 也不是本园。",
+    "sources": [
+      [
+        "Marquis d'Angerville：Fremiet",
+        "https://www.domainedangerville.fr/volnay-1er-cru-fremiet/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Marquis d'Angerville",
+        "url": "https://www.domainedangerville.fr/volnay-1er-cru-fremiet/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Frémiets - Clos de la Rougeotte",
+    "location": "[资料描述] Bouchard 官方酒单列出该组合名称；Burgundy Report 2016年与 Frédéric Weber 的现场访谈将其约0.44公顷置于靠 Pommard、近村的 Frémiets 部分，描述棕色土和两侧墙体。这里并非 Buffet 在村内的 Clos de la Rougeotte 独占园。",
+    "style": "[资料描述] 现场访谈介绍这一 Bouchard 样本果味明确，并有比其部分其他 Volnay 更显著的单宁。这是当时生产者比较，不能套到 Buffet 的酒，也不应因 Clos 一词而宣称它四周全部封闭。",
+    "explore": "[判断] 探索时必须保留 Frémiets 前缀及生产商。它适合研究同一大地块内的具体小区，而与 Buffet 的比较属于两处不同地块，不是同园对照。",
+    "sources": [
+      [
+        "Bouchard Père & Fils：官方酒单",
+        "https://bouchard-pereetfils.com/fr/wine-list"
+      ],
+      [
+        "Burgundy Report：2016 Bouchard Volnay 实地访谈",
+        "https://www.burgundy-report.com/burgundy-report-extra/03-2016/volnay-various-bouchard-pere-et-fils/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Bouchard Père & Fils",
+        "url": "https://bouchard-pereetfils.com/fr/wine-list",
+        "type": "官方酒款确认；地块及风格据现场访谈"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru La Gigotte",
+    "location": "[资料描述] Guillaume Perrin 在访谈中将约0.54公顷的一级园 La Gigotte 置于坡脚、Carelle sous la Chapelle 与 Mitans 之间。即使处于较低位置，仍较快遇到基岩；所说约70至75年藤龄是访谈时的记录，不应每年原样当作当前藤龄。",
+    "style": "[资料描述] Perrin 以自家酒说明甘草、黑果及复杂度，特别指出2019需要较多瓶中时间；平均约1300瓶的规模也来自该采访。2019的等待需求不能推广为所有年份，更不能套用于同名村庄级酒。",
+    "explore": "[判断] 值得通过 Perrin 的明确一级园装瓶认识，而不是只搜索 Gigotte 字样。它也提醒人们：坡脚不必然等于厚土，土层应以实际地块资料为依据。",
+    "sources": [
+      [
+        "Bergman's Bourgogne：Guillaume Perrin 访谈，La Gigotte",
+        "https://www.bourgogne-info.eu/html/domaine_perrin.html"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Perrin",
+        "url": "https://www.bourgogne-info.eu/html/domaine_perrin.html",
+        "type": "生产者访谈，含2019风格说明"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Lassolle",
+    "location": "[资料描述] Grillot-Bitouzet 官方将 Lassolle 一级园描述为村中心的小地块，并明确称自己是唯一所有者。该页没有提供足够详细的面积、朝向或地质剖面，因此这里不借用附近围墙园的数据。",
+    "style": "[资料描述] 官方仅给出可先等待约两至三年再品尝的建议，没有可独立引用的具体香气、单宁或年份品评。页面上相邻段落的红果、烟熏与圆润描述属于 Santenots，不能移来充当 Lassolle 的风格。",
+    "explore": "[判断] 可从 Grillot-Bitouzet 的独占园酒建立实物样本，但当前不知道其可核实的细致感官轮廓。建议记录实际年份体验后再完善，保留资料缺口比套用全村的优雅形容更可靠。",
+    "sources": [
+      [
+        "Grillot-Bitouzet：Lassolle Monopole 官方介绍",
+        "https://www.grillotbitouzet.fr/PBCPPlayer.asp?ID=942234"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Grillot-Bitouzet",
+        "url": "https://www.grillotbitouzet.fr/PBCPPlayer.asp?ID=942234",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Le Ronceret",
+    "location": "[资料描述] Jean-Marc Boillot 的2022技术表将其0.3208公顷地块置于较低坡段，约245米，朝东南偏东，黏土石灰质土；这些数值属于该庄部分。另一生产者 Georges Glantenay 描述自己的0.4公顷含粉土，显示记录范围不能混成整园同一剖面。",
+    "style": "[资料描述] Glantenay 的酒款说明强调红莓、玫瑰与紫罗兰，口感清新、有活力、单宁细致，并列15个月培养、30%新桶。这里的品鉴对应 Glantenay，而不是前述 Boillot 地块2022年的风格。",
+    "explore": "[判断] 可安排同园不同生产者比较，但应把位置资料和品鉴归属分别记录。观察花香、果味张力与单宁，比单凭坡位较低就预设丰厚更有意义。",
+    "sources": [
+      [
+        "Jean-Marc Boillot：Ronceret 2022 地块技术表",
+        "https://jeanmarc-boillot.com/media/images/FICHES%20TECHNIQUES/Vins%20rouges/2022/Francais/VOLNAY%201er%20Cru%20Le%20Ronceret%202022.pdf"
+      ],
+      [
+        "Georges Glantenay：Le Ronceret",
+        "https://www.georgesglantenay.com/Fiche?designation=premiers_crus&id=10"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Georges Glantenay",
+        "url": "https://www.georgesglantenay.com/Fiche?designation=premiers_crus&id=10",
+        "type": "酒庄官方单园资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Le Village",
+    "location": "[资料描述] François Buffet 的一级园 Le Village 专页描述地块就在庄园内，建筑与墙体形成遮蔽。这里的 Le Village 是精确园名，并非任何 Volnay 村庄级酒的总称；周围有其他独立名称的围墙园，也不能全部并为此酒来源。",
+    "style": "[资料描述] Buffet 描述其酒款十分柔和、细致且丝滑，年轻时即可欣赏，并给出约5至7年的观察建议。酒庄提及的糖果气息属于具体感官描述，不应据此误判为含残糖的甜酒。",
+    "explore": "[判断] 它适合研究村内遮蔽小地块的表达，同时也是识别分级与地名的练习。购买时必须核对 Premier Cru 与 Le Village 是否同时出现，普通 Volnay 标签不能代替。",
+    "sources": [
+      [
+        "François Buffet：Volnay Premier Cru Le Village",
+        "https://domainebuffet.com/fr/appellation/volnay-1er-cru-le-village/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "François Buffet",
+        "url": "https://domainebuffet.com/fr/appellation/volnay-1er-cru-le-village/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Les Angles",
+    "location": "[资料描述] Kermit Lynch 的 Lucien Boillot 2011 Les Angles 酒款明确列黏土与石灰质土；其生产者档案也独立提到 Les Angles。这里不将名称相近的 Clos des Angles 的面积、围墙或独占关系自动扩展为整个 Les Angles。",
+    "style": "[资料描述] 进口商2015年通讯对 Lucien Boillot 2011 Les Angles 的描述强调绷紧的活力、明亮香气、酸樱桃及红加仑，并建议瓶中发展。这是当时对2011的评价，不是今天重新开瓶的状态报告。",
+    "explore": "[判断] 可以从明确写 Les Angles 的历史酒款建立来源，再核对后续年份标签变化与实际地块。不要仅因同一家生产商后来使用 Clos des Angles 就自行认定法定范围完全相同。",
+    "sources": [
+      [
+        "Kermit Lynch：Lucien Boillot Les Angles 2011",
+        "https://shop.kermitlynch.com/product/detail/11FBL02/"
+      ],
+      [
+        "Kermit Lynch：2015年1月通讯，2011 Les Angles 品鉴",
+        "https://kermitlynch.com/newsletters/1501january2015.pdf"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Lucien Boillot et Fils",
+        "url": "https://shop.kermitlynch.com/product/detail/11FBL02/",
+        "type": "合作进口商明确年份酒款与品鉴"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Les Brouillards",
+    "location": "[资料描述] Albert Bichot 的 Domaine du Pavillon 资料描述自家约0.32公顷，土壤由粉土、黏土和石砾组成。该庄将名称联系到旧词 breuil 所指的幼林，而不是雾；这只是其词源解释，不能用来判定现今微气候。",
+    "style": "[资料描述] 该款描述樱桃、覆盆子、甜香料及甘草，口感柔和丝滑；培养14至16个月，新桶25%至35%。品鉴和配方属于 Bichot 的样本，不表示其他生产者必须采用相同桶比例或呈同样柔软感。",
+    "explore": "[判断] 适合观察红果清晰度、香料与桶陈触感是否协调。研究名称时应保留出处，不从现代法语的雾字直译出经常起雾、湿冷或易腐烂的地块事实。",
+    "sources": [
+      [
+        "Albert Bichot：Domaine du Pavillon Les Brouillards",
+        "https://www.albert-bichot.com/fr/volnay-1er-cru-les-brouillards_180"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Albert Bichot / Domaine du Pavillon",
+        "url": "https://www.albert-bichot.com/fr/volnay-1er-cru-les-brouillards_180",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Les Lurets",
+    "location": "[资料描述] Camille Giroud 的一级园技术表将其来源置于村南，朝东南偏东，约235至240米，土壤多石、排水良好，并列法定地块面积约2.0715公顷。资料同时涉及自家来源藤龄，藤龄范围不能当作全园的共同年龄。",
+    "style": "[资料描述] VertdeVin 对 Camille Giroud 2022 的品鉴记录提到初始烘烤与香料气息，包括榛子、甘草、少量八角、白胡椒及草本。这是具名品评者的2022样本；不能将开瓶时的木香或香料感直接认作土壤味。",
+    "explore": "[判断] 确认 Premier Cru 很重要：生产者也有村庄级来源资料，不能因出现 Lurets 字样就互相套用。若进一步研究风格，应补充入口、酸度和单宁的实际品鉴，不只停留在香气列表。",
+    "sources": [
+      [
+        "Camille Giroud：Les Lurets 一级园技术表",
+        "https://www.camillegiroud.com/assets/camille-giroud_catalogue-vins-35.pdf"
+      ],
+      [
+        "VertdeVin：Camille Giroud Les Lurets 2022",
+        "https://vertdevin.com/en/vins/camille-giroud-les-lurets-2022-volnay-premier-cru-2/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Camille Giroud",
+        "url": "https://www.camillegiroud.com/assets/camille-giroud_catalogue-vins-35.pdf",
+        "type": "官方地块技术表；年份感官据独立品评"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Les Mitans",
+    "location": "[资料描述] Michel Lafarge 的进口商描述其0.39公顷地块在约250米朝东南的缓坡，棕色黏土石灰质表土约35至40厘米，种植记录为1952和1976年。这是 Lafarge 的具体部分，不足以代表整个 Mitans 每一片土层。",
+    "style": "[资料描述] 资料转述 Frédéric Lafarge 对清新、平衡和有弹性的口感的观察；技术表为全部去梗、18个月培养、新桶10%至20%。这里不将生物动力法与某种口感写成已证实的单向因果。",
+    "explore": "[判断] 可与同庄 Clos du Château des Ducs 比较鲜活感与质地，在相近酿造背景下建立印象。遇到只标 Volnay Premier Cru 的多园混酿时，不应把整体品鉴全部归于 Mitans。",
+    "sources": [
+      [
+        "Becky Wasserman：Michel Lafarge Mitans",
+        "https://www.beckywasserman.com/domaines/michel-lafarge/volnay-1er-cru-mitans/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Michel Lafarge",
+        "url": "https://www.beckywasserman.com/domaines/michel-lafarge/volnay-1er-cru-mitans/",
+        "type": "合作进口商地块、酿造及生产者描述"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Pitures Dessus",
+    "location": "[资料描述] Morey-Blanc 官方明确把其 Pitures 酒款对应为 Pitures (Dessus)，位于朝 Pommard 方向、靠近村庄与 Clos des Ducs 的中坡，土壤相对冷凉。这是页面直接给出的对应关系，不是根据 Pitures 字样相似自行归并。",
+    "style": "[资料描述] Morey-Blanc 描述酒款有较清楚的骨架、牡丹、紫罗兰及轻微茴香气息；其页面转载对2019的品评，强调活力、精确感和细致结构。外购葡萄酿造不等于拥有土地，不能把这个酒款记成该庄自有园。",
+    "explore": "[判断] 适合观察花香与结构是否共存。比较时应确认生产者及葡萄来源，不要用近 Pommard 这一位置单独解释强度，也不需要把它归纳成两个村庄风格的混合。",
+    "sources": [
+      [
+        "Morey-Blanc：Volnay Pitures，明确 Dessus 对应及年份品评",
+        "https://www.morey-meursault.fr/vin/volnay-pitures/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Morey-Blanc",
+        "url": "https://www.morey-meursault.fr/vin/volnay-pitures/",
+        "type": "酒商官方来源说明及转载年份品评"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Robardelle",
+    "location": "[资料描述] Rossignol-Cornu 记载其0.5公顷地块在 Robardelle 较高部分，朝南，较深黏土中石块适中。这里的高位、面积与土壤只对应该庄地块，不能与同名其他级别或其他持有部分不加区分地合并。",
+    "style": "[资料描述] 该庄描述成熟樱桃、酸樱桃与花香，口感丝滑，力量中保留细致；所引技术表为全去梗、12个月桶陈、20%新桶，随后6个月罐中培养。成熟果味是该样本的描述，并非深黏土必然产生的结果。",
+    "explore": "[判断] 可与同庄 Pommard Combes Dessus 比较，利用相近培养框架观察单宁与果味差别。购买时仍应核对一级园标示，不靠 Robardelle 单一字样完成分级判断。",
+    "sources": [
+      [
+        "Rossignol-Cornu：Volnay Premier Cru Robardelle",
+        "https://www.domaine-rossignolcornu.fr/fr/vin-volnay-1er-cru-robardelle.html"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Rossignol-Cornu",
+        "url": "https://www.domaine-rossignolcornu.fr/fr/vin-volnay-1er-cru-robardelle.html",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Santenots",
+    "location": "[资料描述] BIVB 的 Volnay 资料将 Santenots 放在 Meursault 村境，说明酒名与行政村界并不总是一致。Nicolas Rossignol 的进口商进一步把其2.10公顷来源限定为 Santenots du Bas，描述较深、含铁的偏砂红土与大石块；这不能概括整个 Santenots 的不同部分。",
+    "style": "[资料描述] Grillot-Bitouzet 的官方 Santenots 酒款说明提到红果、木香、香料及细微烟熏，口感有结构而圆润。这是另一生产者的感官样本，不是对 Rossignol 那2.10公顷的品鉴，双方资料不能拼成一块虚构的统一地块。",
+    "explore": "[判断] 此园适合先问具体小区，再谈生产者与年份。Meursault 村境的 Volnay 红酒身份有官方地理依据，不能由常见 Meursault 白酒印象推定酒色或品种。",
+    "sources": [
+      [
+        "BIVB：Volnay 产区资料及 Santenots 位置",
+        "https://www.vins-bourgogne.fr/nos-vins-nos-terroirs/tous-les-bourgognes/gallery_files/site/321/402/29684/29757.pdf"
+      ],
+      [
+        "Becky Wasserman：Nicolas Rossignol Santenots du Bas 来源",
+        "https://www.beckywasserman.com/domaines/nicolas-rossignol/volnay-1er-cru-santenots-2/"
+      ],
+      [
+        "Grillot-Bitouzet：Santenots 官方风格说明",
+        "https://www.grillotbitouzet.fr/PBCPPlayer.asp?ID=942234"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Grillot-Bitouzet",
+        "url": "https://www.grillotbitouzet.fr/PBCPPlayer.asp?ID=942234",
+        "type": "酒庄官方酒款风格，地理另据 BIVB 与进口商"
+      }
+    ]
+  },
+  {
+    "name": "Volnay premier cru Taille Pieds",
+    "location": "[资料描述] Marquis d'Angerville 将自家1.07公顷置于 Volnay 村南较高、较陡的坡面，浅色、贫瘠且多石的土壤是其地块描述重点。面积和条件属于该庄部分；不能仅凭园名中与脚相关的字义创造耕作事故或确定命名故事。",
+    "style": "[资料描述] 酒庄描述年轻时较严肃、内敛、线条挺直，力量在其自家 Champans 与 Caillerets 对比中较突出，需要瓶中时间展开。这个比较来自生产者经验，不代表所有 Taille Pieds 都比所有 Champans 更强。",
+    "explore": "[判断] 适合与同庄其他一级园进行连续年份或瓶龄比较，关注内敛是否逐渐转成香气和长度。不要因年轻时不立即讨喜就判定失衡，也不要把等待本身当成品质保证。",
+    "sources": [
+      [
+        "Marquis d'Angerville：Taillepieds",
+        "https://www.domainedangerville.fr/volnay-1er-cru-taillepieds/"
+      ]
+    ],
+    "producers": [
+      {
+        "producer": "Marquis d'Angerville",
+        "url": "https://www.domainedangerville.fr/volnay-1er-cru-taillepieds/",
+        "type": "酒庄官方地块及酒款资料"
+      }
+    ]
+  }
+]
