@@ -16,7 +16,7 @@ globalThis.fetch = async (url, options) => {
   calls++;
   if (calls === 2) return Response.json({ error: {} }, { status: 429 });
   const source = "https://example.invalid/estate/2022";
-  const result = data.tools ? { verified: true, source_url: source, wine_introduction: "Offline verified profile" }
+  const result = data.tools ? { verified: true, source_url: source, wine_introduction: "Offline verified profile ([example.invalid](https://example.invalid/estate/2022)) ![label](https://example.invalid/img.jpg)" }
     : { producer: "New Estate", wine_name: "First release", vintage: 2022, color: "white", volume_ml: 750, country: "Different" };
   return Response.json({ status: "completed", output: [
     { type: "web_search_call", action: { sources: [{ url: source }] } },
@@ -149,7 +149,16 @@ try {
   await click("#inventory-table [data-research]");
   await page.locator("#inventory-table").getByText(/Offline verified profile/).waitFor();
   assert.equal((await read("dashboard")).total_bottles, 3);
-  assert.equal(await page.locator("#inventory-table .wine-research a").count(), 1);
+  for (const width of [360, 1300]) {
+    await page.setViewportSize({ width, height: 820 });
+    const mobile = width === 360;
+    const root = page.locator(mobile ? "#inventory-mobile-list" : "#inventory-table");
+    if (mobile) await root.locator("details.inventory-mobile-card").filter({ hasText: "Offline verified profile" }).locator("summary").click();
+    assert.equal(await root.locator(".wine-research").count(), 0);
+    const profile = await root.innerText();
+    assert.ok(profile.includes("Offline verified profile"));
+    assert.doesNotMatch(profile, /example\.invalid|https?:|资料来源|AI 查证|!\[/);
+  }
   await click("#open-intake");
   const newWine = (await read("wines")).find(w => w.producer === "New Estate");
   await page.selectOption("#intake-wine", String(newWine.id));

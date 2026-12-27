@@ -761,12 +761,7 @@ const activeResearch = new Set();
 
 function researchLabel(wine) {
   const job = wine.research;
-  if (!job) return "";
-  if (job.status === "done") {
-    const links = job.sources.filter(s => /^https:\/\//i.test(s)).map((s, i) =>
-      `<a href="${escapeHtml(s)}" target="_blank" rel="noopener noreferrer">来源 ${i + 1}</a>`).join("");
-    return `<span class="wine-research">AI 查证 · ${escapeHtml(job.checked_on)} ${links}<br>适饮和侍酒建议为估计。${escapeHtml(job.message || "")}</span>`;
-  }
+  if (!job || job.status === "done") return "";
   if (job.status === "pending" || activeResearch.has(wine.id)) return '<span class="wine-research">正在查证酒款…</span>';
   return `<span class="wine-research">${escapeHtml(job.message || "酒款资料待补充")}
     <button type="button" data-research="${Number(wine.id)}">重新查证</button></span>`;

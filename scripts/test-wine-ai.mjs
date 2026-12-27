@@ -30,7 +30,8 @@ globalThis.fetch = async (endpoint, options) => {
   if (mode === "credit") return Response.json({}, { status: 429 });
   if (mode === "stale") DB.prepare("UPDATE wines SET notes='user edit' WHERE wine_name='stale'").run();
   const data = body.tools ? { source_url: mode === "fake" ? "https://fake.invalid/" : url,
-    wine_introduction: "Verified facts", verified: true, drinking_window_start: 2026, drinking_window_end: 2031,
+    wine_introduction: "Verified facts ([example.invalid](https://example.invalid/vintage)) ![image](https://example.invalid/a.jpg)",
+    verified: true, drinking_window_start: 2026, drinking_window_end: 2031,
     current_drinking_advice: "Drink", decanting_advice: "Cool", price_url: url, price_sgd: 99,
     in_stock: true, price_evidence: "SGD 99 GST included", exact_vintage: true, gst_included: true,
     format_ml: mode === "mismatch" ? 1500 : 750, ideal_price_sgd: 80, max_price_sgd: 95, buying_reason: "Comparable" }
@@ -55,6 +56,24 @@ try {
   const wine = async n => (await read("wines")).find(w => w.id === n);
   const row = await wine(id);
   assert.equal(row.research.status, "done");
+  assert.equal(DB.prepare("SELECT wine_introduction FROM wines WHERE id=?").bind(id).first().wine_introduction, "Verified facts");
+  assert.equal(row.wine_introduction, "Verified facts");
+  const pdf = "https://www.example.invalid/notes.pdf";
+  const legacy = "红樱桃和香料。([example.invalid](" + pdf + "#page=1))";
+  DB.prepare(`UPDATE wines SET wine_introduction=?, portfolio_role_reason=?, decanting_advice=? WHERE id=?`)
+    .bind(legacy, "单宁细致。([example.invalid](" + pdf + "#page=2))",
+      "16–18°C，醒酒 60–90 分钟。![酒标](https://example.invalid/a.png)<img src='image.jpg'>", id).run();
+  DB.prepare("UPDATE wine_ai_research SET sources=?,message=? WHERE wine_id=?")
+    .bind(JSON.stringify([pdf + "#page=1", "javascript:alert(1)", "https://example.invalid/a.png"]),
+      "价格待查。https://example.invalid/price", id).run();
+  const clean = await wine(id);
+  assert.equal(clean.wine_introduction, "红樱桃和香料。");
+  assert.equal(clean.portfolio_role_reason, "单宁细致。");
+  assert.equal(clean.decanting_advice, "16–18°C，醒酒 60–90 分钟。");
+  assert.equal(clean.research.message, undefined);
+  assert.deepEqual(clean.research.sources, []);
+  assert.ok(DB.prepare("SELECT sources FROM wine_ai_research WHERE wine_id=?").bind(id).first().sources.includes(pdf));
+  assert.equal(DB.prepare("SELECT wine_introduction FROM wines WHERE id=?").bind(id).first().wine_introduction, legacy);
   assert.ok(row.notes.startsWith("private provenance"));
   assert.equal(row.current_drinking_advice, "mine");
   assert.equal(row.current_market_price_sgd, 99);

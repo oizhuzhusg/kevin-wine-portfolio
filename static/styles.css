@@ -260,7 +260,6 @@ form { display: grid; gap: 12px; }
 .scan-result { display: flex; gap: 10px; align-items: center; font-size: 13px; }
 #intake-preview { width: 60px; height: 76px; object-fit: contain; margin-top: 8px; }
 .wine-research { display: block; margin-top: 8px; text-align: left; font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
-.wine-research a { color: var(--accent-2); text-decoration: underline; font-weight: 700; margin-left: 6px; }
 .wine-research button { font-size: 12px; margin: 4px; }
 #intake-form label, #intake-form details { min-width: 0; margin-top: 10px; }
 #intake-form input, #intake-form select, #intake-form textarea { min-width: 0; font-size: 14px; font-weight: 500; }
